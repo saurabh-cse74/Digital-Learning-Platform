@@ -2,6 +2,8 @@
 
 [Digital Learning Platform](https://github.com/saurabh-cse74/Digital-Learning-Platform) is a React learning library with a same-origin Express API and optional MongoDB persistence.
 
+**[Open the live Aetherius learning platform](https://aetherius-production.up.railway.app/)**
+
 ## Development
 
 Use Node.js 24. Open the folder containing package.json in your editor and run:
