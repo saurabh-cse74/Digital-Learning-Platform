@@ -245,7 +245,9 @@ function Library({ id, board, grade, select, initial }) {
               entries(s).find((t) =>
                 searchKey(t.book + " " + t.title).includes(searchKey(query)),
               );
-            if (hit) showChapters(s.name, hit.id, query);
+            if (hit) showChapters(s.name, hit.id);
+            else if (page === 1 && !query.trim() && s.books?.length)
+              showChapters(s.name);
             else start(s);
           }}
         >
@@ -289,21 +291,19 @@ function Library({ id, board, grade, select, initial }) {
           Aetherius
         </button>
         <small>WORKSPACE</small>
-        {menu.map(([text, Icon], i) =>
-          i === 7 && board !== "CBSE" ? null : (
-            <button
-              key={i}
-              className={"nav " + (i === page ? "active" : "")}
-              onClick={() =>
-                i === 7 ? showChapters(d.subjects[0].name) : navigate(i)
-              }
-            >
-              <Icon size={20} />
-              {text}
-              {i === 5 && <b>AI</b>}
-            </button>
-          ),
-        )}
+        {menu.map(([text, Icon], i) => (
+          <button
+            key={i}
+            className={"nav " + (i === page ? "active" : "")}
+            onClick={() =>
+              i === 7 ? showChapters(d.subjects[0].name) : navigate(i)
+            }
+          >
+            <Icon size={20} />
+            {text}
+            {i === 5 && <b>AI</b>}
+          </button>
+        ))}
         <div className="spacer" />
         <section className="tip">
           <Sparkles />
@@ -587,7 +587,7 @@ function Library({ id, board, grade, select, initial }) {
               <h1>{menu[page]?.[0] || "Profile"}</h1>
               {(page === 1 || page === 2) && (
                 <>
-                  {page === 1 && board === "CBSE" && (
+                  {page === 1 && (
                     <button
                       className="primary"
                       onClick={() => showChapters(d.subjects[0].name)}
@@ -601,9 +601,7 @@ function Library({ id, board, grade, select, initial }) {
                       {[
                         "All",
                         "Lessons",
-                        ...(grade > 10
-                          ? new Set(d.subjects.map((x) => x.group))
-                          : []),
+                        ...new Set(d.subjects.map((x) => x.group)),
                       ].map((x) => (
                         <button
                           key={x}
@@ -763,10 +761,14 @@ function Library({ id, board, grade, select, initial }) {
                 </>
               )}
               {page === 6 && <Revision library={d} />}
-              {page === 7 && board === "CBSE" && (
+              {page === 7 && (
                 <Chapters
                   library={d}
                   initial={target}
+                  practice={(s, i) => {
+                    setTarget({ subject: s.name });
+                    start(s, i);
+                  }}
                   save={save}
                   question={(prompt) => {
                     ask(prompt);
