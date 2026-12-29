@@ -1,0 +1,5112 @@
+{
+  "1": {
+    "Mathematics": [
+      {
+        "book": "Joyful-Mathematics (English)",
+        "kind": "NCERT",
+        "topics": [
+          "Finding the Furry Cat! (Pre-number Concepts)",
+          "What is Long? What is Round? (Shapes)",
+          "Mango Treat (Numbers 1 to 9)",
+          "Making 10 (Numbers 10 to 20)",
+          "How Many? (Addition and Subtraction of Single Digit Numbers)",
+          "Vegetable Farm (Addition and Subtraction up to 20)",
+          "Lina’s Family (Measurement)",
+          "Fun with Numbers (Numbers 21 to 99)",
+          "Utsav (Patterns)",
+          "How do I Spend my Day? (Time)",
+          "How Many Times? (Multiplication)",
+          "How Much Can We Spend? (Money)",
+          "So Many Toys (Data Handling)"
+        ],
+        "code": "aejm1",
+        "source": "https://philoid.com/ncert/book/aejm1"
+      }
+    ],
+    "English": [
+      {
+        "book": "Mridang",
+        "kind": "NCERT",
+        "topics": [
+          "Two Little Hands",
+          "Greetings",
+          "Picture Time",
+          "The Cap-seller and the Monkeys",
+          "A Farm",
+          "Fun with Pictures",
+          "The Food we Eat",
+          "The Four Seasons",
+          "Anandi’s Rainbow"
+        ],
+        "code": "aemr1",
+        "source": "https://philoid.com/ncert/book/aemr1"
+      }
+    ],
+    "Hindi": [
+      {
+        "book": "Sarangi",
+        "kind": "NCERT",
+        "topics": [
+          "मीना का परिवार | चंदा मामा दूर के",
+          "दादा-दादी",
+          "रीना का दिन",
+          "रानी भी | मुर्गा बोला कुकड़ू-कू",
+          "मिठाई",
+          "तीन साथी",
+          "वाह, मेरेघोड़े!",
+          "खतरे में साँप | कबरी झबरी बकरी",
+          "आलू की सड़क",
+          "झू लम-झू ली",
+          "भुट् टे",
+          "फूली रोटी",
+          "मेला",
+          "बरखा और मेघा",
+          "होेली",
+          "जन्‍मदिवस पर पेड़ लगाओ",
+          "हवा",
+          "कितनी प्‍यारी है दुनिया",
+          "चाँद का बच्चा"
+        ],
+        "code": "ahsr1",
+        "source": "https://philoid.com/ncert/book/ahsr1"
+      }
+    ],
+    "My surroundings": [
+      {
+        "book": "Integrated learning",
+        "kind": "Study outline",
+        "topics": [
+          "Family and friends",
+          "Plants and animals",
+          "Food and water",
+          "Seasons and weather"
+        ]
+      }
+    ],
+    "Art Education": [
+      {
+        "book": "Integrated learning",
+        "kind": "Study outline",
+        "topics": [
+          "Lines and colours",
+          "Shapes in nature",
+          "Clapping rhythms",
+          "Stories through movement"
+        ]
+      }
+    ],
+    "Physical Education": [
+      {
+        "book": "Integrated learning",
+        "kind": "Study outline",
+        "topics": [
+          "Balance",
+          "Walking and running",
+          "Throwing and catching",
+          "Playing together"
+        ]
+      }
+    ]
+  },
+  "2": {
+    "Mathematics": [
+      {
+        "book": "Joyful-Mathematics (English)",
+        "kind": "NCERT",
+        "topics": [
+          "A Day at the Beach (Counting in Groups)",
+          "Shapes Around Us (3D Shapes)",
+          "Fun with Numbers (Numbers 1 to 100)",
+          "Shadow Story (Togalu) (2D Shapes)",
+          "Playing with Lines(Orientations of a line)",
+          "Decoration for Festival (Addition and Subtraction)",
+          "Rani’s Gift (Measurement)",
+          "Grouping and Sharing (Multiplication and Division)",
+          "Which Season is it? (Measurement of Time)",
+          "Fun at the Fair (Money)",
+          "Data Handling"
+        ],
+        "code": "bejm1",
+        "source": "https://philoid.com/ncert/book/bejm1"
+      }
+    ],
+    "English": [
+      {
+        "book": "Mridang",
+        "kind": "NCERT",
+        "topics": [
+          "My Bicycle",
+          "Picture Reading",
+          "It is Fun",
+          "Seeing without Seeing",
+          "Come Back Soon",
+          "Between Home and School",
+          "This is My Town",
+          "A Show of Clouds",
+          "My Name",
+          "The Crow",
+          "The Smart Monkey",
+          "Little Drops of Water",
+          "We are all Indians"
+        ],
+        "code": "bemr1",
+        "source": "https://philoid.com/ncert/book/bemr1"
+      }
+    ],
+    "Hindi": [
+      {
+        "book": "Sarangi",
+        "kind": "NCERT",
+        "topics": [
+          "नीमा की दादी",
+          "घर",
+          "माला की चाँदी की पायल",
+          "माँ",
+          "थाथू और मैं",
+          "चींटा",
+          "टिल्‍लू जी | नटखट दिवाकर",
+          "तीन दोस्त",
+          "दुनिया रंग-बिरंगी",
+          "कौन",
+          "बैंगनी जोजो",
+          "तोसिया का सपना",
+          "तालाब",
+          "बीज",
+          "किसान",
+          "मूली",
+          "बरसात और मेंढक | उठो उठो",
+          "शेर और चूहे की दोस्ती",
+          "आउट | खेल सन्‍ध्या",
+          "छुपन-छुपाई",
+          "हाथी साइकिल चला रहा था | डरो मत!",
+          "चार दिशाएँ",
+          "चं दा मामा",
+          "गिरे ताल में चंदा मामा",
+          "सबसे बड़ा छाता",
+          "बादल | फ‍िर फुर्र!"
+        ],
+        "code": "bhsr1",
+        "source": "https://philoid.com/ncert/book/bhsr1"
+      }
+    ],
+    "My surroundings": [
+      {
+        "book": "Integrated learning",
+        "kind": "Study outline",
+        "topics": [
+          "My neighbourhood",
+          "Travel and transport",
+          "Living things",
+          "Caring for our surroundings"
+        ]
+      }
+    ],
+    "Art Education": [
+      {
+        "book": "Integrated learning",
+        "kind": "Study outline",
+        "topics": [
+          "Patterns and prints",
+          "Clay models",
+          "Singing together",
+          "Role play"
+        ]
+      }
+    ],
+    "Physical Education": [
+      {
+        "book": "Integrated learning",
+        "kind": "Study outline",
+        "topics": [
+          "Jumping and landing",
+          "Ball control",
+          "Movement patterns",
+          "Team games"
+        ]
+      }
+    ]
+  },
+  "3": {
+    "Mathematics": [
+      {
+        "book": "Maths Mela",
+        "kind": "NCERT",
+        "topics": [
+          "What’s in a Name?",
+          "Toy Joy",
+          "Double Century",
+          "Vacation with My Nani Maa",
+          "Fun with Shapes",
+          "House of Hundreds - I",
+          "Raksha Bandhan",
+          "Fair Share",
+          "House of Hundreds - II",
+          "Fun at Class Party!",
+          "Filling and Lifting",
+          "Give and Take",
+          "Time Goes On",
+          "The Surajkund Fair"
+        ],
+        "code": "cemm1",
+        "source": "https://philoid.com/ncert/book/cemm1"
+      }
+    ],
+    "English": [
+      {
+        "book": "Santoor",
+        "kind": "NCERT",
+        "topics": [
+          "Colours",
+          "Badal and Moti",
+          "Best Friends",
+          "Out in the Garden",
+          "Talking Toys",
+          "Paper Boats",
+          "The Big Laddoo",
+          "Thank God",
+          "Madhu’s Wish",
+          "Night",
+          "Chanda Mama Counts the Stars",
+          "Chandrayaan"
+        ],
+        "code": "cesa1",
+        "source": "https://philoid.com/ncert/book/cesa1"
+      }
+    ],
+    "Hindi": [
+      {
+        "book": "Veena",
+        "kind": "NCERT",
+        "topics": [
+          "सीखो",
+          "चींटी",
+          "कितने पैर?",
+          "बया हमारी चिड़िया रानी!",
+          "आम का पेड़",
+          "बीरबल की खिचड़ी",
+          "मित्र को पत्र",
+          "चतुर गीदड़",
+          "प्रकति पर्व फूलदेई",
+          "रस्‍साकशी",
+          "एक जादुई पिटारा",
+          "अपना अपना काम",
+          "पेड़ों की अम्‍मा ‘थिमक्‍काʼ",
+          "किसान की होशियारी",
+          "भारत",
+          "चंद्रयान ( संवाद )",
+          "बोलने वाली माँद",
+          "हम अनेक कींतु एक"
+        ],
+        "code": "chve1",
+        "source": "https://philoid.com/ncert/book/chve1"
+      }
+    ],
+    "Art Education": [
+      {
+        "book": "Bansuri - I",
+        "kind": "NCERT",
+        "topics": [
+          "Objects in Art",
+          "Plants in Art",
+          "Animals in Art",
+          "People Around Us",
+          "Festivals, Occasions, and Celebrations",
+          "Our National Anthem",
+          "Feel the Rhythm ta ka ta ki Ta",
+          "Travel Around",
+          "Musical Instruments",
+          "Celebratory Notes",
+          "Let us Dance",
+          "Dance for Joy",
+          "I Play and Dance",
+          "Dance with Nature",
+          "Explore",
+          "Imagine",
+          "Let’s Create",
+          "Look Around",
+          "Activities",
+          "Integrating All Art Forms"
+        ],
+        "code": "cebu1",
+        "source": "https://philoid.com/ncert/book/cebu1"
+      }
+    ],
+    "Physical Education": [
+      {
+        "book": "Khel Yoga",
+        "kind": "NCERT",
+        "topics": [
+          "Throwing and Catching",
+          "Kicking and Receiving",
+          "Strike the Ball",
+          "Little Steps",
+          "Local and Traditional Games",
+          "Yoga for Daily Life",
+          "Yogic Practices (Yoga Sadhana)"
+        ],
+        "code": "ceky1",
+        "source": "https://philoid.com/ncert/book/ceky1"
+      }
+    ],
+    "The World Around Us": [
+      {
+        "book": "Our Wondrous World",
+        "kind": "NCERT",
+        "topics": [
+          "Our Families and Communities",
+          "Going to Mela",
+          "Celebrating Festivals",
+          "Getting to Know Plants",
+          "Plants and Animals Live Together",
+          "Living in Harmony",
+          "Water— A Precious Gift",
+          "Food We Eat",
+          "Staying Healthy and Happy",
+          "The World of Things",
+          "Making Things",
+          "Taking Charge of Waste"
+        ],
+        "code": "ceev1",
+        "source": "https://philoid.com/ncert/book/ceev1"
+      }
+    ]
+  },
+  "4": {
+    "Mathematics": [
+      {
+        "book": "Maths Mela",
+        "kind": "NCERT",
+        "topics": [
+          "Shapes Around Us",
+          "Hide and Seek",
+          "Pattern Around Us",
+          "Thousands Around Us",
+          "Sharing and Measuring",
+          "Measuring Length",
+          "The Cleanest Village",
+          "Weigh it, Pour it",
+          "Equal Groups",
+          "Elephants, Tigers, and Leopards",
+          "Fun with Symmetry",
+          "Ticking Clocks and Turning Calendar",
+          "The Transport Museum",
+          "Data Handling"
+        ],
+        "code": "demm1",
+        "source": "https://philoid.com/ncert/book/demm1"
+      }
+    ],
+    "English": [
+      {
+        "book": "Santoor",
+        "kind": "NCERT",
+        "topics": [
+          "Together We Can",
+          "The Tinkling Bells",
+          "Be Smart, Be Safe",
+          "One Thing at a Time",
+          "The Old Stag",
+          "Braille",
+          "Fit Body, Fit Mind, Fit Nation",
+          "The Lagori Champions",
+          "Hekko",
+          "The Swing",
+          "A Journey to the Magical Mountains",
+          "Maheshwar"
+        ],
+        "code": "desa1",
+        "source": "https://philoid.com/ncert/book/desa1"
+      }
+    ],
+    "Hindi": [
+      {
+        "book": "Veena",
+        "kind": "NCERT",
+        "topics": [
+          "चिड़िया का गीत",
+          "बगीचे का घोंघा",
+          "नीम",
+          "हमारा आहार",
+          "आसमान गिरा",
+          "जयपुर से पत्र",
+          "नकली हीरे",
+          "ओणम के रंग",
+          "मिठाइयों का सम्मेलन",
+          "कैमरा",
+          "कविता का कमाल",
+          "शतरंज में मात",
+          "हमारा आदित्य"
+        ],
+        "code": "dhve1",
+        "source": "https://philoid.com/ncert/book/dhve1"
+      }
+    ],
+    "Art Education": [
+      {
+        "book": "Bansuri",
+        "kind": "NCERT",
+        "topics": [
+          "Arrangements of Objects",
+          "Textures in Nature",
+          "Aqua World",
+          "People in Action",
+          "Explore!",
+          "Imagine",
+          "Let's Create",
+          "Look Around",
+          "Sing and Play",
+          "Making Music",
+          "Songs and Stories",
+          "Think, Feel, Create",
+          "Sounds and Instruments",
+          "My Body in Dance",
+          "My Dance Tells Stories",
+          "Creating My Dance",
+          "Emotion and Expression in Dance",
+          "Dances Around Me"
+        ],
+        "code": "debu1",
+        "source": "https://philoid.com/ncert/book/debu1"
+      }
+    ],
+    "Physical Education": [
+      {
+        "book": "Khel Yoga",
+        "kind": "NCERT",
+        "topics": [
+          "Unit 1 — Basic Motor Movements: Throwing and Catching; Kicking and Receiving; Strike the Shuttlecock; Little Steps",
+          "Unit 2 — Our Games: Local and Traditional Games",
+          "Unit 3 — Yoga: Yoga for Daily Life; Yoga Sadhana"
+        ],
+        "code": "deky1",
+        "source": "https://philoid.com/ncert/book/deky1"
+      }
+    ],
+    "The World Around Us": [
+      {
+        "book": "Our Wondrous World",
+        "kind": "NCERT",
+        "topics": [
+          "Living Together",
+          "Exploring Our Neighbourhood",
+          "Nature Trail",
+          "Growing up with Nature",
+          "Food for Health",
+          "Happy and Healthy Living",
+          "How Things Work",
+          "How Things are Made",
+          "Different Lands, Different Lives",
+          "Our Sky"
+        ],
+        "code": "deev1",
+        "source": "https://philoid.com/ncert/book/deev1"
+      }
+    ]
+  },
+  "5": {
+    "Mathematics": [
+      {
+        "book": "Maths Mela",
+        "kind": "NCERT",
+        "topics": [
+          "We the Travellers — I",
+          "Fractions",
+          "Angles as Turns",
+          "We the Travellers — II",
+          "Far and Near",
+          "The Dairy Farm",
+          "Shapes and Patterns",
+          "Weight and Capacity",
+          "Coconut Farm",
+          "Symmetrical Designs",
+          "Grandmother's Quilt",
+          "Racing Seconds",
+          "Animal Jumps",
+          "Maps and Locations",
+          "Data Through Pictures"
+        ],
+        "code": "eemm1",
+        "source": "https://philoid.com/ncert/book/eemm1"
+      }
+    ],
+    "English": [
+      {
+        "book": "Santoor",
+        "kind": "NCERT",
+        "topics": [
+          "Papa's Spectacles",
+          "Gone with the Scooter",
+          "The Rainbow",
+          "The Wise Parrot",
+          "The Frog",
+          "What a Tank!",
+          "Gilli Danda",
+          "The Decision of the Panchayat",
+          "Vocation",
+          "Glass Bangles"
+        ],
+        "code": "eesa1",
+        "source": "https://philoid.com/ncert/book/eesa1"
+      }
+    ],
+    "Hindi": [
+      {
+        "book": "Veena",
+        "kind": "NCERT",
+        "topics": [
+          "किरन",
+          "न्याय की कुर्सी",
+          "चाँद का कुरता",
+          "साङ्केन",
+          "सुंदरिया",
+          "चतुर चित्रकार",
+          "मेरा बचपन",
+          "काजीरंगा राष्ट्रीय उद्यान की यात्रा",
+          "न्याय",
+          "तीन मछलियाँ",
+          "हमारे ये कलामंदिर",
+          "गंगा की कहानी"
+        ],
+        "code": "ehve1",
+        "source": "https://philoid.com/ncert/book/ehve1"
+      }
+    ],
+    "Art Education": [
+      {
+        "book": "Bansuri",
+        "kind": "NCERT",
+        "topics": [
+          "Objects on the Move",
+          "Peeping Out of the Window",
+          "Picturing Stories",
+          "Imaginary Beings",
+          "Spreading the Message",
+          "Create a Scene",
+          "Stitch it for a Story",
+          "Time, Team, Technique",
+          "View and Review",
+          "Sing and Play",
+          "Music Around Me",
+          "Sounds and Instruments",
+          "Building Blocks",
+          "Ideas and Inspiration",
+          "My Everyday Activities in Modes of Dance",
+          "Dancing with Rhythm and Tempos",
+          "Dances of My Nation",
+          "My Dance Expresses Emotions and Narrates Stories",
+          "My Dance and Your Dance"
+        ],
+        "code": "eebu1",
+        "source": "https://philoid.com/ncert/book/eebu1"
+      }
+    ],
+    "Physical Education": [
+      {
+        "book": "Khel Yoga",
+        "kind": "NCERT",
+        "topics": [
+          "Unit 1— Basic Motor Movements",
+          "Unit 2— Our Games",
+          "Unit 3— Yoga"
+        ],
+        "code": "eeky1",
+        "source": "https://philoid.com/ncert/book/eeky1"
+      }
+    ],
+    "The World Around Us": [
+      {
+        "book": "Our Wondrous World",
+        "kind": "NCERT",
+        "topics": [
+          "Water — The Essence of Life",
+          "Journey of a River",
+          "The Mystery of Food",
+          "Our School — A Happy Place",
+          "Our Vibrant Country",
+          "Some Unique Places",
+          "Energy — How Things Work",
+          "Clothes — How Things are Made",
+          "Rhythms of Nature",
+          "Earth — Our Shared Home"
+        ],
+        "code": "eeev1",
+        "source": "https://philoid.com/ncert/book/eeev1"
+      }
+    ]
+  },
+  "6": {
+    "Mathematics": [
+      {
+        "book": "Ganita Prakash",
+        "kind": "NCERT",
+        "topics": [
+          "Patterns in Mathematics",
+          "Lines and Angles",
+          "Number Play",
+          "Data Handling and Presentation",
+          "Prime Time",
+          "Perimeter and Area",
+          "Fractions",
+          "Playing with Constructions",
+          "Symmetry",
+          "The Other Side of Zero"
+        ],
+        "code": "fegp1",
+        "source": "https://philoid.com/ncert/book/fegp1"
+      }
+    ],
+    "English": [
+      {
+        "book": "Poorvi",
+        "kind": "NCERT",
+        "topics": [
+          "Fables and Folk Tales · A Bottle of Dew / The Raven and the Fox / Rama to the Rescue",
+          "Friendship · The Unlikely Best Friends / A Friend’s Prayer / The Chair",
+          "Nurturing Nature · Neem Baba / What a Bird Thought / Spices that Heal Us",
+          "Sports and Wellness · Change of Heart / The Winner / Yoga — A Way of Life",
+          "Culture and Tradition · Hamara Bharat — Incredible India! / The Kites / Ila Sachani: Embroidering Dreams with Her Feet / National War Memorial"
+        ],
+        "code": "fepr1",
+        "source": "https://philoid.com/ncert/book/fepr1"
+      }
+    ],
+    "Hindi": [
+      {
+        "book": "Malhar",
+        "kind": "NCERT",
+        "topics": [
+          "मातृभूमि (कविता)",
+          "गोल (संस्‍मरण)",
+          "पहली बूँद (कविता)",
+          "हार की जीत (कहानी)",
+          "र‍हीम के दोहे (दोहे)",
+          "मेरी माँ (आत्‍मकथा)",
+          "जलाते चलो (कविता)",
+          "सत्रिया और बिहू नृत्य (निबंध)",
+          "मैया मैं नहि माखन खायो (पद)",
+          "परीक्षा (कहानी)",
+          "चेतक की वीरता (कविता)",
+          "हिंद महासागर में छोटा सा हिंदुस्तान",
+          "पेड़ की बात (निबंध)"
+        ],
+        "code": "fhml1",
+        "source": "https://philoid.com/ncert/book/fhml1"
+      }
+    ],
+    "Art Education": [
+      {
+        "book": "Kriti-I",
+        "kind": "NCERT",
+        "topics": [
+          "Objects and Still Life",
+          "Changing the Typical Picture",
+          "Portraying People",
+          "Paper Crafts",
+          "Seals to Prints",
+          "Music and your Emotions",
+          "Musical Instruments",
+          "Taal or Talam and Raga or Ragam in Indian Music",
+          "Melodies of Diversity",
+          "Songwriting",
+          "Music and Society",
+          "My Body in Motion",
+          "Breaking Barriers with Dance",
+          "Harmony in Motion",
+          "Dances of Our Land",
+          "Emotions Unveiled!",
+          "Let’s Design",
+          "In the Company of Theatre",
+          "Stories of Shadows and Strings — Puppetry",
+          "The Grand Finale",
+          "Integration of All Art Forms"
+        ],
+        "code": "fekr1",
+        "source": "https://philoid.com/ncert/book/fekr1",
+        "slots": 22
+      }
+    ],
+    "Physical Education": [
+      {
+        "book": "Khel Yatra",
+        "kind": "NCERT",
+        "topics": [
+          "Importance of Physical Education and Well-being",
+          "Motor Fitness",
+          "Fundamental Skills of Kho-Kho",
+          "Fundamental Skills of Handball",
+          "Yoga"
+        ],
+        "code": "feky1",
+        "source": "https://philoid.com/ncert/book/feky1"
+      }
+    ],
+    "Social Science": [
+      {
+        "book": "Exploring Society India and Beyond",
+        "kind": "NCERT",
+        "topics": [
+          "Locating Places on the Earth",
+          "Oceans and Continents",
+          "Landforms and Life",
+          "Timeline and Sources of History",
+          "India, That Is Bharat",
+          "The Beginnings of Indian Civilisation",
+          "Indias Cultural Roots",
+          "Unity in Diversity, or Many in the One",
+          "Family and Community",
+          "Grassroots Democracy — Part 1: Governance",
+          "Grassroots Democracy — Part 2: Local Government 163 in Rural Areas",
+          "Grassroots Democracy — Part 3: Local Government 173 in Urban Areas",
+          "The Value of Work",
+          "Economic Activities Around Us"
+        ],
+        "code": "fees1",
+        "source": "https://philoid.com/ncert/book/fees1"
+      }
+    ],
+    "Science": [
+      {
+        "book": "Curiosity",
+        "kind": "NCERT",
+        "topics": [
+          "The Wonderful World of Science",
+          "Diversity in the Living World",
+          "Mindful Eating: A Path to a Healthy Body",
+          "Exploring Magnets",
+          "Measurement of Length and Motion",
+          "Materials Around Us",
+          "Temperature and its Measurement",
+          "A Journey through States of Water",
+          "Methods of Separation in Everyday Life",
+          "Living Creatures: Exploring their Characteristics",
+          "Nature’s Treasures",
+          "Beyond Earth"
+        ],
+        "code": "fecu1",
+        "source": "https://philoid.com/ncert/book/fecu1"
+      }
+    ],
+    "Sanskrit": [
+      {
+        "book": "Deepakam",
+        "kind": "NCERT",
+        "topics": [
+          "प्रथमः पाठः — वयं वर्णमालां पठामः",
+          "द्वितीयः पाठः — संयुक्त-व्यञ्जनानि",
+          "तृतीयः पाठः — एषः कः? एषा का? एतत् किम्?",
+          "चतुर्थः पाठः — अहं च त्वं च",
+          "पञ्चमः पाठः — संख्यागणना ननु सरला",
+          "षष्ठः पाठः — अहं प्रातः उत्तिष्ठामि",
+          "सप्तमः पाठः — शूराः वयं धीराः वयम्",
+          "अष्टमः पाठः — सः एव महान् चित्रकारः",
+          "नवमः पाठः — अतिथिदेवो भव",
+          "दशमः पाठः — बुद्धिः सर्वार्थसाधिका",
+          "एकादशः पाठः — यः जानाति सः पण्डितः",
+          "द्वादशः पाठः — त्वम् आपणं गच्छ",
+          "त्रयोदशः पाठः — पृथिव्यां त्रीणि रत्नानि",
+          "चतुर्दशः पाठः — आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+          "पञ्चदशः पाठः — माधवस्य प्रियम् अङ्गम्",
+          "षोडशः पाठः — वृक्षाः सत्पुरुषाः इव"
+        ],
+        "code": "fsde1",
+        "source": "https://philoid.com/ncert/book/fsde1"
+      }
+    ],
+    "Vocational Education": [
+      {
+        "book": "Kaushal Bodh",
+        "kind": "NCERT",
+        "topics": [
+          "School Kitchen Garden",
+          "Biodiversity Register",
+          "Maker Skills",
+          "Animation and Games",
+          "School Museum",
+          "Cooking without Fire"
+        ],
+        "code": "fekb1",
+        "source": "https://philoid.com/ncert/book/fekb1"
+      }
+    ],
+    "Computational Thinking": [
+      {
+        "book": "Computational Thinking and AI",
+        "kind": "CBSE topics",
+        "topics": [
+          "Abstract thinking",
+          "Pattern recognition",
+          "Logical reasoning",
+          "Algorithmic thinking",
+          "AI in everyday life",
+          "Basic data concepts",
+          "Patterns and decisions",
+          "Digital responsibility"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/CTAI_Pri_2026-27.pdf"
+      }
+    ]
+  },
+  "7": {
+    "Mathematics": [
+      {
+        "book": "Ganita Prakash · Part I",
+        "kind": "NCERT",
+        "topics": [
+          "Large Numbers Around Us",
+          "Arithmetic Expressions",
+          "A Peek Beyond the Point",
+          "Expressions using Letter-Numbers",
+          "Parallel and Intersecting Lines",
+          "Number Play",
+          "A Tale of Three Intersecting Lines",
+          "Working with Fractions"
+        ],
+        "code": "gegp1",
+        "source": "https://philoid.com/ncert/book/gegp1"
+      },
+      {
+        "book": "Ganita Prakash-II",
+        "kind": "NCERT",
+        "topics": [
+          "Geometric Twins",
+          "Operations with Integers",
+          "Finding Common Ground",
+          "Another Peek Beyond the Point",
+          "Connecting the Dots...",
+          "Constructions and Tilings",
+          "Finding the Unknown"
+        ],
+        "code": "gegp2",
+        "source": "https://philoid.com/ncert/book/gegp2"
+      }
+    ],
+    "English": [
+      {
+        "book": "Poorvi",
+        "kind": "NCERT",
+        "topics": [
+          "Unit I: Learning Together – The Day the River Spoke | Try Again | Three Days to See",
+          "Unit 2: Wit and Humour – Animals, Birds, and Dr. Dolittle | A Funny Man | Say the Right Thing",
+          "Unit 3: Dreams and Discoveries – My Brother’s Great Invention | Paper Boats | North, South, East, West",
+          "Unit 4: Travel and Adventure – The Tunnel | Travel | Conquering the Summit",
+          "Unit 5: Bravehearts – A Homage to Our Brave Soldiers | My Dear Soldiers | Rani Abbakka"
+        ],
+        "code": "gepr1",
+        "source": "https://philoid.com/ncert/book/gepr1"
+      }
+    ],
+    "Hindi": [
+      {
+        "book": "Malhar",
+        "kind": "NCERT",
+        "topics": [
+          "माँ, कहाँ एक कहानी (कविता), मेघदूतलक्ष्मण गुप्त",
+          "तीन बुद्धिमान (लोककथा)",
+          "फूल और काँटा (कविता), अयोघ्यासिंह उपाध्याय – हरिऔध",
+          "पानी रे पानी (निबंध), अनुपम मिश्र",
+          "नहीं होना बीमार (कहानी), स्वयं प्रकाश",
+          "गिरिधर कविराय की कुंडलिया (कविता), गिरिधर कविराय",
+          "वर्षी-बाहर (कविता), मुक्तधर पांडेय",
+          "बिरजू महाराज से साक्षात्कार, विद्याधीशो डागा",
+          "नूतनागणा सूरज चंदन (पढ़ने के लिए), चिदिया (कविता), अरसी प्रसाद सिंह",
+          "मीरा के पद (पद), मीरा"
+        ],
+        "code": "ghml1",
+        "source": "https://philoid.com/ncert/book/ghml1"
+      }
+    ],
+    "Art Education": [
+      {
+        "book": "Kriti",
+        "kind": "NCERT",
+        "topics": [
+          "Understanding Emotions",
+          "Say More without Speech — Mime",
+          "Let's Design — Stage Technicals 2",
+          "Story of India's Storytelling Tradition",
+          "Making Music",
+          "Music, Emotions and Creativity",
+          "Ragas and Talas/Taal",
+          "The Music of the People",
+          "Performance",
+          "Dance and Sculpture",
+          "Dance Vocabulary and Techniques",
+          "Dance, You and Creativity",
+          "Personalities",
+          "Natya",
+          "Objects in Icons and Symbols",
+          "Nature's Palette",
+          "How You Feel",
+          "Textiles and Traditions",
+          "The Art of Calligraphy",
+          "Integration of All Art Forms — Sculptures Come Alive!"
+        ],
+        "code": "gekr1",
+        "source": "https://philoid.com/ncert/book/gekr1"
+      }
+    ],
+    "Physical Education": [
+      {
+        "book": "Khel Yatra",
+        "kind": "NCERT",
+        "topics": [
+          "UNIT 1: Foundational Basis of Physical Education and Well-being",
+          "UNIT 2: Physical and Motor Fitness",
+          "UNIT 3: Fundamental Skills of Sports — Badminton",
+          "UNIT 4: Fundamental Skills of Sports — Football",
+          "UNIT 5: Fundamental Skills of Sports — Kabaddi",
+          "UNIT 6: Yoga"
+        ],
+        "code": "geky1",
+        "source": "https://philoid.com/ncert/book/geky1"
+      }
+    ],
+    "Social Science": [
+      {
+        "book": "Exploring Society India and Beyond Part-I",
+        "kind": "NCERT",
+        "topics": [
+          "Geographical Diversity of India",
+          "Understanding the Weather",
+          "Climates of India",
+          "New Beginnings: Cities and States",
+          "The Rise of Empires",
+          "The Age of Reorganisation",
+          "The Gupta Era: An Age of Tireless Creativity",
+          "How the Land Becomes Sacred",
+          "From the Rulers to the RULED: Types of Governments",
+          "The Constitution of India — An Introduction",
+          "From Barter to Money",
+          "Understanding Markets"
+        ],
+        "code": "gees1",
+        "source": "https://philoid.com/ncert/book/gees1"
+      },
+      {
+        "book": "Exploring Society India and Beyond Part-II",
+        "kind": "NCERT",
+        "topics": [
+          "The Story of Indian Farming",
+          "India and Her Neighbours",
+          "Empires and Kingdoms: 6th to 10th Centuries",
+          "Turning Tides: 11th and 12th Centuries",
+          "India, a Home to Many",
+          "The State, the Government, and You",
+          "Infrastructure: Engine of India's Development",
+          "Banks and the Magic of Finance"
+        ],
+        "code": "gees2",
+        "source": "https://philoid.com/ncert/book/gees2"
+      }
+    ],
+    "Science": [
+      {
+        "book": "Curiosity",
+        "kind": "NCERT",
+        "topics": [
+          "The Ever-Evolving World of Science",
+          "Exploring Substances: Acidic, Basic, and Neutral",
+          "Electricity: Circuits and their Components",
+          "The World of Metals and Non-metals",
+          "Changes Around Us: Physical and Chemical",
+          "Adolescence: A Stage of Growth and Change",
+          "Heat Transfer in Nature",
+          "Measurement of Time and Motion",
+          "Life Processes in Animals",
+          "Life Processes in Plants",
+          "Light: Shadows and Reflection",
+          "Earth, Moon, and the Sun"
+        ],
+        "code": "gecu1",
+        "source": "https://philoid.com/ncert/book/gecu1"
+      }
+    ],
+    "Sanskrit": [
+      {
+        "book": "Deepakam",
+        "kind": "NCERT",
+        "topics": [
+          "प्रथमः पाठः — वन्दे भारतमातरम्",
+          "द्वितीयः पाठः — नित्यं पिबामः सुभाषितरसम्",
+          "तृतीयः पाठः — मित्राय नमः",
+          "चतुर्थः पाठः — न लभ्यते चेत् आनलं द्राक्षाफलम्",
+          "पञ्चमः पाठः — सेवा हि परमो धर्मः",
+          "षष्ठः पाठः — क्रीडां वयं श्लोकान् व्याक्ष्यामः",
+          "सप्तमः पाठः — ईशावास्यम् इदं सर्वम्",
+          "अष्टमः पाठः — हितं मनोहारि च दुर्लभं वचः",
+          "नवमः पाठः — अन्नाद् भवन्ति भूतानि",
+          "दशमः पाठः — दशमः कः?",
+          "एकादशः पाठः — दीपः एव दीपः दण्डमानः",
+          "द्वादशः पाठः — वीराङ्गना पन्नाधायाः",
+          "अतिरिक्तम् अध्ययनम् — वर्णमात्रा-परिचयः",
+          "परिशिष्टम् १ — शब्दरूपाणि",
+          "परिशिष्टम् २ — धातुरूपाणि"
+        ],
+        "code": "gsde1",
+        "source": "https://philoid.com/ncert/book/gsde1"
+      }
+    ],
+    "Vocational Education": [
+      {
+        "book": "Kaushal Bodh",
+        "kind": "NCERT",
+        "topics": [
+          "Project 1: Plant Nursery",
+          "Project 2: School Habitat Garden",
+          "Project 3: Tie and Dye",
+          "Project 4: AI Assistant",
+          "Project 5: Storytime with Puppets",
+          "Project 6: Family Health Handbook",
+          "Planning for Kaushal Mela"
+        ],
+        "code": "gekb1",
+        "source": "https://philoid.com/ncert/book/gekb1"
+      }
+    ],
+    "Computational Thinking": [
+      {
+        "book": "Computational Thinking and AI",
+        "kind": "CBSE topics",
+        "topics": [
+          "Abstract thinking",
+          "Pattern recognition",
+          "Logical reasoning",
+          "Algorithmic thinking",
+          "AI domains",
+          "Industry applications",
+          "Data visualisation and analysis",
+          "Bias and ethics"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/CTAI_Pri_2026-27.pdf"
+      }
+    ]
+  },
+  "8": {
+    "Mathematics": [
+      {
+        "book": "Ganita Prakash Part-I",
+        "kind": "NCERT",
+        "topics": [
+          "A Square and A Cube",
+          "Power Play",
+          "A Story of Numbers",
+          "Quadrilaterals",
+          "Number Play",
+          "We Distribute, Yet Things Multiply",
+          "Proportional Reasoning–1"
+        ],
+        "code": "hegp1",
+        "source": "https://philoid.com/ncert/book/hegp1"
+      },
+      {
+        "book": "Ganita Prakash Part-II",
+        "kind": "NCERT",
+        "topics": [
+          "Fractions in Disguise",
+          "The Baudhayana-Pythagoras Theorem",
+          "Proportional Reasoning-2",
+          "Exploring Some Geometric Themes",
+          "Tales by Dots and Lines",
+          "Algebra Play",
+          "Area"
+        ],
+        "code": "hegp2",
+        "source": "https://philoid.com/ncert/book/hegp2"
+      }
+    ],
+    "English": [
+      {
+        "book": "Poorvi",
+        "kind": "NCERT",
+        "topics": [
+          "Unit 1: Wit and Wisdom: The Wit that Won Hearts; A Concrete Example; Wisdom Paves the Way",
+          "Unit 2: Values and Dispositions: A Tale of Valour; Somebody’s Mother; Verghese Kurien",
+          "Unit 3: Mystery and Magic: The Case of the Fifth Word; The Magic Brush of Dreams; Spectacular Wonders",
+          "Unit 4: Environment: The Cherry Tree; Harvest Hymn; Waiting for the Rain",
+          "Unit 5: Science and Curiosity: Feathered Friend; Magnifying Glass; Bibha Chowdhuri"
+        ],
+        "code": "hepr1",
+        "source": "https://philoid.com/ncert/book/hepr1"
+      }
+    ],
+    "Hindi": [
+      {
+        "book": "Malhar",
+        "kind": "NCERT",
+        "topics": [
+          "स्वदेश (कविता) — गायप्रसाद शुक्ल ‘सनेही’",
+          "दो गौरैया (कहानी) — भीष्म साहनी | मित्रलाभ (पढ़ने के लिए) — पंचतंत्र से",
+          "एक आशीर्वाद (कविता) — दुश्यंत कुमार",
+          "हरिहर (पत्र) — भारतेंदु हरिश्चंद्र",
+          "कबीर के दोहे — कबीर | कदम मिलाकर चलना होगा (पढ़ने के लिए) — अटल बिहारी बाजपेयी",
+          "एक टोकरी भर मिट्टी (कहानी) — माधवराव सप्रे",
+          "मत बाँधो (कविता) — महादेवी वर्मा",
+          "नए मेहमान (एकांकी) — उदयशंकर भट्ट",
+          "आदमी का अनुपात (कविता) — गिरिजा कुमार माथुर",
+          "तऱण का स्वप्न (उद्बोधन) — सुभाषचंद्र बोस | भारति, जय, विजय करो! (पढ़ने के लिए) — सूर्यकांत त्रिपाठी ‘निराला’"
+        ],
+        "code": "hhml1",
+        "source": "https://philoid.com/ncert/book/hhml1"
+      }
+    ],
+    "Art Education": [
+      {
+        "book": "Kriti",
+        "kind": "NCERT",
+        "topics": [
+          "THEATRE: Bringing Words Alive — Play Reading",
+          "THEATRE: One Stage, Many Scripts",
+          "THEATRE: From Page to Stage",
+          "THEATRE: Applause and Advice",
+          "MUSIC: Discovering the Elements of Music",
+          "MUSIC: Musical Instruments",
+          "MUSIC: Indian Classical Music",
+          "MUSIC: Inspiration and Imagination",
+          "MUSIC: My World of Music",
+          "DANCE AND MOVEMENT: Inner Dynamics of Dance",
+          "DANCE AND MOVEMENT: Pan Indian Dance Forms",
+          "DANCE AND MOVEMENT: Dance for Well-being",
+          "DANCE AND MOVEMENT: Innovation, Inclusivity and Inspiring Change",
+          "DANCE AND MOVEMENT: A Presentation of Dance and Choreography",
+          "VISUAL ARTS: Elements and Principles of Visual Art and Design",
+          "VISUAL ARTS: Still Life in Colour",
+          "VISUAL ARTS: People in Places",
+          "VISUAL ARTS: Arts of the People, With the People, For the People",
+          "VISUAL ARTS: Campaign for Art Awareness"
+        ],
+        "code": "hekr1",
+        "source": "https://philoid.com/ncert/book/hekr1"
+      }
+    ],
+    "Physical Education": [
+      {
+        "book": "Khel Yatra",
+        "kind": "NCERT",
+        "topics": [
+          "UNIT 1: Foundations of Physical Education and Well-being",
+          "UNIT 2: Physical and Motor Fitness",
+          "UNIT 3: Fundamental Skills of Sports – Athletics",
+          "UNIT 4: Fundamental Skills of Sports – Table Tennis",
+          "UNIT 5: Fundamental Skills of Sports – Volleyball",
+          "UNIT 6: Yoga"
+        ],
+        "code": "heky1",
+        "source": "https://philoid.com/ncert/book/heky1"
+      }
+    ],
+    "Social Science": [
+      {
+        "book": "Exploring Society: India and Beyond · Part I",
+        "kind": "NCERT",
+        "topics": [
+          "Natural Resources and Their Use",
+          "Reshaping India’s Political Map",
+          "The Rise of the Marathas",
+          "The Colonial Era in India",
+          "Universal Franchise and India’s Electoral System",
+          "The Parliamentary System: Legislature and Executive",
+          "Factors of Production"
+        ],
+        "code": "hees1",
+        "source": "https://philoid.com/ncert/book/hees1"
+      },
+      {
+        "book": "Exploring Society: India and Beyond · Part II",
+        "kind": "NCERT",
+        "topics": [
+          "World Geography: Some Glimpses",
+          "India’s Long Road to Independence",
+          "A Journey Through Indian Architecture",
+          "The Role of the Judiciary in Our Society",
+          "Citizenship: Rights and Duties",
+          "Dynamics of Population",
+          "India’s Urban Landscape",
+          "Cultural Currents: 13th to 17th Centuries"
+        ],
+        "code": "hees2",
+        "source": "https://www.tiwariacademy.com/ncert-solutions/class-8/",
+        "slots": 9
+      }
+    ],
+    "Science": [
+      {
+        "book": "Curiosity",
+        "kind": "NCERT",
+        "topics": [
+          "Exploring the Investigative World of Science",
+          "The Invisible Living World: Beyond Our Naked Eye",
+          "Health: The Ultimate Treasure",
+          "Electricity: Magnetic and Heating Effects",
+          "Exploring Forces",
+          "Pressure, Winds, Storms, and Cyclones",
+          "Particulate Nature of Matter",
+          "Nature of Matter: Elements, Compounds, and Mixtures",
+          "The Amazing World of Solutes, Solvents, and Solutions",
+          "Light: Mirrors and Lenses",
+          "Keeping Time with the Skies",
+          "How Nature Works in Harmony",
+          "Our Home: Earth, a Unique Life Sustaining Planet"
+        ],
+        "code": "hecu1",
+        "source": "https://philoid.com/ncert/book/hecu1"
+      }
+    ],
+    "Sanskrit": [
+      {
+        "book": "Deepakam",
+        "kind": "NCERT",
+        "topics": [
+          "प्रथमः पाठः — संगच्छध्वं संवदध्वम्",
+          "द्वितीयः पाठः — अल्पानामपि वस्तूनां संहतिः कार्यसाधिका",
+          "तृतीयः पाठः — सुभाषितरसं पीत्वा जीवनं सफलं कुरु",
+          "चतुर्थः पाठः — प्रणम्यौ देशभक्तोऽयं गोपबन्दुर्महामनाः",
+          "पञ्चमः पाठः — गीता सुगीता कर्तव्या",
+          "षष्ठः पाठः — डिजिभारतम् – युगपरिवर्तनम्",
+          "सप्तमः पाठः — मञ्जुलमञ्जूषा सुन्दरसुभाषा",
+          "अष्टमः पाठः — पश्यत कोणमैशान्यं भारतस्य मनोहरम्",
+          "नवमः पाठः — कोऽरुक् ? कोऽरुक् ? कोऽरुक् ?",
+          "दशमः पाठः — सन्निमित्ते वरं त्यागः (क-भागः)",
+          "एकादशः पाठः — सन्निमित्ते वरं त्यागः (ख-भागः)",
+          "द्वादशः पाठः — सम्यग्वर्णप्रयोगेण ब्रह्मलोके महीयते",
+          "त्रयोदशः पाठः — वर्णोच्चारण-शिक्षा १",
+          "(क) परिशिष्टम् १ — व्याकरणम्",
+          "(ख) परिशिष्टम् २ — शब्दरूपाणि",
+          "(ग) परिशिष्टम् ३ — धातुरूपाणि"
+        ],
+        "code": "hsde1",
+        "source": "https://philoid.com/ncert/book/hsde1"
+      }
+    ],
+    "Vocational Education": [
+      {
+        "book": "Kaushal Bodh",
+        "kind": "NCERT",
+        "topics": [
+          "Project 1: Hydroponics: Growing Plants without Soil",
+          "Project 2: Feeding and Caring for Farm Animals",
+          "Project 3: Working with Wood and Bamboo",
+          "Project 4: Home Automation",
+          "Project 5: Water Audit for Water Management",
+          "Project 6: Creating Advertisements",
+          "Planning for Kaushal Mela",
+          "Annexure"
+        ],
+        "code": "hekb1",
+        "source": "https://philoid.com/ncert/book/hekb1"
+      }
+    ],
+    "Computational Thinking": [
+      {
+        "book": "Computational Thinking and AI",
+        "kind": "CBSE topics",
+        "topics": [
+          "Abstract thinking",
+          "Pattern recognition",
+          "Logical reasoning",
+          "Algorithmic thinking",
+          "AI project lifecycle",
+          "Applied AI",
+          "Data and fairness",
+          "Responsible AI"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/CTAI_Pri_2026-27.pdf"
+      }
+    ]
+  },
+  "9": {
+    "Hindi": [
+      {
+        "book": "Ganga",
+        "kind": "NCERT",
+        "topics": [
+          "दो बैलों की कथा (प्रेमचंद)",
+          "क्या लिखूँ? (पदुमलाल पुन्नालाल बख्शी)",
+          "संवादहीन (शेखर जोशी)",
+          "ऐसी भी बातें होती हैं (लता मंगेशकर से साक्षात्कार) (यतींद्र मिश्र)",
+          "आखिरी चट्टान तक (मोहन राकेश)",
+          "रीढ़ की हड्डी (जगदीशचंद्र माथुर)",
+          "मैं और मेरा देश (कन्हैयालाल मिश्र 'प्रभाकर')",
+          "पद (रैदास)",
+          "राम-लक्ष्मण-परशुराम संवाद (तुलसीदास)",
+          "भारति, जय, विजयकरे! (सूर्यकांत त्रिपाठी 'निराला')",
+          "झाँसी की रानी (सुभद्रा कुमारी चौहान)",
+          "घर की याद (भवानीप्रसाद मिश्र)"
+        ],
+        "code": "ihga1",
+        "source": "https://philoid.com/ncert/book/ihga1"
+      }
+    ],
+    "Science": [
+      {
+        "book": "Exploration",
+        "kind": "NCERT",
+        "topics": [
+          "Exploration: Entering the World of Secondary Science",
+          "Cell: The Building Block of Life",
+          "Tissues in Action",
+          "Describing Motion Around Us",
+          "Exploring Mixtures and their Separation",
+          "How Forces Affect Motion",
+          "Work, Energy, and Simple Machines",
+          "Journey Inside the Atom",
+          "Atomic Foundations of Matter",
+          "Sound Waves: Characteristics and Applications",
+          "Reproduction: How Life Continues",
+          "Patterns in Life: Diversity and Classification",
+          "Earth as a System: Energy, Matter, and Life"
+        ],
+        "code": "iesc1",
+        "source": "https://philoid.com/ncert/book/iesc1"
+      }
+    ],
+    "Sanskrit": [
+      {
+        "book": "Sharada",
+        "kind": "NCERT",
+        "topics": [
+          "सत्यं शिवं सुन्दरं संस्कृतम्",
+          "सुखस्य मूलं धर्मः धर्मस्य मूलम् अर्थः",
+          "आत्मवत्सर्वभूतेषु यः पश्यति सः पण्डितः",
+          "न खलु वयस्तेजसो हेतुः",
+          "एषा सा कृतकबुद्धिः मानवबुद्धेः सहकरी",
+          "मनःपूतं समाचरेत्",
+          "उपायं चिन्तयेत् प्राज्ञस्तथापायं च चिन्तयेत्",
+          "अन्नाद् आनन्दं प्रति",
+          "कृतं प्रतिकृतं भूयादेष धर्मः सनातनः",
+          "णमो अरिहन्ताणम्",
+          "वर्णोच्चारण-शिक्षा २",
+          "अन्वयः",
+          "समासः",
+          "वाच्यम",
+          "शब्दरूपाणि",
+          "धातुरूपाणि"
+        ],
+        "code": "ihsh1",
+        "source": "https://philoid.com/ncert/book/ihsh1"
+      }
+    ],
+    "Art Education": [
+      {
+        "book": "Madhurima",
+        "kind": "NCERT",
+        "topics": [
+          "Introduction to the History of Arts",
+          "The Stage Is Yours",
+          "Symbols and Metaphors on Stage",
+          "Creativity in Light and Sound",
+          "From Vision to Performance: Direction and Acting",
+          "Music and Us",
+          "The Science of Music",
+          "Rāga and Tāla",
+          "Music Travels Around the World",
+          "Components of Dance",
+          "Dance as Visual Storytelling",
+          "Cultural Connections Through Dance",
+          "Dance Choreography",
+          "Exploring the Fundamentals of Visual Arts",
+          "Mediums and Techniques in Visual Art",
+          "Visual Composition",
+          "Branches of Visual Arts"
+        ],
+        "code": "iemr1",
+        "source": "https://philoid.com/ncert/book/iemr1"
+      }
+    ],
+    "Physical Education & Well Being": [
+      {
+        "book": "Khel Praveen",
+        "kind": "NCERT",
+        "topics": [
+          "Physical Education and Well-being",
+          "History and Culture of Physical Education in India",
+          "Careers in Physical Education",
+          "Fitness and its Components",
+          "Understanding Our Body",
+          "Cardiorespiratory System",
+          "Growth, Development and Maturation",
+          "First Aid",
+          "Olympic Values",
+          "The Ancient Olympic Games",
+          "The Modern Olympic Games",
+          "Sports and Inclusivity",
+          "Sports and Disability",
+          "Disability Etiquettes: Respecting Everyone with Dignity",
+          "Young Athlete",
+          "Women in Sports",
+          "Age is Just a Number",
+          "Indigenous Martial Arts and Sport",
+          "Combat Sports",
+          "Outdoor Sports",
+          "Samagra Svāsthya (Yoga for Holistic Health)",
+          "Yogamaya Jīvana (Lifestyle for Holistic Health)",
+          "Yoga for Personal Excellence"
+        ],
+        "code": "iehp1",
+        "source": "https://www.tiwariacademy.com/ncert-solutions/class-9/physical-education/",
+        "slots": 6
+      }
+    ],
+    "Kaushal Vikas": [
+      {
+        "book": "Kaushal Vikas",
+        "kind": "NCERT",
+        "topics": [
+          "Introduction to Agricultural Practices",
+          "Rooftop Gardening",
+          "Precision Farming",
+          "Additional vocations · Life forms",
+          "Shaping Materials",
+          "Construction",
+          "Apparel",
+          "Additional vocations · Materials and machines",
+          "Personal and Lifestyle Services",
+          "Healthcare",
+          "Tourism",
+          "Additional vocations · Human services"
+        ],
+        "code": "iekv1",
+        "source": "https://philoid.com/ncert/book/iekv1"
+      }
+    ],
+    "Urdu": [
+      {
+        "book": "Jamuna",
+        "kind": "NCERT",
+        "topics": [
+          "پنچایت (منشی پریم چند)",
+          "ماموں اجمیری (انتظار حسین)",
+          "غالب کے خطوط (مرزا غالب)",
+          "اجنتا اور ایلورا (سید مبارک الدین رفعت)",
+          "مالی خواندگی (ادارہ)",
+          "میاں نصیر الدین (کرشنا سوبتی)",
+          "جگ میں آ کر ادھر ادھر دیکھا (خواجہ میر درد دہلوی)",
+          "اشک آنکھوں میں کب نہیں آتا (میر تقی میر)",
+          "تیر کھانے کی ہوس ہے تو جگر پیدا کر (امیر مینائی)",
+          "اللہ اگر توفیق نہ دے انسان کے بس کا کام نہیں (چکبست برج نارائن آبادی)",
+          "درانتی کا ایک سین (برج نارائن چکبست)",
+          "انتظار (اختر الایمان)",
+          "عورت (کیفی اعظمی)",
+          "آغاز داستان (سحرالبیان) (میر حسن)",
+          "ذہن کا کوئی نور پاش خیال (نریش کمار شاد)"
+        ],
+        "code": "iuju1",
+        "source": "https://philoid.com/ncert/book/iuju1"
+      }
+    ],
+    "Social Science": [
+      {
+        "book": "Understanding Society India and Beyond",
+        "kind": "NCERT",
+        "topics": [
+          "Understanding Social Science",
+          "Shaping of the Earth’s Surface",
+          "Atmosphere and Climate",
+          "Early Humans and Beginning of Civilisation",
+          "State and Society up to 1000 CE",
+          "Democracy",
+          "Elections",
+          "Building Blocks in Economics: The Problem of Choice",
+          "The Price Puzzle: What Drives the Market"
+        ],
+        "code": "iest1",
+        "source": "https://philoid.com/ncert/book/iest1"
+      },
+      {
+        "book": "Understanding Society: India and Beyond · Part II",
+        "kind": "NCERT",
+        "topics": [
+          "Oceans and Life",
+          "Life on Earth",
+          "Resistance and Resilience (1000–1700 CE)",
+          "Governance and Public Policy",
+          "Managing Your Personal Finances",
+          "From Ideas to Startups"
+        ],
+        "source": "https://www.tiwariacademy.com/ncert-solutions/class-9/"
+      }
+    ],
+    "Mathematics": [
+      {
+        "book": "Ganita Manjari · Part I",
+        "kind": "NCERT",
+        "topics": [
+          "Orienting Yourself: The Use of Coordinates",
+          "Introduction to Linear Polynomials",
+          "The World of Numbers",
+          "Exploring Algebraic Identities",
+          "I’m Up and Down, and Round and Round",
+          "Measuring Space: Perimeter and Area",
+          "The Mathematics of Maybe: Introduction to Probability",
+          "Predicting What Comes Next: Exploring Sequences and Progressions"
+        ],
+        "code": "iemh1",
+        "source": "https://www.tiwariacademy.com/ncert-solutions/class-9/"
+      },
+      {
+        "book": "Ganita Manjari · Part II",
+        "kind": "NCERT",
+        "topics": [
+          "Propositions and their Converses",
+          "How Quantities Combine: Understanding Data",
+          "The World of Algorithms",
+          "Quadrilaterals",
+          "Two Variables, One Line",
+          "Math of Space: Surface Area and Volume"
+        ],
+        "offset": 8,
+        "source": "https://www.tiwariacademy.com/ncert-solutions/class-9/"
+      }
+    ],
+    "English": [
+      {
+        "book": "Kaveri",
+        "kind": "NCERT",
+        "topics": [
+          "How I Taught My Grandmother to Read + Bharat Our Land",
+          "The Pot Maker + Gifts of Grace: Honouring Our Vocations",
+          "Winds of Change + Canvas of Soil",
+          "Vitamin-M + I Cannot Remember My Mother",
+          "The World of Limitless Possibilities + Nine Gold Medals",
+          "Twin Melodies + A Friend Found in Music",
+          "Carrier of Words + Words",
+          "Follow That Dream + Believe in Yourself"
+        ],
+        "code": "iebe1",
+        "source": "https://www.tiwariacademy.com/ncert-solutions/class-9/english/"
+      }
+    ],
+    "Mathematics at Advanced Level": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Sets",
+          "Logarithms",
+          "Relations and functions",
+          "Coordinate geometry",
+          "Combinatorics",
+          "Progressions"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/MathsAd_SecP1_2026-27.pdf"
+      }
+    ],
+    "Science at Advanced Level": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Measurement",
+          "Motion through experience",
+          "Newton’s laws of motion",
+          "Advanced simple machines",
+          "Work and energy",
+          "Atomic structure",
+          "Chemical bonding",
+          "Mixtures and separation",
+          "Microscopy",
+          "Biotechnology"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/ScienceAd_SecP1_2026-27.pdf"
+      }
+    ],
+    "Computer Applications": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "IT fundamentals",
+          "Cyber safety",
+          "Office tools"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Computer_Applications_SecP1IX_2026-27.pdf"
+      }
+    ],
+    "Home Science": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Scope of home science",
+          "Human development",
+          "Family and values",
+          "Nutrition and health",
+          "Fibres and fabrics",
+          "Resource management",
+          "Safety and emergencies"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Home_Science_SecP1IX_2026-27.pdf"
+      }
+    ],
+    "Elements of Business": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Business fundamentals",
+          "Operations",
+          "Setting up a business",
+          "Business functions"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Elements_of_Business_SecP1IX_2026-27.pdf"
+      }
+    ],
+    "Elements of Book Keeping & Accountancy": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Bookkeeping",
+          "Accounting equations",
+          "Debits and credits",
+          "Journal",
+          "Ledger",
+          "Cash transactions",
+          "Trial balance"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Elements_of_BK_Acc_SecP1IX_2026-27.pdf"
+      }
+    ],
+    "National Cadet Corps (NCC)": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Organisation of NCC",
+          "National integration",
+          "Civil affairs",
+          "Drill",
+          "Adventure activities",
+          "Personality and leadership"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/NCC_SecP1IX_2026-27.pdf"
+      }
+    ],
+    "Painting": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Art terminology",
+          "Elements of design",
+          "Indian art history",
+          "Painting practice",
+          "Portfolio"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Painting_SecP1IX_2026-27.pdf"
+      }
+    ],
+    "Skill · Retail": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Introduction to retail",
+          "Receiving and storing goods",
+          "Stock levels",
+          "Customer service"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/401-RETAIL-IX.pdf"
+      }
+    ],
+    "Skill · Information Technology": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "IT and IT-enabled services",
+          "Keyboarding and data entry",
+          "Digital documents",
+          "Spreadsheets",
+          "Presentations"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/402-IT-IX.pdf"
+      }
+    ],
+    "Skill · Introduction To Financial Markets": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Money",
+          "Exchange systems",
+          "Properties of money",
+          "Financial planning",
+          "Income",
+          "Expenses",
+          "Banking",
+          "Saving",
+          "Goals",
+          "Systematic investment",
+          "Budgeting"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/405-FMM-IX.pdf"
+      }
+    ],
+    "Skill · Introduction To Tourism": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Tourism fundamentals",
+          "Tourism businesses",
+          "Tourism products"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/406-INTRODUCTION_TOURISM-IX.pdf"
+      }
+    ],
+    "Skill · Beauty And Wellness": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Beauty and wellness",
+          "Manicure and pedicure",
+          "Mehendi",
+          "Hair care"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/407-BEAUTY_AND_WELLNESS-IX.pdf"
+      }
+    ],
+    "Skill · Front Office Operations": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Tourism",
+          "Indian destinations",
+          "Tourism impacts",
+          "Hotels and classification"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/410-FRONT_OFFICE_OPERATIONS-IX.pdf"
+      }
+    ],
+    "Skill · Marketing And Sales": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Marketing and sales",
+          "Markets",
+          "Selling",
+          "Consumers and customers"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/412-MARKETING_SALES_IX.pdf"
+      }
+    ],
+    "Skill · Artificial Intelligence": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "AI project cycle and ethics",
+          "Data literacy",
+          "Statistics and probability",
+          "Generative AI",
+          "Python"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/sec/417-AI-IX.pdf"
+      }
+    ],
+    "Arabic": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Assamese": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Bahasa Melayu": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Bengali": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Bhoti": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Bhutia": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Bodo": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Dogri": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "French": [
+      {
+        "book": "Entre Jeunes · Prescribed lessons",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/French_SecP1_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Lesson 1",
+          "Lesson 2",
+          "Lesson 3",
+          "Lesson 4",
+          "Lesson 5",
+          "Lesson 6",
+          "Lesson 7",
+          "Lesson 8"
+        ],
+        "offset": 0
+      }
+    ],
+    "German": [
+      {
+        "book": "Beste Freunde B1.1",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/German_SecP1_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Celebration",
+          "Shopping and consumption",
+          "Feelings and relationships",
+          "A city tour of Hamburg",
+          "Relationships and conflicts"
+        ],
+        "offset": 0
+      }
+    ],
+    "Gujarati": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Gurung": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Japanese": [
+      {
+        "book": "Minna no Nihongo · Indian edition",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Japanese_SecP1_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Lesson 1",
+          "Lesson 2",
+          "Lesson 3",
+          "Lesson 4",
+          "Lesson 5",
+          "Lesson 6",
+          "Lesson 7",
+          "Lesson 8",
+          "Lesson 9",
+          "Lesson 10",
+          "Lesson 11",
+          "Lesson 12"
+        ],
+        "offset": 0
+      },
+      {
+        "book": "Nihongo Challenge · N5",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Japanese_SecP1_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Kanji 1–10",
+          "Kanji 11–20",
+          "Kanji 21–30",
+          "Kanji 31–40",
+          "Kanji 41–50"
+        ],
+        "offset": 0
+      }
+    ],
+    "Kannada": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Kashmiri": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Kokborok": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Konkani": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Lepcha": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Limboo": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Malayalam": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Manipuri": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Marathi": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Maithili": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Mizo": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Nepali": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Odia": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Persian": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Punjabi": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Rai": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Russian": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Santhali": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Sindhi": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Spanish": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Sherpa": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Tamang": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Tamil": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Tangkhul": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Telugu AP": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Telugu Telangana": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Tibetan": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Thai": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Carnatic Music (Vocal)": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Musical vocabulary",
+          "Rhythm and tala",
+          "Notation",
+          "Composers and traditions",
+          "Listening practice",
+          "Voice and rendition"
+        ]
+      }
+    ],
+    "Carnatic Music (Melodic Instruments)": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Musical vocabulary",
+          "Rhythm and tala",
+          "Notation",
+          "Composers and traditions",
+          "Listening practice",
+          "Instrument technique and performance"
+        ]
+      }
+    ],
+    "Carnatic Music (Percussion Instruments)": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Musical vocabulary",
+          "Rhythm and tala",
+          "Notation",
+          "Composers and traditions",
+          "Listening practice",
+          "Instrument technique and performance"
+        ]
+      }
+    ],
+    "Hindustani Music (Vocal)": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Musical vocabulary",
+          "Rhythm and tala",
+          "Notation",
+          "Composers and traditions",
+          "Listening practice",
+          "Voice and rendition"
+        ]
+      }
+    ],
+    "Hindustani Music (Melodic Instruments)": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Musical vocabulary",
+          "Rhythm and tala",
+          "Notation",
+          "Composers and traditions",
+          "Listening practice",
+          "Instrument technique and performance"
+        ]
+      }
+    ],
+    "Hindustani Music (Percussion Instruments)": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Musical vocabulary",
+          "Rhythm and tala",
+          "Notation",
+          "Composers and traditions",
+          "Listening practice",
+          "Instrument technique and performance"
+        ]
+      }
+    ],
+    "Skill · Security": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Introduction to Security",
+          "Basic drill",
+          "Disaster response",
+          "Workplace communication",
+          "Project and reflection"
+        ]
+      }
+    ],
+    "Skill · Automotive": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Introduction to Automotive",
+          "Automobile components",
+          "Tools",
+          "Workplace communication",
+          "Project and reflection"
+        ]
+      }
+    ],
+    "Skill · Agriculture": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Introduction to Agriculture",
+          "Agricultural production",
+          "Horticulture",
+          "Workplace communication",
+          "Project and reflection"
+        ]
+      }
+    ],
+    "Skill · Food Production": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Introduction to Food Production",
+          "Cookery",
+          "Cooking methods",
+          "Workplace communication",
+          "Project and reflection"
+        ]
+      }
+    ],
+    "Skill · Banking And Insurance": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Introduction to Banking And Insurance",
+          "Negotiable instruments",
+          "Bank lending",
+          "Workplace communication",
+          "Project and reflection"
+        ]
+      }
+    ],
+    "Skill · Healthcare": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Introduction to Healthcare",
+          "Hospital structure",
+          "Care planning",
+          "Workplace communication",
+          "Project and reflection"
+        ]
+      }
+    ],
+    "Skill · Apparel": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Introduction to Apparel",
+          "Design principles",
+          "Hand embroidery",
+          "Workplace communication",
+          "Project and reflection"
+        ]
+      }
+    ],
+    "Skill · Multi-Media": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Introduction to Multi-Media",
+          "Surfaces and materials",
+          "Shading and texturing",
+          "Workplace communication",
+          "Project and reflection"
+        ]
+      }
+    ],
+    "Skill · Multi Skill Foundation Course": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Introduction to Multi Skill Foundation Course",
+          "Engineering workshop",
+          "Energy and environment",
+          "Workplace communication",
+          "Project and reflection"
+        ]
+      }
+    ],
+    "Skill · Physical Activity Trainer": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Introduction to Physical Activity Trainer",
+          "Role of an activity facilitator",
+          "Assessment",
+          "Workplace communication",
+          "Project and reflection"
+        ]
+      }
+    ],
+    "Skill · Data Science": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Introduction to Data Science",
+          "Statistics",
+          "Distributions",
+          "Workplace communication",
+          "Project and reflection"
+        ]
+      }
+    ],
+    "Skill · Electronics & Hardware": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Introduction to Electronics & Hardware",
+          "Electrical components and motors",
+          "Mixer and grinder maintenance",
+          "Workplace communication",
+          "Project and reflection"
+        ]
+      }
+    ],
+    "Skill · Foundation Skills For Sciences (Pharmaceutical & Biotechnology)": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Introduction to Foundation Skills For Sciences (Pharmaceutical & Biotechnology)",
+          "Scientific sales",
+          "Standard procedures",
+          "Workplace communication",
+          "Project and reflection"
+        ]
+      }
+    ],
+    "Skill · Designthinking": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Introduction to Designthinking",
+          "Communication",
+          "Stories",
+          "Workplace communication",
+          "Project and reflection"
+        ]
+      }
+    ]
+  },
+  "10": {
+    "Mathematics": [
+      {
+        "book": "Mathematics",
+        "kind": "NCERT",
+        "topics": [
+          "Real Numbers",
+          "Polynomials",
+          "Pair of Linear Equations in Two Variables",
+          "Quadratic Equations",
+          "Arithmetic Progressions",
+          "Triangles",
+          "Coordinate Geometry",
+          "Introduction to Trigonometry",
+          "Some Applications of Trigonometry",
+          "Circles",
+          "Areas Related to Circles",
+          "Surface Areas and Volumes",
+          "Statistics",
+          "Probability"
+        ],
+        "code": "jemh1",
+        "source": "https://philoid.com/ncert/book/jemh1"
+      }
+    ],
+    "Science": [
+      {
+        "book": "Science",
+        "kind": "NCERT",
+        "topics": [
+          "Chemical Reactions and Equations",
+          "Acids, Bases and Salts",
+          "Metals and Non-metals",
+          "Carbon and its Compounds",
+          "Life Processes",
+          "Control and Coordination",
+          "How do Organisms Reproduce?",
+          "Heredity",
+          "Light – Reflection and Refraction",
+          "The Human Eye and the Colourful World",
+          "Electricity",
+          "Magnetic Effects of Electric Current",
+          "Our Environment"
+        ],
+        "code": "jesc1",
+        "source": "https://philoid.com/ncert/book/jesc1"
+      }
+    ],
+    "Social Science": [
+      {
+        "book": "India and the Contemporary World-II",
+        "kind": "NCERT",
+        "topics": [
+          "The rise of nationalism in Europe",
+          "The nationalist movement in Indo-China",
+          "Nationalism in India",
+          "The making of a global world",
+          "The age of industrialisation"
+        ],
+        "code": "jess3",
+        "source": "https://philoid.com/ncert/book/jess3"
+      },
+      {
+        "book": "Contemporary India",
+        "kind": "NCERT",
+        "topics": [
+          "Resources and development",
+          "Forest and wildlife resources",
+          "Water resources",
+          "Agriculture",
+          "Minerals and energy resources",
+          "Manufacturing industries",
+          "Life lines of national economy"
+        ],
+        "code": "jess1",
+        "source": "https://philoid.com/ncert/book/jess1"
+      },
+      {
+        "book": "Democratic Politics",
+        "kind": "NCERT",
+        "topics": [
+          "Power-sharing",
+          "Federalism",
+          "Gender, Religion and Caste",
+          "Political Parties",
+          "Outcomes of Democracy"
+        ],
+        "code": "jess4",
+        "source": "https://philoid.com/ncert/book/jess4"
+      },
+      {
+        "book": "Understanding Economic Development",
+        "kind": "NCERT",
+        "topics": [
+          "Development",
+          "Sectors of the Indian economy",
+          "Money and credit",
+          "Globalisation and the Indian economy",
+          "Consumer rights"
+        ],
+        "code": "jess2",
+        "source": "https://philoid.com/ncert/book/jess2"
+      }
+    ],
+    "English - Language and Literature": [
+      {
+        "book": "First Flight",
+        "kind": "NCERT",
+        "topics": [
+          "A Letter to God · Dust of Snow / Fire and Ice",
+          "Nelson Mandela Long Walk to Freedom · A Tiger in the Zoo",
+          "Two Stories about Flying · How to Tell Wild Animals / The Ball Poem",
+          "From the Diary of Anne Frank · Amanda!",
+          "Glimpses of India",
+          "Mijbil the Otter · The Trees",
+          "Madam rides the Bus · Fog",
+          "The Sermon at Benares · The Tale of Custard the Dragon",
+          "The Proposal · For Anne Gregory"
+        ],
+        "code": "jeff1",
+        "source": "https://philoid.com/ncert/book/jeff1"
+      },
+      {
+        "book": "Footprints Without Feet",
+        "kind": "NCERT",
+        "topics": [
+          "A Triumph of Surgery (JAMES HERRIOT)",
+          "The Thief's Story (RUSKIN BOND)",
+          "The Midnight Visitor (ROBERT ARTHUR)",
+          "A Question of Trust (VICTOR CANNING)",
+          "Footprints without Feet (H.G. WELLS)",
+          "The Making of a Scientist (ROBERT W. PETERSON)",
+          "The Necklace (GUY DE MAUPASSANT)",
+          "Bholi (K.A. ABBAS)",
+          "The Book That Saved the Earth (CLAIRE BOIKO)"
+        ],
+        "code": "jefp1",
+        "source": "https://philoid.com/ncert/book/jefp1"
+      },
+      {
+        "book": "Words and Expressions 2",
+        "kind": "NCERT",
+        "topics": [
+          "A Letter to God",
+          "Nelson Mandela: Long Walk to Freedom",
+          "Two Stories About Flying",
+          "From the Diary of Anne Frank",
+          "Glimpses of India",
+          "Mijbil the Otter",
+          "Madam Rides the Bus",
+          "The Sermon at Benares",
+          "The Proposal"
+        ],
+        "code": "jewe2",
+        "source": "https://philoid.com/ncert/book/jewe2"
+      }
+    ],
+    "Hindi Course-A": [
+      {
+        "book": "Kshitij-2",
+        "kind": "NCERT",
+        "topics": [
+          "सूरदास — ऊधौ, तुम हौ अति बड़भागी; मन की मन ही माँझ रही; हमारे हरि हारिल की लकरी; हरि हैं राजनीति पढ़ि आए",
+          "तुलसीदास — राम-लक्ष्मण-परशुराम संवाद",
+          "जयशंकर प्रसाद — आत्मकथ्य",
+          "सूर्यकांत त्रिपाठी ‘निराला’ — उत्साह; अट नहीं रही है",
+          "नागार्जुन — यह दंतुरित मुसकान; फसल",
+          "मंगलेश डबराल — संगतकार",
+          "स्वयं प्रकाश — नेताजी का चश्मा",
+          "रामवृक्ष बेनीपुरी — बालगोबिन भगत",
+          "यशपाल — लखनवी अंदाज़",
+          "मन्नू भंडारी — एक कहानी यह भी",
+          "यतींद्र मिश्र — नौबतखाने में इबादत",
+          "भदंत आनंद कौसल्यायन — संस्कृति"
+        ],
+        "code": "jhks1",
+        "source": "https://philoid.com/ncert/book/jhks1"
+      },
+      {
+        "book": "Kritika",
+        "kind": "NCERT",
+        "topics": [
+          "माता का अँचल (शिवपूजन सहाय)",
+          "साना-साना हाथ जोड़ि... (मधु कांकरिया)",
+          "मैं क्यों लिखता हूँ? (अज्ञेय)"
+        ],
+        "code": "jhkr1",
+        "source": "https://philoid.com/ncert/book/jhkr1"
+      }
+    ],
+    "Hindi Course-B": [
+      {
+        "book": "Sparsh",
+        "kind": "NCERT",
+        "topics": [
+          "साखी (कबीर)",
+          "पद (मीरा)",
+          "मनुष्यता (मैथिलीशरण गुप्त)",
+          "पर्वत प्रदेश में पावस (सुमित्रानंदन पंत)",
+          "तोप (वीरेन डंगवाल)",
+          "कर चले हम फ़िदा (कैफ़ी आज़मी)",
+          "आत्मत्राण (रवींद्रनाथ ठाकुर)",
+          "बड़े भाई साहब (प्रेमचंद)",
+          "डायरी का एक पन्ना (सीताराम सेकसरिया)",
+          "तताँरा-वामीरो कथा (लीलाधर मंडलोई)",
+          "तीसरी कसम के शिल्पकार शैलेंद्र (प्रहलाद अग्रवाल)",
+          "अब कहाँ दूसरे के दुख से दुखी होने वाले (निदा फ़ाज़ली)",
+          "पतझर में टूटी पत्तियाँ : (I) गिन्नी का सोना (II) झेन की देन (रवींद्र केलेकर)",
+          "कारतूस (एकांकी) (हबीब तनवीर)"
+        ],
+        "code": "jhsp1",
+        "source": "https://philoid.com/ncert/book/jhsp1"
+      },
+      {
+        "book": "Sanchayan Bhag-2",
+        "kind": "NCERT",
+        "topics": [
+          "मिथिलेश्वर- हरिहर काक",
+          "गुरदयाल सिह- सपनों के-से दिन",
+          "राही मासूम रजा- टोपी शुक्ला"
+        ],
+        "code": "jhsy1",
+        "source": "https://philoid.com/ncert/book/jhsy1"
+      }
+    ],
+    "Sanskrit": [
+      {
+        "book": "Shemushi",
+        "kind": "NCERT",
+        "topics": [
+          "शुचिपर्यावरणम्",
+          "बुद्धिर्बलवती सदा",
+          "शिशुलालनम्",
+          "जननी तुल्यवत्सला",
+          "सुभाषितानि",
+          "सौहार्दं प्रकृतेः शोभा",
+          "विचित्रः साक्षी",
+          "सूक्तयः",
+          "भूकम्पविभीषिका",
+          "अन्योक्तयः"
+        ],
+        "code": "jhsk1",
+        "source": "https://philoid.com/ncert/book/jhsk1"
+      },
+      {
+        "book": "Vyakaranavithi",
+        "kind": "NCERT",
+        "topics": [
+          "वर्ण विचार",
+          "संज्ञा एवं परिभाषा प्रकरण",
+          "सन्धि",
+          "शब्दरूप सामान्य परिचय",
+          "धातुरूप सामान्य परिचय",
+          "उपसर्ग",
+          "अव्यय",
+          "प्रत्यय",
+          "समास परिचय",
+          "कारक और विभक्ति",
+          "वाच्य परिवर्तन",
+          "रचना प्रयोग"
+        ],
+        "code": "jhva1",
+        "source": "https://philoid.com/ncert/book/jhva1"
+      }
+    ],
+    "Health and Physical Education": [
+      {
+        "book": "Health and Physical Education",
+        "kind": "NCERT",
+        "topics": [
+          "Physical Education: Relation with other Subjects",
+          "Effects of Physical Activities on Human Body",
+          "Growth and Development during Adolescence",
+          "Individual Games and Sports I",
+          "Individual Games and Sports II",
+          "Team Games and Sports I",
+          "Team Games and Sports II",
+          "Yoga for Healthy Living",
+          "Dietary Considerations and Food Quality",
+          "Safety Measures for Healthy Living",
+          "Healthy Community Living",
+          "Social Health",
+          "Agencies and Awards Promoting Health, Sports and Yoga"
+        ],
+        "code": "jehp1",
+        "source": "https://philoid.com/ncert/book/jehp1"
+      }
+    ],
+    "Computer Applications": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Networking",
+          "HTML",
+          "Cyber ethics"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Computer_Applications_SecP1X_2026-27.pdf"
+      }
+    ],
+    "Home Science": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Human development",
+          "Time and energy",
+          "Food and personal hygiene",
+          "Meal planning",
+          "Consumer education and food safety",
+          "Fabric care"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Home_Science_SecP1X_2026-27.pdf"
+      }
+    ],
+    "Elements of Business": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Joint stock companies",
+          "Business finance",
+          "Communication",
+          "Selling and distribution",
+          "Large retailers",
+          "Sales"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Elements_of_Business_SecP1X_2026-27.pdf"
+      }
+    ],
+    "Elements of Book Keeping and Accountancy": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Capital and revenue",
+          "Depreciation",
+          "Bank reconciliation",
+          "Bills of exchange",
+          "Final accounts",
+          "Incomplete records"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Elements_of_BK_Acc_SecP1X_2026-27.pdf"
+      }
+    ],
+    "National Cadet Corps (NCC)": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Organisation of NCC",
+          "National integration",
+          "Civil affairs",
+          "Drill",
+          "Adventure activities",
+          "Personality and leadership"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/NCC_SecP1X_2026-27.pdf"
+      }
+    ],
+    "Painting": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Art terminology",
+          "Elements of design",
+          "Indian art history",
+          "Painting practice",
+          "Portfolio"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Painting_SecP1_2026-27.pdf"
+      }
+    ],
+    "Art Education": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Visual arts",
+          "Music",
+          "Drama",
+          "Dance",
+          "Craft",
+          "Creative writing"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Art_Education_SecP1_2026-27.pdf"
+      }
+    ],
+    "Work Experience": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Community needs",
+          "Planning a project",
+          "Practical work",
+          "Project evaluation"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Work_Experience_SecP1_2026-27.pdf"
+      }
+    ],
+    "Skill · Retail": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Delivery of goods",
+          "Retail operations",
+          "Merchandise planning",
+          "Store security and housekeeping"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/401-RETAIL-X.pdf"
+      }
+    ],
+    "Skill · Information Technology": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Advanced documents",
+          "Advanced spreadsheets",
+          "Databases",
+          "Healthy and secure workplaces"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/402-IT-X.pdf"
+      }
+    ],
+    "Skill · Security": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Basic drill",
+          "Disaster response",
+          "Security laws",
+          "IT basics",
+          "Email",
+          "First aid"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/403-SECURITY-X.pdf"
+      }
+    ],
+    "Skill · Automotive": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Automobile components",
+          "Tools",
+          "Vehicle servicing",
+          "Customer care",
+          "Innovation",
+          "Service manuals"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/404-AUTOMOTIVE-X.pdf"
+      }
+    ],
+    "Skill · Introduction To Financial Markets": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Investment basics",
+          "Securities",
+          "Primary markets",
+          "Secondary markets",
+          "Derivatives",
+          "Depositories",
+          "Mutual funds",
+          "Other instruments",
+          "Modes of analysis",
+          "Ratio analysis"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/405-FMM-X.pdf"
+      }
+    ],
+    "Skill · Introduction To Tourism": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Tourism",
+          "Tourism businesses",
+          "Tourism products"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/406-INTRODUCTION_TOURISM-X.pdf"
+      }
+    ],
+    "Skill · Beauty And Wellness": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Skin care",
+          "Depilation",
+          "Makeup",
+          "Professional presentation"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/407-BEAUTY_AND_WELLNESS-X.pdf"
+      }
+    ],
+    "Skill · Agriculture": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Agricultural production",
+          "Horticulture",
+          "Animal husbandry and dairy",
+          "Post-production handling",
+          "Seeds and nurseries",
+          "Entrepreneurship"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/408-Agriculture-X.pdf"
+      }
+    ],
+    "Skill · Food Production": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Cookery",
+          "Cooking methods",
+          "Vegetables and fruits",
+          "Soups",
+          "Salads",
+          "Sandwiches"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/409-FOOD_PRODUCTION-X.pdf"
+      }
+    ],
+    "Skill · Front Office Operations": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "General awareness",
+          "Grooming and hygiene",
+          "Staff qualities",
+          "Front office",
+          "Computers"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/410-FRONT_OFFICE_OPERATIONS-X.pdf"
+      }
+    ],
+    "Skill · Banking And Insurance": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Negotiable instruments",
+          "Bank lending",
+          "Bank services",
+          "Life insurance",
+          "General insurance"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/411-BANKING_INSURANCE-X.pdf"
+      }
+    ],
+    "Skill · Marketing And Sales": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Sales and business functions",
+          "Market segmentation and targeting",
+          "Selling",
+          "Careers in sales"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/412-MARKETING_SALES-X.pdf"
+      }
+    ],
+    "Skill · Healthcare": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Hospital structure",
+          "Care planning",
+          "Sterilisation and disinfection",
+          "First aid",
+          "Human body systems",
+          "Public relations"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/413-HEALTHCARE-X.pdf"
+      }
+    ],
+    "Skill · Apparel": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Design principles",
+          "Hand embroidery",
+          "Indian embroidery",
+          "Applying embroidery",
+          "Finishing garments"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/414-APPAREL-X.pdf"
+      }
+    ],
+    "Skill · Multi-Media": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Surfaces and materials",
+          "Shading and texturing",
+          "Digital texturing"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/415-MULTIMEDIA-X.pdf"
+      }
+    ],
+    "Skill · Multi Skill Foundation Course": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Engineering workshop",
+          "Energy and environment",
+          "Gardening and nursery",
+          "Personal hygiene"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/416-MultiSkillFoundationCourse-X.pdf"
+      }
+    ],
+    "Skill · Artificial Intelligence": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "AI project cycle and ethics",
+          "Modelling",
+          "Evaluation",
+          "Statistical data",
+          "Computer vision",
+          "Natural language processing",
+          "Advanced Python"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/417-AI-X.pdf"
+      }
+    ],
+    "Skill · Physical Activity Trainer": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Role of an activity facilitator",
+          "Assessment",
+          "Free play",
+          "Managing equipment"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/418-Physical_Activity_Trainer-X.pdf"
+      }
+    ],
+    "Skill · Data Science": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Statistics",
+          "Distributions",
+          "Patterns",
+          "Merging data",
+          "Ethics"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/419-DATA_SCIENCE-X.pdf"
+      }
+    ],
+    "Skill · Electronics & Hardware": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Electrical components and motors",
+          "Mixer and grinder maintenance",
+          "Microwave ovens",
+          "Workplace safety"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/420-ELHA-X.pdf"
+      }
+    ],
+    "Skill · Foundation Skills For Sciences (Pharmaceutical & Biotechnology)": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Scientific sales",
+          "Standard procedures",
+          "Laboratory glassware",
+          "Chemical storage",
+          "Medicine manufacturing",
+          "Innovation and research"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/421-Pharma_BioTechnology-X.pdf"
+      }
+    ],
+    "Skill · Designthinking": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Communication",
+          "Self-management",
+          "ICT",
+          "Entrepreneurship",
+          "Green skills",
+          "Communication",
+          "Stories",
+          "Creativity",
+          "Animation",
+          "Sustainability",
+          "Prototyping"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/Curriculum27/Sec/422-DesignThinking-X.pdf"
+      }
+    ],
+    "Arabic": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Assamese": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Bahasa Melayu": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Bengali": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Bhoti": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Bhutia": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Bodo": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "English Communicative": [
+      {
+        "book": "English communicative skills",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/English_Communicative_SecP1_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Unseen passages",
+          "Formal letters",
+          "Short writing tasks",
+          "Grammar in context",
+          "Prose and poetry",
+          "Listening and speaking"
+        ],
+        "offset": 0
+      }
+    ],
+    "French": [
+      {
+        "book": "Entre Jeunes · Prescribed lessons",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/French_SecP1_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Lesson 2",
+          "Lesson 3",
+          "Lesson 4",
+          "Lesson 5",
+          "Lesson 6",
+          "Lesson 7",
+          "Lesson 8",
+          "Lesson 10"
+        ],
+        "offset": 0,
+        "numbers": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10
+        ]
+      }
+    ],
+    "German": [
+      {
+        "book": "Beste Freunde B1.1",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/German_SecP1_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Food and the school canteen",
+          "Media and advertising",
+          "Language learning",
+          "Social engagement"
+        ],
+        "offset": 5
+      }
+    ],
+    "Gujarati": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Gurung": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Japanese": [
+      {
+        "book": "Minna no Nihongo · Indian edition",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Japanese_SecP1_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Lesson 13",
+          "Lesson 14",
+          "Lesson 15",
+          "Lesson 16",
+          "Lesson 17",
+          "Lesson 18",
+          "Lesson 19",
+          "Lesson 20"
+        ],
+        "offset": 12
+      },
+      {
+        "book": "Nihongo Challenge · N5",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Japanese_SecP1_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Kanji 51–60",
+          "Kanji 61–70",
+          "Kanji 71–80",
+          "Kanji 81–90",
+          "Kanji 91–100"
+        ],
+        "offset": 5
+      }
+    ],
+    "Kannada": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Kashmiri": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Kokborok": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Lepcha": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Limboo": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Malayalam": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Manipuri": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Marathi": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Mizo": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Nepali": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Odia": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Persian": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Punjabi": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Rai": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Russian": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Sanskrit Communicative": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Sindhi": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Spanish": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Sherpa": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Tamang": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Tamil": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Tangkhul": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Telugu AP": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Telugu Telangana": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Tibetan": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Thai": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Urdu Course A": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Urdu Course B": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Unseen passages",
+          "Vocabulary in context",
+          "Grammar and usage",
+          "Writing practice",
+          "Prose and poetry",
+          "Listening and speaking"
+        ]
+      }
+    ],
+    "Carnatic Music (Vocal)": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Musical vocabulary",
+          "Rhythm and tala",
+          "Notation",
+          "Composers and traditions",
+          "Listening practice",
+          "Voice and rendition"
+        ]
+      }
+    ],
+    "Carnatic Music (Melodic Instruments)": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Musical vocabulary",
+          "Rhythm and tala",
+          "Notation",
+          "Composers and traditions",
+          "Listening practice",
+          "Instrument technique and performance"
+        ]
+      }
+    ],
+    "Carnatic Music (Percussion Instruments)": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Musical vocabulary",
+          "Rhythm and tala",
+          "Notation",
+          "Composers and traditions",
+          "Listening practice",
+          "Instrument technique and performance"
+        ]
+      }
+    ],
+    "Hindustani Music (Vocal)": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Musical vocabulary",
+          "Rhythm and tala",
+          "Notation",
+          "Composers and traditions",
+          "Listening practice",
+          "Voice and rendition"
+        ]
+      }
+    ],
+    "Hindustani Music (Melodic Instruments)": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Musical vocabulary",
+          "Rhythm and tala",
+          "Notation",
+          "Composers and traditions",
+          "Listening practice",
+          "Instrument technique and performance"
+        ]
+      }
+    ],
+    "Hindustani Music (Percussion Instruments)": [
+      {
+        "book": "Suggested study topics",
+        "kind": "Study outline",
+        "topics": [
+          "Musical vocabulary",
+          "Rhythm and tala",
+          "Notation",
+          "Composers and traditions",
+          "Listening practice",
+          "Instrument technique and performance"
+        ]
+      }
+    ]
+  },
+  "11": {
+    "Mathematics": [
+      {
+        "book": "Mathematics",
+        "kind": "NCERT",
+        "topics": [
+          "Sets",
+          "Relations and Functions",
+          "Trigonometric Functions",
+          "Complex Numbers and Quadratic Equations",
+          "Linear Inequalities",
+          "Permutations and Combinations",
+          "Binomial Theorem",
+          "Sequences and Series",
+          "Straight Lines",
+          "Conic Sections",
+          "Introduction to Three Dimensional Geometry",
+          "Limits and Derivatives",
+          "Statistics",
+          "Probability"
+        ],
+        "code": "kemh1",
+        "source": "https://philoid.com/ncert/book/kemh1"
+      }
+    ],
+    "Biology": [
+      {
+        "book": "Biology",
+        "kind": "NCERT",
+        "topics": [
+          "The Living World",
+          "Biological Classification",
+          "Plant Kingdom",
+          "Animal Kingdom",
+          "Morphology of Flowering Plants",
+          "Anatomy of Flowering Plants",
+          "Structural Organisation in Animals",
+          "Cell : The Unit of Life",
+          "Biomolecules",
+          "Cell Cycle and Cell Division",
+          "Photosynthesis in Higher Plants",
+          "Respiration in Plants",
+          "Plant Growth and Development",
+          "Breathing and Exchange of Gases",
+          "Body Fluids and Circulation",
+          "Excretory Products and their Elimination",
+          "Locomotion and Movement",
+          "Neural Control and Coordination",
+          "Chemical Coordination and Integration"
+        ],
+        "code": "kebo1",
+        "source": "https://philoid.com/ncert/book/kebo1"
+      }
+    ],
+    "History": [
+      {
+        "book": "Themes in World History",
+        "kind": "NCERT",
+        "topics": [
+          "Writing and City Life",
+          "An Empire Across Three Continents",
+          "Nomadic Empires",
+          "The Three Orders",
+          "Changing Cultural Traditions",
+          "Displacing Indigenous Peoples",
+          "Paths to Modernisation"
+        ],
+        "code": "kehs1",
+        "source": "https://philoid.com/ncert/book/kehs1"
+      }
+    ],
+    "Geography": [
+      {
+        "book": "Fundamental of Physical Geography",
+        "kind": "NCERT",
+        "topics": [
+          "Geography as a Discipline",
+          "The Origin and Evolution of the Earth",
+          "Interior of the Earth",
+          "Distribution of Oceans and Continents",
+          "Geomorphic Processes",
+          "Landforms and their Evolution",
+          "Composition and Structure of Atmosphere",
+          "Solar Radiation, Heat Balance and Temperature",
+          "Atmospheric Circulation and Weather Systems",
+          "Water in the Atmosphere",
+          "World Climate and Climate Change",
+          "Water (Oceans)",
+          "Movements of Ocean Water",
+          "Biodiversity and Conservation"
+        ],
+        "code": "kegy2",
+        "source": "https://philoid.com/ncert/book/kegy2"
+      },
+      {
+        "book": "India Physical Environment",
+        "kind": "NCERT",
+        "topics": [
+          "India — Location",
+          "Structure and Physiography",
+          "Drainage System",
+          "Climate",
+          "Natural Vegetation",
+          "Natural Hazards and Disasters"
+        ],
+        "code": "kegy1",
+        "source": "https://philoid.com/ncert/book/kegy1"
+      },
+      {
+        "book": "Practical Work in Geography",
+        "kind": "NCERT",
+        "topics": [
+          "Introduction to Maps",
+          "Map Scale",
+          "Latitude, Longitude and Time",
+          "Map Projections",
+          "Topographical Maps",
+          "Introduction to Remote Sensing"
+        ],
+        "code": "kegy3",
+        "source": "https://philoid.com/ncert/book/kegy3"
+      }
+    ],
+    "Political Science": [
+      {
+        "book": "Indian Constitution at Work",
+        "kind": "NCERT",
+        "topics": [
+          "Constitution why and how?",
+          "Rights in the indian constitution",
+          "Election and representation",
+          "Executive",
+          "Legislature",
+          "Judiciary",
+          "Federalism",
+          "Local governments",
+          "Constitution as a living document",
+          "The philosophy of the constitution"
+        ],
+        "code": "keps2",
+        "source": "https://philoid.com/ncert/book/keps2"
+      },
+      {
+        "book": "Political Theory",
+        "kind": "NCERT",
+        "topics": [
+          "Political theory: an introduction",
+          "Freedom",
+          "Equality",
+          "Social justice",
+          "Rights",
+          "Citizenship",
+          "Nationalism",
+          "Secularism"
+        ],
+        "code": "keps1",
+        "source": "https://philoid.com/ncert/book/keps1"
+      }
+    ],
+    "Economics": [
+      {
+        "book": "Statistics for Economics",
+        "kind": "NCERT",
+        "topics": [
+          "Introduction",
+          "Collection of Data",
+          "Organisation of Data",
+          "Presentation of Data",
+          "Measures of Central Tendency",
+          "Correlation",
+          "Index Numbers",
+          "Use of Statistical Tools"
+        ],
+        "code": "kest1",
+        "source": "https://philoid.com/ncert/book/kest1"
+      },
+      {
+        "book": "Introductory Microeconomics",
+        "kind": "NCERT",
+        "topics": [
+          "Introduction",
+          "Theory of consumer behaviour",
+          "Production and costs",
+          "The theory of the firm under perfect competition",
+          "Market equilibrium"
+        ],
+        "code": "leec2",
+        "source": "https://philoid.com/ncert/book/leec2"
+      }
+    ],
+    "Sociology": [
+      {
+        "book": "Introducing Sociology",
+        "kind": "NCERT",
+        "topics": [
+          "Sociology and society",
+          "Terms; concepts and their use in sociology",
+          "Understanding social institutions",
+          "Culture and socialisation",
+          "Doing sociology research methods"
+        ],
+        "code": "kesy1",
+        "source": "https://philoid.com/ncert/book/kesy1"
+      },
+      {
+        "book": "Understanding Society",
+        "kind": "NCERT",
+        "topics": [
+          "Social structure; stratification and social processes in society",
+          "Social change and social order in rural and urban society",
+          "Environment and society",
+          "Introducing western sociologists",
+          "Indian sociologists"
+        ],
+        "code": "kesy2",
+        "source": "https://philoid.com/ncert/book/kesy2"
+      }
+    ],
+    "Psychology": [
+      {
+        "book": "Introduction to Psychology",
+        "kind": "NCERT",
+        "topics": [
+          "What is Psychology?",
+          "Methods of Enquiry in Psychology",
+          "Human Development",
+          "Sensory, Attentional and Perceptual Processes",
+          "Learning",
+          "Human Memory",
+          "Thinking",
+          "Motivation and Emotion"
+        ],
+        "code": "kepy1",
+        "source": "https://philoid.com/ncert/book/kepy1"
+      }
+    ],
+    "Fine Arts": [
+      {
+        "book": "An Introduction to Indian Art Part-I",
+        "kind": "NCERT",
+        "topics": [
+          "Prehistoric Rock Paintings",
+          "Arts of the Indus Valley",
+          "Arts of the Mauryan Period",
+          "Post-Mauryan Trends in Indian Art and Architecture",
+          "Later Mural Traditions",
+          "Temple Architecture and Sculpture",
+          "Indian Bronze Sculpture",
+          "Some Aspects of Indo-Islamic Architecture"
+        ],
+        "code": "kefa1",
+        "source": "https://philoid.com/ncert/book/kefa1"
+      }
+    ],
+    "Home Science": [
+      {
+        "book": "Human Ecology and Family Sciences Part I",
+        "kind": "NCERT",
+        "topics": [
+          "Introduction HEFS: Evolution of the Discipline and its Relevance to Quality of Life",
+          "Understanding the Self",
+          "Food, Nutrition, Health and Fitness",
+          "Management of Resources",
+          "Fabrics Around Us",
+          "Media and Communication Technology",
+          "Concerns and Needs in Diverse Contexts"
+        ],
+        "code": "kehe1",
+        "source": "https://philoid.com/ncert/book/kehe1"
+      },
+      {
+        "book": "Human Ecology and Family Sciences Part II",
+        "kind": "NCERT",
+        "topics": [
+          "Nutrition, Health and Well-being",
+          "Our Apparel",
+          "Financial Management and Planning",
+          "Care and Maintenance of Fabrics"
+        ],
+        "offset": 7,
+        "code": "kehe2",
+        "source": "https://philoid.com/ncert/book/kehe2"
+      }
+    ],
+    "Legal Studies": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "State and government",
+          "Basic concepts of law",
+          "Sources of law",
+          "Indian judiciary",
+          "Family justice"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/LegalStudies_SecP2_2026-27.pdf"
+      }
+    ],
+    "Dance": [
+      {
+        "book": "Dance options · Choose one",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Indian_Classical_Dances_SecP2_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Kathak",
+          "Bharatanatyam",
+          "Kuchipudi",
+          "Odissi",
+          "Manipuri",
+          "Kathakali"
+        ],
+        "offset": 0
+      }
+    ],
+    "Carnatic Melodic": [
+      {
+        "book": "Theory and practice",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Carnatic_Melodic_SecP2_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Lakshana texts",
+          "Musical terminology",
+          "Raga characteristics",
+          "Adi tala varnam notation",
+          "Adi, Rupaka, Misra Chapu and Khanda Chapu",
+          "Manodharma Sangitam",
+          "Varnams in two speeds",
+          "Kriti and Kirtana",
+          "Alapana and Kalpana Swaras",
+          "Instrument technique"
+        ],
+        "offset": 0
+      }
+    ],
+    "Carnatic Vocal": [
+      {
+        "book": "Theory and practice",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Carnatic_Vocal_SecP2_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Lakshana texts",
+          "Musical terminology",
+          "Raga characteristics",
+          "Adi tala varnam notation",
+          "Adi, Rupaka, Misra Chapu and Khanda Chapu",
+          "Manodharma Sangitam",
+          "Varnams in two speeds",
+          "Kriti and Kirtana",
+          "Alapana and Kalpana Swaras",
+          "Vocal performance"
+        ],
+        "offset": 0
+      }
+    ],
+    "Carnatic Percussion": [
+      {
+        "book": "Theory and practice",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Carnatic_Percussion_SecP2_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Lakshana texts",
+          "Nada, laya and tala",
+          "Percussion notation",
+          "Instrument construction",
+          "Mridangam technique",
+          "Konnakkol",
+          "Adi and Rupaka talas",
+          "Thekas and Mohras",
+          "Instrument tuning"
+        ],
+        "offset": 0
+      }
+    ],
+    "Hindustani Melodic": [
+      {
+        "book": "Theory and practice",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Hindustani_Melodic_SecP2_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Musical terminology",
+          "Natya Shastra and musical elements",
+          "Teentala, Chautala and Ektala",
+          "Raga recognition and notation",
+          "Gat performance",
+          "Alap, Jod and Jhala",
+          "Instrument structure and tuning"
+        ],
+        "offset": 0
+      }
+    ],
+    "Hindustani Vocal": [
+      {
+        "book": "Theory and practice",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Hindustani_Vocal_SecP2_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Musical terminology",
+          "Natya Shastra and musical elements",
+          "Teentala, Chautala and Ektala",
+          "Raga recognition and notation",
+          "Vilambit and Drut Khayal",
+          "Dhrupad",
+          "Vocal performance"
+        ],
+        "offset": 0
+      }
+    ],
+    "Hindustani Percussion": [
+      {
+        "book": "Theory and practice",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Hindustani_Percussion_SecP2_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Talas and thekas",
+          "Natya Shastra",
+          "Kudau Singh and Nana Panse",
+          "Banaras and Kudau Singh gharanas",
+          "Tala notation",
+          "Kayada, Rela and Chakradar",
+          "Bedam Tihai",
+          "Accompaniment and solo performance"
+        ],
+        "offset": 0
+      }
+    ]
+  },
+  "12": {
+    "Mathematics": [
+      {
+        "book": "Mathematics Part-I",
+        "kind": "NCERT",
+        "topics": [
+          "Relations and functions",
+          "Inverse trigonometric functions",
+          "Matrices",
+          "Determinants",
+          "Continuity and differentiability",
+          "Application of derivatives"
+        ],
+        "code": "lemh1",
+        "source": "https://philoid.com/ncert/book/lemh1"
+      },
+      {
+        "book": "Mathematics Part-II",
+        "kind": "NCERT",
+        "topics": [
+          "Integrals",
+          "Application of Integrals",
+          "Differential Equations",
+          "Vector Algebra",
+          "Three Dimensional Geometry",
+          "Linear Programming",
+          "Probability"
+        ],
+        "offset": 6,
+        "code": "lemh2",
+        "source": "https://philoid.com/ncert/book/lemh2"
+      }
+    ],
+    "Biology": [
+      {
+        "book": "Biology",
+        "kind": "NCERT",
+        "topics": [
+          "Sexual Reproduction in Flowering Plants",
+          "Human Reproduction",
+          "Reproductive Health",
+          "Principles of Inheritance and Variation",
+          "Molecular Basis of Inheritance",
+          "Evolution",
+          "Human Health and Disease",
+          "Microbes in Human Welfare",
+          "Biotechnology : Principles and Processes",
+          "Biotechnology and its Applications",
+          "Organisms and Populations",
+          "Ecosystem",
+          "Biodiversity and Conservation"
+        ],
+        "code": "lebo1",
+        "source": "https://philoid.com/ncert/book/lebo1"
+      }
+    ],
+    "History": [
+      {
+        "book": "Themes in Indian History-I",
+        "kind": "NCERT",
+        "topics": [
+          "Bricks; beads and bones: the harappan civilisation",
+          "Kings; farmers and towns: early states and economies",
+          "Kinship; caste and class: early societies",
+          "Thinkers; beliefs and buildings: cultural developments"
+        ],
+        "code": "lehs1",
+        "source": "https://philoid.com/ncert/book/lehs1"
+      },
+      {
+        "book": "Themes in Indian History-II",
+        "kind": "NCERT",
+        "topics": [
+          "THROUGH THE EYES OF TRAVELLERS Perceptions of Society (c. tenth to seventeenth century)",
+          "BHAKTI-SUFI TRADITIONS Changes in Religious Beliefs and Devotional Texts (c. eighth to eighteenth century)",
+          "AN IMPERIAL CAPITAL: VIJAYANAGARA (c. fourteenth to sixteenth century)",
+          "PEASANTS, ZAMINDARS AND THE STATE Agrarian Society and the Mughal Empire (c. sixteenth-seventeenth centuries)"
+        ],
+        "offset": 4,
+        "code": "lehs2",
+        "source": "https://philoid.com/ncert/book/lehs2"
+      },
+      {
+        "book": "Themes in Indian History-III",
+        "kind": "NCERT",
+        "topics": [
+          "COLONIALISM AND THE COUNTRYSIDE Exploring Official Archives",
+          "REBELS AND THE RAJ The Revolt of1857 and Its Representations",
+          "MAHATMA GANDHI AND THE NATIONALIST MOVEMENT Civil Disobedience and Beyond",
+          "FRAMING THE CONSTITUTION The Beginning of a New Era"
+        ],
+        "offset": 8,
+        "code": "lehs3",
+        "source": "https://philoid.com/ncert/book/lehs3"
+      }
+    ],
+    "Geography": [
+      {
+        "book": "Fundamentals of Human Geography",
+        "kind": "NCERT",
+        "topics": [
+          "Human Geography Nature and Scope",
+          "The World Population Distribution, Density and Growth",
+          "Human Development",
+          "Primary Activities",
+          "Secondary Activities",
+          "Tertiary and Quaternary Activities",
+          "Transport and Communication",
+          "International Trade"
+        ],
+        "code": "legy1",
+        "source": "https://philoid.com/ncert/book/legy1"
+      },
+      {
+        "book": "India - People and Economy",
+        "kind": "NCERT",
+        "topics": [
+          "Population : Distribution, Density, Growth and Composition",
+          "Human Settlements",
+          "Land Resources and Agriculture",
+          "Water Resources",
+          "Mineral and Energy Resources",
+          "Planning and Sustainable Development in Indian Context",
+          "Transport and Communication",
+          "International Trade",
+          "Geographical Perspective on Selected Issues and Problems"
+        ],
+        "code": "legy2",
+        "source": "https://philoid.com/ncert/book/legy2"
+      },
+      {
+        "book": "Practical Work in Geography Part-II",
+        "kind": "NCERT",
+        "topics": [
+          "Data – Its Source and Compilation",
+          "Data Processing",
+          "Graphical Representation of Data",
+          "Spatial Information Technology"
+        ],
+        "code": "legy3",
+        "source": "https://philoid.com/ncert/book/legy3"
+      }
+    ],
+    "Political Science": [
+      {
+        "book": "Contemporary World Politics",
+        "kind": "NCERT",
+        "topics": [
+          "The End of Bipolarity",
+          "Contemporary Centres of Power",
+          "Contemporary South Asia",
+          "International Organisations",
+          "Security in the Contemporary World",
+          "Environment and Natural Resources",
+          "Globalisation"
+        ],
+        "code": "leps1",
+        "source": "https://philoid.com/ncert/book/leps1"
+      },
+      {
+        "book": "Politics in India Since Independence",
+        "kind": "NCERT",
+        "topics": [
+          "Challenges of Nation Building",
+          "Era of One-party Dominance",
+          "Politics of Planned Development",
+          "India’s External Relations",
+          "Challenges to and Restoration of the Congress System",
+          "The Crisis of Democratic Order",
+          "Regional Aspirations",
+          "Recent Developments in Indian Politics"
+        ],
+        "code": "leps2",
+        "source": "https://philoid.com/ncert/book/leps2"
+      }
+    ],
+    "Economics": [
+      {
+        "book": "Introductory Macroeconomics",
+        "kind": "NCERT",
+        "topics": [
+          "Introduction",
+          "National Income Accounting",
+          "Money and Banking",
+          "Income Determination",
+          "The Government Budget and the Economy",
+          "Open Economy Macroeconomics"
+        ],
+        "code": "leec1",
+        "source": "https://philoid.com/ncert/book/leec1"
+      },
+      {
+        "book": "Indian Economic Development",
+        "kind": "NCERT",
+        "topics": [
+          "Indian Economy On The Eve Of Independence",
+          "Indian Economy 1950-1990",
+          "Liberalisation, Privatisation And Globalisation: An Appraisal",
+          "Human Capital Formation In India",
+          "Rural Development",
+          "Employment: Growth, Informalisation And Other Issues",
+          "Environment And Sustainable Development",
+          "Comparative Development Experiences Of India And Its Neighbours"
+        ],
+        "code": "keec1",
+        "source": "https://philoid.com/ncert/book/keec1"
+      }
+    ],
+    "Sociology": [
+      {
+        "book": "Indian Society",
+        "kind": "NCERT",
+        "topics": [
+          "Introducing indian society",
+          "The demographic structure of the indian society",
+          "Social institutions: continuity and change",
+          "The market as a social institution",
+          "Patterns of social inequality and exclusion",
+          "The challenges of cultural diversity",
+          "Suggestions for project work"
+        ],
+        "code": "lesy1",
+        "source": "https://philoid.com/ncert/book/lesy1"
+      },
+      {
+        "book": "Social Change and Development in India",
+        "kind": "NCERT",
+        "topics": [
+          "Structural change",
+          "Cultural change",
+          "The story of indian democracy",
+          "Change and development in rural society",
+          "Change and development in industrial society",
+          "Globalisation and social change",
+          "Mass media and communications",
+          "Social movements"
+        ],
+        "code": "lesy2",
+        "source": "https://philoid.com/ncert/book/lesy2"
+      }
+    ],
+    "Psychology": [
+      {
+        "book": "Psychology",
+        "kind": "NCERT",
+        "topics": [
+          "Variations in Psychological Attributes",
+          "Self and Personality",
+          "Meeting Life Challenges",
+          "Psychological Disorders",
+          "Therapeutic Approaches",
+          "Attitude and Social Cognition",
+          "Social influence and group processes"
+        ],
+        "code": "lepy1",
+        "source": "https://philoid.com/ncert/book/lepy1"
+      }
+    ],
+    "Fine Arts": [
+      {
+        "book": "An Introduction to Indian Art Part-II",
+        "kind": "NCERT",
+        "topics": [
+          "The Manuscript Painting Tradition",
+          "The Rajasthani Schools of Painting",
+          "The Mughal School of Miniature Painting",
+          "The Deccani Schools of Painting",
+          "The Pahari Schools of Painting",
+          "The Bengal School and Cultural Nationalism",
+          "The Modern Indian Art",
+          "The Living Art Traditions of India"
+        ],
+        "code": "lefa1",
+        "source": "https://philoid.com/ncert/book/lefa1"
+      }
+    ],
+    "Home Science": [
+      {
+        "book": "Human Ecology and Family Sciences Part I",
+        "kind": "NCERT",
+        "topics": [
+          "Work, Livelihood and Career",
+          "Clinical Nutrition and Dietetics",
+          "Public Nutrition and Health",
+          "Food Processing and Technology",
+          "Food Quality and Food Safety",
+          "Early Childhood Care and Education",
+          "Management of Support Services, Institutions and Programmes for Children, Youth and Elderly"
+        ],
+        "code": "lehe1",
+        "source": "https://philoid.com/ncert/book/lehe1"
+      },
+      {
+        "book": "Human Ecology and Family Sciences Part II",
+        "kind": "NCERT",
+        "topics": [
+          "Design for Fabric and Apparel",
+          "Fashion Design and Merchandising",
+          "Care and Maintenance of Fabrics in Institutions",
+          "Hospitality Management",
+          "Consumer Education and Protection",
+          "Development Communication and Journalism",
+          "Corporate Communication and Public Relations"
+        ],
+        "offset": 7,
+        "code": "lehe2",
+        "source": "https://philoid.com/ncert/book/lehe2"
+      }
+    ],
+    "Legal Studies": [
+      {
+        "book": "Syllabus topics",
+        "kind": "CBSE topics",
+        "topics": [
+          "Judiciary",
+          "Business law",
+          "General law",
+          "Dispute resolution",
+          "Human rights",
+          "Legal profession",
+          "Legal aid",
+          "International law"
+        ],
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/LegalStudies_SecP2_2026-27.pdf"
+      }
+    ],
+    "Dance": [
+      {
+        "book": "Dance options · Choose one",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Indian_Classical_Dances_SecP2_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Kathak",
+          "Bharatanatyam",
+          "Kuchipudi",
+          "Odissi",
+          "Manipuri",
+          "Kathakali"
+        ],
+        "offset": 0
+      }
+    ],
+    "Carnatic Melodic": [
+      {
+        "book": "Theory and practice",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Carnatic_Melodic_SecP2_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Lakshana texts and composers",
+          "Janaka and Janya ragas",
+          "Raga characteristics",
+          "Kirtana notation",
+          "Concert instruments and construction",
+          "Instrument classification",
+          "Ata tala varnam",
+          "Alapana and compositions",
+          "Instrument technique"
+        ],
+        "offset": 0
+      }
+    ],
+    "Carnatic Vocal": [
+      {
+        "book": "Theory and practice",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Carnatic_Vocal_SecP2_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Lakshana texts and composers",
+          "Janaka and Janya ragas",
+          "Raga characteristics",
+          "Kirtana notation",
+          "Concert instruments and construction",
+          "Instrument classification",
+          "Ata tala varnam",
+          "Alapana and compositions",
+          "Vocal performance"
+        ],
+        "offset": 0
+      }
+    ],
+    "Carnatic Percussion": [
+      {
+        "book": "Theory and practice",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Carnatic_Percussion_SecP2_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Lakshana texts",
+          "Percussion artists",
+          "Pallavi, Sollukattu, Tillana and Padam",
+          "Arudi, Eduppu and Gati-bheda",
+          "Instrument classification",
+          "Tempo and rhythm",
+          "Mohra and Korvai",
+          "Accompaniment",
+          "Gumki",
+          "Tani Avartanam"
+        ],
+        "offset": 0
+      }
+    ],
+    "Hindustani Melodic": [
+      {
+        "book": "Theory and practice",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Hindustani_Melodic_SecP2_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Ornamentation and musical terms",
+          "Time theory of ragas",
+          "Music treatises",
+          "Tala notation and layakari",
+          "Bhairav, Bageshri and Malkauns",
+          "Gat performance",
+          "Alap, Jod and Jhala",
+          "Instrument structure and tuning"
+        ],
+        "offset": 0
+      }
+    ],
+    "Hindustani Vocal": [
+      {
+        "book": "Theory and practice",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Hindustani_Vocal_SecP2_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Ornamentation and musical terms",
+          "Time theory of ragas",
+          "Music treatises",
+          "Tala notation and layakari",
+          "Bhairav, Bageshri and Malkauns",
+          "Vilambit and Drut Khayal",
+          "Dhrupad",
+          "Vocal performance"
+        ],
+        "offset": 0
+      }
+    ],
+    "Hindustani Percussion": [
+      {
+        "book": "Theory and practice",
+        "source": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Hindustani_Percussion_SecP2_2026-27.pdf",
+        "kind": "CBSE topics",
+        "topics": [
+          "Uthan and comparative tala study",
+          "Layakari",
+          "Tabla and Pakhawaj gharanas",
+          "History of tabla",
+          "Kishan Maharaj, Zakir Hussain and Raja Chatrapati Singh",
+          "Tala notation and recognition",
+          "Solo performance and accompaniment"
+        ],
+        "offset": 0
+      }
+    ]
+  }
+}
