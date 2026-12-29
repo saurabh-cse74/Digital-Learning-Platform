@@ -4,13 +4,18 @@ import { libraries } from "./catalog.mjs";
 import { entries, topicKey } from "./topics.mjs";
 import { searchLibrary } from "./search.mjs";
 import { visibleRecords } from "./visible.mjs";
-test("All CBSE subjects have labeled indexes, no CISCE library is mislabelled", () => {
+test("Both boards have distinct class and subject indexes", () => {
   for (const lib of libraries) {
     const ids = new Set();
     for (const subject of lib.subjects) {
       if (lib.board !== "CBSE") {
-        assert.equal(entries(subject).length, 0);
-        continue;
+        assert.ok(
+          subject.books.every(
+            (b) =>
+              !["NCERT", "CBSE topics"].includes(b.kind) &&
+              b.source.includes("cisce.org/"),
+          ),
+        );
       }
       assert.ok(entries(subject).length);
       for (const x of entries(subject)) {
@@ -49,4 +54,26 @@ test("Search recognises single digit chapter numbers across book parts", () => {
   const match = searchLibrary(libraries[11], "Mathematics chapter 9")
     .matches[0];
   assert.equal(match.topic, "Differential Equations");
+});
+test("Continuous numbering, ICSE exam cohorts and course boundaries", () => {
+  const get = (id, name) =>
+    entries(
+      libraries.find((l) => l._id === id).subjects.find((s) => s.name === name),
+    );
+  for (const [grade, name, start] of [
+    [7, "Mathematics", 9],
+    [8, "Mathematics", 8],
+    [7, "Social Science", 13],
+    [8, "Social Science", 8],
+    [9, "Social Science", 10],
+  ]) {
+    const row = get("CBSE-" + grade, name).find((x) => x.id === "1.0");
+    assert.equal(row.number, start);
+  }
+  assert.equal(get("CISCE-9", "Literature in English")[0].title, "Act I");
+  assert.equal(get("CISCE-10", "Literature in English")[0].title, "Act III");
+  assert.equal(
+    get("CISCE-12", "Mathematics").at(-1).title,
+    "Section C · Linear programming",
+  );
 });

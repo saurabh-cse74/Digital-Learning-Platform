@@ -236,35 +236,46 @@ function make(board, grade) {
     ...new Set([...courses.map((x) => x.subject), ...names]),
   ].map((name, i) => {
     const base = courses.find((x) => x.subject === name);
-    const group =
-      /^Skill|Hospitality|Fashion|Drawing|Mass Media|Electricity|Robotics/.test(
-        name,
-      )
-        ? "Vocational"
-        : /Physics|Chemistry|Biology|Mathematics|Biotech|Computer|Engineering|Informatics|Intelligence/.test(
+    const group = /^Mathematics/.test(name)
+      ? "Mathematics"
+      : /^(Science|My surroundings|The World Around Us|Environmental Studies|Computational Thinking)/.test(
+            name,
+          )
+        ? "Science"
+        : /^(Social Science|Social Studies|History & Civics|Geography)/.test(
               name,
             )
-          ? "Science"
-          : /Accountancy|Business|Commerce|Economics|Entrepreneurship/.test(
+          ? "Social studies"
+          : /^(Art|Performing|Music|Carnatic|Hindustani|Painting|Physical Education|Health and Physical|Yoga)/.test(
                 name,
               )
-            ? "Commerce"
-            : /History|Geography|Political|Sociology|Psychology|Legal|Art|Music|Dance|Vocal|Melodic|Percussion|Home Science|Physical|Environmental/.test(
-                  name,
-                )
-              ? "Humanities"
-              : "Languages & more";
+            ? "Arts & PE"
+            : /^(Vocational|Kaushal|Work Experience|SUPW)/.test(name)
+              ? "Vocational"
+              : /^Skill|Hospitality|Fashion|Drawing|Mass Media|Electricity|Robotics/.test(
+                    name,
+                  )
+                ? "Vocational"
+                : /Physics|Chemistry|Biology|Mathematics|Biotech|Computer|Engineering|Informatics|Intelligence/.test(
+                      name,
+                    )
+                  ? "Science"
+                  : /Accountancy|Business|Commerce|Economics|Entrepreneurship/.test(
+                        name,
+                      )
+                    ? "Commerce"
+                    : /History|Geography|Political|Sociology|Psychology|Legal|Art|Music|Dance|Vocal|Melodic|Percussion|Home Science|Physical|Environmental/.test(
+                          name,
+                        )
+                      ? "Humanities"
+                      : "Languages & more";
     const resource =
       links[name] ||
       (c
         ? grade < 9
           ? "https://ncert.nic.in/textbook.php"
           : "https://cbseacademic.nic.in/curriculum_2027.html"
-        : grade < 9
-          ? "https://cisce.org/"
-          : "https://cisce.org/" +
-            (senior ? "isc" : "icse") +
-            "-regulations-and-syllabuses-2027/");
+        : "https://cisce.org/");
     const card = practice(name, grade, c);
     if (base) {
       base.lessons = base.lessons.map((l) => ({

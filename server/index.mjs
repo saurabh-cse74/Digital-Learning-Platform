@@ -1,6 +1,5 @@
-import { attachIndex } from "./contents.mjs";
 import { entries } from "./topics.mjs";
-import { seniorSubjects } from "./senior.mjs";
+
 import { visibleRecords } from "./visible.mjs";
 import { searchLibrary } from "./search.mjs";
 import express from "express";
@@ -18,6 +17,7 @@ const Library = mongoose.model(
     board: String,
     grade: Number,
     subjects: Array,
+    revision: String,
   }),
 );
 const Shelf = mongoose.model(
@@ -32,6 +32,7 @@ const Shelf = mongoose.model(
 );
 
 const stored = Boolean(process.env.MONGODB_URI);
+const snapshots = new Map();
 let connection;
 async function database() {
   if (!connection)
@@ -80,20 +81,29 @@ app.use("/api/:id", async (req, res, next) => {
   let lib = libraries.find((l) => l._id === req.params.id);
   if (stored && lib) {
     await database();
-    lib = await Library.findOneAndUpdate(
-      { _id: lib._id },
-      {
-        $setOnInsert: {
-          grade: lib.grade,
-          board: lib.board,
-          subjects: lib.subjects,
+    // Keep each release's curriculum separate from learner-owned shelves.
+    // Publish one snapshot per class on first access, even for pre-existing libraries.
+    if (!snapshots.has(lib._id)) {
+      const pending = Library.updateOne(
+        { _id: lib._id },
+        {
+          $set: {
+            grade: lib.grade,
+            board: lib.board,
+            subjects: lib.subjects,
+            revision: process.env.RAILWAY_GIT_COMMIT_SHA || "course-2026-27",
+          },
         },
-      },
-      { upsert: true, returnDocument: "after" },
-    ).lean();
-    if (lib.grade > 10)
-      lib.subjects = seniorSubjects(lib.subjects, lib.grade, lib.board);
-    lib = attachIndex(lib);
+        { upsert: true },
+      )
+        .exec()
+        .catch((error) => {
+          snapshots.delete(lib._id);
+          throw error;
+        });
+      snapshots.set(lib._id, pending);
+    }
+    await snapshots.get(lib._id);
   }
   if (!lib) return res.sendStatus(404);
   req.lib = lib;
