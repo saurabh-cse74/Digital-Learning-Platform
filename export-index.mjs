@@ -3,6 +3,7 @@ import { libraries } from "./server/catalog.mjs";
 import { entries } from "./server/topics.mjs";
 const rows = [
   [
+    "Board",
     "Class",
     "Subject",
     "Type",
@@ -13,12 +14,13 @@ const rows = [
     "NCERT directory",
   ],
 ];
-for (const lib of libraries.filter((l) => l.board === "CBSE")) {
+for (const lib of libraries) {
   for (const subject of lib.subjects) {
     for (const x of entries(subject)) {
       const book = subject.books[Number(x.id.split(".")[0])];
       const portal = "https://ncert.nic.in/textbook.php";
       rows.push([
+        lib.board,
         lib.grade,
         subject.name,
         x.kind,

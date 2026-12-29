@@ -46,12 +46,57 @@ try {
   assert.equal(await p.locator(".tocbook").count(), 3);
   await p.getByLabel("Board", { exact: true }).selectOption("CISCE");
   await p.locator(".hero").waitFor();
-  await btn("Menu").click();
-  assert.equal(await btn("Chapter index").count(), 0);
+  for (let g = 12; g >= 1; g--) {
+    if (g !== 12)
+      await p.getByLabel("Class", { exact: true }).selectOption(String(g));
+    await p.locator(".hero").waitFor();
+    await open();
+    await btn("Start course").click();
+    await btn("Next →").click();
+    assert.equal(await p.locator(".expanded .num").innerText(), "02");
+    assert.equal(
+      await p.evaluate(() => document.documentElement.scrollWidth),
+      390,
+    );
+    if (g === 10) {
+      await p.getByLabel("Index subject").selectOption("Literature in English");
+      await p.getByText("Act III", { exact: true }).waitFor();
+      assert.equal(await p.getByText("Act I", { exact: true }).count(), 0);
+    }
+  }
+  await p.getByLabel("Board", { exact: true }).selectOption("CBSE");
+  await p.locator(".hero").waitFor();
+  await open();
+  await btn("Start course").click();
+  await p.locator("summary").click();
+  await p.getByText("It surrounds the ball.").waitFor();
+  await btn("Practice quiz").click();
+  await p.locator(".choice").first().waitFor();
+
   assert.deepEqual(errors, []);
   console.log(
-    "All 12 mobile indexes, chapter lookup, notes, saved review state and board isolation passed",
+    "All 24 mobile indexes, chapter lookup, notes, saved review state and board isolation passed",
   );
 } finally {
   await b.close();
 }
+
+const { libraries } = await import("./server/catalog.mjs");
+const { entries } = await import("./server/topics.mjs");
+const { workedCheck } = await import("./src/practiceCards.js");
+let checks = 0;
+for (const lib of libraries)
+  for (const x of lib.subjects.flatMap(entries)) {
+    const example = workedCheck(lib, x);
+    if (
+      lib.board === "CBSE" &&
+      ["Mathematics", "Biology"].includes(x.subject)
+    ) {
+      assert.ok(
+        example?.length === 2 && example.every((v) => v.trim()),
+        x.title,
+      );
+      checks++;
+    } else assert.equal(example, undefined);
+  }
+assert.equal(checks, 193);
