@@ -1,0 +1,826 @@
+import Chapters from "./Chapters.jsx";
+import { entries, searchKey } from "../server/topics.mjs";
+import { visibleRecords } from "../server/visible.mjs";
+import Revision from "./Revision.jsx";
+import React, { useState as state, useEffect } from "react";
+import { createRoot } from "react-dom/client";
+import {
+  GraduationCap,
+  LayoutDashboard,
+  LibraryBig,
+  NotebookPen,
+  Bookmark,
+  Sparkles,
+  ChartNoAxesColumn,
+  Search,
+  ChevronDown,
+  ArrowRight,
+  ArrowLeft,
+  BookOpen,
+  ChevronRight,
+  Menu,
+  X,
+  Plus,
+  Trash2,
+  Send,
+  ExternalLink,
+  Atom,
+  FlaskConical,
+  Calculator,
+  Leaf,
+  Languages,
+  Globe,
+  School,
+  Layers,
+  BookMarked,
+} from "lucide-react";
+import "@fontsource-variable/plus-jakarta-sans";
+import "./style.css";
+const menu = [
+  ["Dashboard", LayoutDashboard],
+  ["Class library", LibraryBig],
+  ["Bookmarks", Bookmark],
+  ["My notes", NotebookPen],
+  ["Progress", ChartNoAxesColumn],
+  ["AI assistant", Sparkles],
+  ["Revision", Layers],
+  ["Chapter index", BookMarked],
+];
+import { get } from "./remote.js";
+function App() {
+  const [id, select] = state(localStorage.library || "CBSE-11");
+  const [board, n] = id.split("-"),
+    grade = +n;
+  const [data, load] = state(null),
+    [error, fail] = state(false);
+  useEffect(() => {
+    let active = true;
+    localStorage.library = id;
+    get(id)
+      .then(
+        (x) =>
+          active &&
+          load(
+            x.stored
+              ? x
+              : {
+                  ...x,
+                  ...JSON.parse(localStorage.getItem("shelf:" + id) || "{}"),
+                },
+          ),
+      )
+      .catch(() => active && fail(true));
+    return () => {
+      active = false;
+    };
+  }, [id]);
+  if (error)
+    return (
+      <main>
+        <h2>Library unavailable</h2>
+        <p>Check the server and MongoDB connection.</p>
+        <button onClick={() => location.reload()}>Retry</button>
+      </main>
+    );
+  if (data?._id !== id) return <main>Opening your library…</main>;
+  return <Library key={id} {...{ id, board, grade, select, initial: data }} />;
+}
+function Library({ id, board, grade, select, initial }) {
+  const [target, setTarget] = state(null);
+  const [records, set] = state(initial),
+    d = { ...records, ...visibleRecords(records, records) },
+    [page, go] = state(0),
+    [open, toggle] = state(false),
+    [query, search] = state(""),
+    [group, filter] = state("All"),
+    [subject, read] = state(null),
+    [index, step] = state(0),
+    [answer, choose] = state(null),
+    [draft, write] = state(""),
+    [noteFor, setFor] = state(d.subjects[0].name),
+    [q, ask] = state(""),
+    [messages, chat] = state([]),
+    [busy, wait] = state(false),
+    [problem, warn] = state(""),
+    [name, rename] = state(localStorage.student || "Student");
+  const label = board === "CBSE" ? board : grade > 10 ? "ISC" : "ICSE";
+  function showChapters(subject, entry = "", query = "") {
+    setTarget({ subject, entry, query });
+    navigate(7);
+  }
+  function navigate(p) {
+    go(p);
+    read(null);
+    toggle(false);
+    search("");
+    filter("All");
+    window.scrollTo(0, 0);
+  }
+  function start(s, i) {
+    read(s);
+    step(
+      i ??
+        Math.max(
+          0,
+          s.lessons.findIndex((_, j) => !completed(s, j)),
+        ),
+    );
+    choose(null);
+    window.scrollTo(0, 0);
+  }
+  async function save(type, subject, value, lesson, body) {
+    try {
+      warn("");
+      let update;
+      if (!d.stored) {
+        const next = {
+          notes: records.notes,
+          reviewed: records.reviewed || [],
+          done: records.done,
+          saved: records.saved,
+        };
+        if (type === "note")
+          next.notes = [
+            { subject, body, _id: crypto.randomUUID() },
+            ...records.notes,
+          ];
+        else if (type === "delete")
+          next.notes = records.notes.filter((n) => n._id !== value);
+        else {
+          const item = type === "saved" ? subject : subject + "#" + lesson;
+          next[type] = (records[type] || []).filter((x) => x !== item);
+          if (value) next[type].push(item);
+        }
+        localStorage.setItem("shelf:" + id, JSON.stringify(next));
+        update = next;
+      } else
+        update = await get(id + "/save", {
+          type,
+          subject,
+          value,
+          lesson,
+          body,
+        });
+      set((prev) => ({ ...prev, ...update }));
+      if (type === "note") write("");
+    } catch {
+      warn("Could not save. Check your connection and retry.");
+    }
+  }
+  const completed = (s, i) => d.done.includes(s.name + "#" + i);
+  const count = (s) => s.lessons.filter((_, i) => completed(s, i)).length;
+  const lessons = d.subjects.filter((s) => s.title);
+  const featured = lessons
+    .filter((s) => !s.starter)
+    .sort(
+      (a, b) =>
+        Number(count(a) === a.lessons.length) -
+          Number(count(b) === b.lessons.length) ||
+        Number(count(b) > 0) - Number(count(a) > 0),
+    )
+    .slice(0, 3);
+  const shown = d.subjects.filter(
+    (s) =>
+      (page !== 2 || d.saved.includes(s.name)) &&
+      (group === "All" ||
+        group === s.group ||
+        (group === "Lessons" && !s.starter)) &&
+      [
+        s.name,
+        s.title,
+        ...s.lessons.flatMap((l) => [l.name, l.text]),
+        ...entries(s).flatMap((t) => [t.book, t.title]),
+      ]
+        .join(" ")
+        .toLowerCase()
+        .includes(query.toLowerCase().trim()),
+  );
+  async function submit(question) {
+    if (!question.trim() || busy) return;
+    wait(true);
+    ask("");
+    try {
+      const result = await get(id + "/ask", { question });
+      chat((a) => [{ question, ...result }, ...a]);
+    } catch {
+      chat((a) => [
+        {
+          question,
+          mode: "Request failed",
+          reply: "Try again in a minute.",
+          matches: [],
+        },
+        ...a,
+      ]);
+    } finally {
+      wait(false);
+    }
+  }
+  function mark(s) {
+    const on = d.saved.includes(s.name);
+    return (
+      <button
+        className={"mark " + (on ? "on" : "")}
+        aria-label={(on ? "Remove bookmark for " : "Bookmark ") + s.name}
+        onClick={() => save("saved", s.name, !on)}
+      >
+        <Bookmark size={18} fill={on ? "currentColor" : "none"} />
+      </button>
+    );
+  }
+  function row(s, i) {
+    const Icon =
+      {
+        Physics: Atom,
+        Chemistry: FlaskConical,
+        Mathematics: Calculator,
+        Biology: Leaf,
+      }[s.name] || [BookOpen, Languages, Globe, BookMarked][i % 4];
+    return (
+      <article className="row" key={s.name}>
+        <button
+          onClick={() => {
+            const hit =
+              query.trim() &&
+              entries(s).find((t) =>
+                searchKey(t.book + " " + t.title).includes(searchKey(query)),
+              );
+            if (hit) showChapters(s.name, hit.id, query);
+            else start(s);
+          }}
+        >
+          <span className={"tile c" + s.art}>
+            <Icon />
+          </span>
+          <span>
+            {s.name}
+            <small>
+              {s.books?.length && page === 1
+                ? entries(s).length + " entries · " + s.books[0].kind
+                : s.starter
+                  ? "Practice · " + s.title
+                  : s.title}
+              {page === 4
+                ? " · " + count(s) + " / " + s.lessons.length + " complete"
+                : ""}
+            </small>
+          </span>
+        </button>
+        {mark(s)}
+      </article>
+    );
+  }
+  const current = subject?.lessons[index];
+  const scope = label + " · Class " + grade;
+  return (
+    <>
+      {open && (
+        <button
+          aria-label="Close menu"
+          className="overlay"
+          onClick={() => toggle(false)}
+        />
+      )}
+      <aside className={open ? "open" : ""}>
+        <button className="brand" onClick={() => navigate(0)}>
+          <span>
+            <GraduationCap size={29} />
+          </span>
+          Aetherius
+        </button>
+        <small>WORKSPACE</small>
+        {menu.map(([text, Icon], i) =>
+          i === 7 && board !== "CBSE" ? null : (
+            <button
+              key={i}
+              className={"nav " + (i === page ? "active" : "")}
+              onClick={() =>
+                i === 7 ? showChapters(d.subjects[0].name) : navigate(i)
+              }
+            >
+              <Icon size={20} />
+              {text}
+              {i === 5 && <b>AI</b>}
+            </button>
+          ),
+        )}
+        <div className="spacer" />
+        <section className="tip">
+          <Sparkles />
+          <strong>Need a little help?</strong>
+          <p>Ask a question or explore a new topic.</p>
+          <button onClick={() => navigate(5)}>
+            Ask assistant <ArrowRight size={16} />
+          </button>
+        </section>
+        <button className="profile" onClick={() => navigate(8)}>
+          <span className="avatar">{name.slice(0, 1).toUpperCase()}</span>
+          <span>
+            {name}
+            <small>{scope}</small>
+          </span>
+          <ChevronRight size={16} />
+        </button>
+      </aside>
+      <div className="body">
+        <header>
+          <button
+            aria-label="Menu"
+            className="mobile"
+            onClick={() => toggle(true)}
+          >
+            <Menu />
+          </button>
+          <label className="search">
+            <Search size={19} />
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => {
+                go(1);
+                read(null);
+                filter("All");
+                search(e.target.value);
+              }}
+              placeholder="Search subjects, lessons, topics…"
+              aria-label="Search library"
+            />
+          </label>
+          <label className="select">
+            <School size={17} />
+            <select
+              aria-label="Board"
+              value={board}
+              onChange={(e) => select(e.target.value + "-" + grade)}
+            >
+              <option>CBSE</option>
+              <option value="CISCE">{grade > 10 ? "ISC" : "ICSE"}</option>
+            </select>
+            <ChevronDown size={15} />
+          </label>
+          <label className="select">
+            <Layers size={17} />
+            <select
+              aria-label="Class"
+              value={grade}
+              onChange={(e) => select(board + "-" + e.target.value)}
+            >
+              {Array.from({ length: 12 }, (_, i) => (
+                <option value={i + 1} key={i}>
+                  Class {i + 1}
+                </option>
+              ))}
+            </select>
+            <ChevronDown size={15} />
+          </label>
+          <button
+            className="avatar"
+            aria-label="Profile"
+            onClick={() => navigate(8)}
+          >
+            {name[0].toUpperCase()}
+          </button>
+        </header>
+        <main>
+          {problem && <p role="alert">{problem}</p>}
+          {subject ? (
+            <>
+              <button className="back" onClick={() => read(null)}>
+                <ArrowLeft size={17} /> Back to {menu[page]?.[0]}
+              </button>
+              <h1>{subject.name}</h1>
+              <p>{scope}</p>
+              <div className="actions">
+                <a target="_blank" rel="noreferrer" href={subject.resource}>
+                  {subject.direct ? "Open syllabus" : "Board resources"}
+                  <ExternalLink size={16} />
+                </a>
+                {subject.books?.length > 0 && (
+                  <button
+                    className="primary"
+                    onClick={() => showChapters(subject.name)}
+                  >
+                    <BookMarked size={17} />
+                    Chapter index · {entries(subject).length}
+                  </button>
+                )}
+                {mark(subject)}
+                <button
+                  onClick={() => {
+                    setFor(subject.name);
+                    navigate(3);
+                  }}
+                >
+                  <NotebookPen size={17} /> Notes
+                </button>
+                <button
+                  onClick={() => {
+                    ask(
+                      "Explain " +
+                        (current?.name || subject.name) +
+                        " with an example",
+                    );
+                    navigate(5);
+                  }}
+                >
+                  <Sparkles size={17} /> Ask assistant
+                </button>
+              </div>
+              {current ? (
+                <section className="panel">
+                  <small>
+                    {subject.starter ? "Practice · " : ""}
+                    {subject.title} · Lesson {index + 1} of{" "}
+                    {subject.lessons.length}
+                  </small>
+                  <h2>{current.name}</h2>
+                  <p>{current.text}</p>
+                  <h3>{current.q}</h3>
+                  {current.options.map((x, i) => (
+                    <button
+                      className={"choice " + (answer === i ? "picked" : "")}
+                      key={i}
+                      onClick={() => {
+                        choose(i);
+                        if (i === current.answer && !completed(subject, index))
+                          save("done", subject.name, true, index);
+                      }}
+                    >
+                      {x}
+                    </button>
+                  ))}
+                  {answer !== null && (
+                    <p>
+                      {answer === current.answer
+                        ? "Correct!"
+                        : "Try again. Look back at the example."}
+                    </p>
+                  )}
+                  {completed(subject, index) && <strong>✓ Completed</strong>}
+                  <div className="actions">
+                    {index > 0 && (
+                      <button onClick={() => start(subject, index - 1)}>
+                        Previous
+                      </button>
+                    )}
+                    {index + 1 < subject.lessons.length && (
+                      <button
+                        className="primary"
+                        onClick={() => start(subject, index + 1)}
+                      >
+                        Next lesson <ArrowRight size={16} />
+                      </button>
+                    )}
+                  </div>
+                </section>
+              ) : (
+                <section className="panel">
+                  <h2>Study resources</h2>
+                  <p>
+                    Use the linked{" "}
+                    {subject.direct ? "subject syllabus" : "board portal"} to
+                    plan your reading. This subject has no built-in lesson yet.
+                  </p>
+                </section>
+              )}
+              {d.notes
+                .filter((n) => n.subject === subject.name)
+                .map((n) => (
+                  <p className="panel" key={n._id}>
+                    {n.body}
+                  </p>
+                ))}
+            </>
+          ) : page === 0 ? (
+            <>
+              <section className="hero">
+                <div>
+                  <span className="eyebrow">
+                    <span /> {scope}
+                  </span>
+                  <h1>
+                    Welcome back, {name}! <span>👋</span>
+                  </h1>
+                  <p>Pick a lesson or explore your class library.</p>
+                  <button className="primary" onClick={() => navigate(1)}>
+                    <LibraryBig size={18} /> Explore library{" "}
+                    <ArrowRight size={17} />
+                  </button>
+                </div>
+              </section>
+              <div className="title">
+                <h2>
+                  {featured.some((s) => count(s) && count(s) < s.lessons.length)
+                    ? "Continue learning"
+                    : "Featured lessons"}
+                </h2>
+                <button
+                  onClick={() => {
+                    navigate(1);
+                    filter("Lessons");
+                  }}
+                >
+                  View all <ArrowRight size={16} />
+                </button>
+              </div>
+              <div className="cards">
+                {featured.map((s) => (
+                  <article className="card" key={s.name}>
+                    {mark(s)}
+                    <button onClick={() => start(s)}>
+                      <img alt="" src={"/course" + s.art + ".webp"} />
+                      <div>
+                        <span className={"tag c" + s.art}>{s.name}</span>
+                        <h3>{s.title}</h3>
+                        <footer>
+                          <BookOpen size={16} />
+                          {s.lessons.length} lesson
+                          {s.lessons.length === 1 ? "" : "s"}
+                          {count(s) > 0 && " · " + count(s) + " done"}
+                          <span>
+                            <ArrowRight size={18} />
+                          </span>
+                        </footer>
+                      </div>
+                    </button>
+                  </article>
+                ))}
+              </div>
+              <div className="title">
+                <h2>Browse subjects</h2>
+                <button onClick={() => navigate(1)}>
+                  All subjects <ArrowRight size={16} />
+                </button>
+              </div>
+              {grade > 10 ? (
+                <div className="rows">
+                  {[...new Set(d.subjects.map((s) => s.group))].map((g, i) => (
+                    <button
+                      className="row category"
+                      key={g}
+                      onClick={() => {
+                        navigate(1);
+                        filter(g);
+                      }}
+                    >
+                      <span className={"tile c" + [2, 3, 4][i]}>
+                        {i === 0 ? (
+                          <Calculator />
+                        ) : i === 1 ? (
+                          <Leaf />
+                        ) : (
+                          <BookOpen />
+                        )}
+                      </span>
+                      {g}
+                      <ChevronRight size={16} />
+                    </button>
+                  ))}
+                </div>
+              ) : (
+                <div className="rows">{d.subjects.slice(0, 6).map(row)}</div>
+              )}
+            </>
+          ) : (
+            <>
+              <small>{scope}</small>
+              <h1>{menu[page]?.[0] || "Profile"}</h1>
+              {(page === 1 || page === 2) && (
+                <>
+                  {page === 1 && board === "CBSE" && (
+                    <button
+                      className="primary"
+                      onClick={() => showChapters(d.subjects[0].name)}
+                    >
+                      <BookMarked size={17} />
+                      Browse chapter index
+                    </button>
+                  )}
+                  {page === 1 && (
+                    <div className="filters">
+                      {[
+                        "All",
+                        "Lessons",
+                        ...(grade > 10
+                          ? new Set(d.subjects.map((x) => x.group))
+                          : []),
+                      ].map((x) => (
+                        <button
+                          key={x}
+                          className={group === x ? "picked" : ""}
+                          onClick={() => filter(x)}
+                        >
+                          {x === "Lessons" ? "Featured" : x}
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                  <p>
+                    {shown.length} subjects · {label} Class {grade}
+                  </p>
+                  <div className="rows">{shown.map(row)}</div>
+                  {!shown.length && (
+                    <button
+                      className="primary"
+                      onClick={() => navigate(page === 2 ? 1 : 5)}
+                    >
+                      {page === 2 ? "Explore library" : "Ask assistant"}
+                    </button>
+                  )}
+                </>
+              )}
+              {page === 3 && (
+                <>
+                  <form
+                    className="panel"
+                    onSubmit={(e) => {
+                      e.preventDefault();
+                      save("note", noteFor, null, null, draft);
+                    }}
+                  >
+                    <select
+                      aria-label="Note subject"
+                      value={noteFor}
+                      onChange={(e) => setFor(e.target.value)}
+                    >
+                      {d.subjects.map((s) => (
+                        <option key={s.name}>{s.name}</option>
+                      ))}
+                    </select>
+                    <textarea
+                      required
+                      placeholder="Write a study note…"
+                      value={draft}
+                      maxLength={2500}
+                      onChange={(e) => write(e.target.value)}
+                    />
+                    <button disabled={!draft.trim()} className="primary">
+                      <Plus size={18} />
+                      Save note
+                    </button>
+                  </form>
+                  {d.notes.map((n) => (
+                    <article className="panel" key={n._id}>
+                      <strong>{n.subject}</strong>
+                      <p>{n.body}</p>
+                      <button
+                        onClick={() => {
+                          if (confirm("Delete this note?"))
+                            save("delete", n.subject, n._id);
+                        }}
+                      >
+                        <Trash2 size={16} />
+                        Delete
+                      </button>
+                    </article>
+                  ))}
+                </>
+              )}
+              {page === 4 && (
+                <>
+                  <p>
+                    {d.done.length} of{" "}
+                    {lessons.reduce((a, s) => a + s.lessons.length, 0)} lessons
+                    completed. Answer a quiz correctly to record progress.
+                  </p>
+                  <button className="primary" onClick={() => navigate(6)}>
+                    Start revision
+                  </button>
+                  <br />
+                  <div className="rows">{lessons.map(row)}</div>
+                </>
+              )}
+              {page === 5 && (
+                <>
+                  <section className="panel">
+                    <Sparkles color="#7046e9" />
+                    <h2>What would you like to learn?</h2>
+                    <p>
+                      {d.ai
+                        ? "Questions are sent to OpenAI. Avoid sharing personal details. Check important answers with your teacher."
+                        : "Library search is active. Search topics from your selected class and board."}
+                    </p>
+                    <form
+                      className="ask"
+                      onSubmit={(e) => {
+                        e.preventDefault();
+                        submit(q);
+                      }}
+                    >
+                      <input
+                        aria-label="Question"
+                        required
+                        maxLength={800}
+                        placeholder="Ask a study question…"
+                        value={q}
+                        onChange={(e) => ask(e.target.value)}
+                      />
+                      <button
+                        className="primary"
+                        aria-label="Send"
+                        disabled={busy || !q.trim()}
+                      >
+                        <Send size={18} />
+                      </button>
+                    </form>
+                    <div className="filters">
+                      {lessons.slice(0, 3).map((s) => (
+                        <button
+                          disabled={busy}
+                          key={s.name}
+                          onClick={() => submit("Explain " + s.title)}
+                        >
+                          {s.title}
+                        </button>
+                      ))}
+                    </div>
+                  </section>
+                  {busy && <p>Searching…</p>}
+                  {messages.map((m, i) => (
+                    <article className="panel" key={i}>
+                      <small>{m.mode}</small>
+                      <h3>{m.question}</h3>
+                      <p>{m.reply}</p>
+                      {m.matches.map((x) => (
+                        <button
+                          className="back"
+                          key={x.subject + (x.entry || x.index)}
+                          onClick={() =>
+                            x.entry
+                              ? showChapters(x.subject, x.entry)
+                              : start(
+                                  d.subjects.find((s) => s.name === x.subject),
+                                  x.index,
+                                )
+                          }
+                        >
+                          {x.subject} · {x.topic}
+                          <ChevronRight size={16} />
+                        </button>
+                      ))}
+                    </article>
+                  ))}
+                </>
+              )}
+              {page === 6 && <Revision library={d} />}
+              {page === 7 && board === "CBSE" && (
+                <Chapters
+                  library={d}
+                  initial={target}
+                  save={save}
+                  question={(prompt) => {
+                    ask(prompt);
+                    navigate(5);
+                  }}
+                  note={(sub, label) => {
+                    if (
+                      draft.trim() &&
+                      !confirm("Replace your unsaved note draft?")
+                    )
+                      return;
+                    setFor(sub);
+                    write(label + "\n");
+                    navigate(3);
+                  }}
+                />
+              )}
+              {page === 8 && (
+                <form
+                  className="panel"
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    const v = e.target.student.value.trim();
+                    if (v) {
+                      localStorage.student = v;
+                      rename(v);
+                      navigate(0);
+                    }
+                  }}
+                >
+                  <label>
+                    Display name
+                    <input
+                      name="student"
+                      required
+                      maxLength={20}
+                      defaultValue={name}
+                    />
+                  </label>
+                  <p>
+                    {d.stored
+                      ? "Your records use a browser cookie to access MongoDB."
+                      : "Your progress, bookmarks and notes are saved on this device."}{" "}
+                    Clearing site data loses access. Use the board and class
+                    menus to switch libraries.
+                  </p>
+                  <button className="primary">Save profile</button>
+                </form>
+              )}
+            </>
+          )}
+        </main>
+      </div>
+    </>
+  );
+}
+createRoot(document.getElementById("root")).render(<App />);
