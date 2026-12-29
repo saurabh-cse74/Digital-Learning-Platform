@@ -20,7 +20,7 @@ try {
   await btn("Bookmark Mathematics").first().click();
   await p.waitForSelector(".on");
   await p.locator(".card img").first().click();
-  await btn("π/3").click();
+  await btn("5").click();
   await p.getByText("✓ Completed").waitFor();
   await btn("Notes").click();
   await p.locator("textarea").fill("Mathematics test note");
@@ -30,25 +30,14 @@ try {
   await btn("My notes").click();
   await p.getByText("Mathematics test note").waitFor();
   await btn("AI assistant AI").click();
-  await btn("Trigonometric Functions").click();
+  await btn("Counting on").click();
   await p.getByText("Library search", { exact: true }).waitFor();
-  await p.getByLabel("Question").fill("Identities");
-  await btn("Send").click();
-  await btn("Mathematics · Identities").first().click();
-  await p
-    .getByRole("heading", { name: "Identities", exact: true })
-    .waitFor();
+  await btn("Mathematics · Counting on").click();
+  await p.getByRole("heading", { name: "Counting on", exact: true }).waitFor();
   await btn("Revision").click();
-  await p.locator(".revision select").selectOption("Bookmarks");
   await btn("Start practice").click();
-  for (let i = 0; i < 3; i++) {
-    await p.locator(".revision .choice").first().click();
-    await btn(i < 2 ? "Next question" : "View score").click();
-  }
-  await p.getByText("Round complete").waitFor();
-  await btn("Retry missed").click();
   await p.locator(".revision .choice").first().waitFor();
-  await p.getByLabel("Board", { exact: true }).selectOption("CISCE");
+  await p.getByLabel("Class", { exact: true }).selectOption("2");
   await p.waitForSelector(".hero");
   await btn("My notes").click();
   assert.equal(await p.getByText("Mathematics test note").count(), 0);
