@@ -41,6 +41,23 @@ async function database() {
         maxPoolSize: 5,
         serverSelectionTimeoutMS: 7000,
       })
+      .then(async (db) => {
+        // Only retire generated course snapshots. Student shelves are separate.
+        await Library.updateMany(
+          {
+            _id: {
+              $in: [
+                "CBSE-11",
+                "CBSE-12",
+                ...Array.from({ length: 12 }, (_, i) => "CISCE-" + (i + 1)),
+              ],
+            },
+            subjects: { $exists: true },
+          },
+          { $unset: { subjects: 1 } },
+        );
+        return db;
+      })
       .catch((err) => {
         connection = null;
         throw err;

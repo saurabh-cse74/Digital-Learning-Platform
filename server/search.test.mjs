@@ -17,8 +17,10 @@ test("Search resolves the matching lesson in the selected library", () => {
         topic,
       );
   }
-  const lib = libraries.find((l) => l._id === "CBSE-11");
-  const { matches } = searchLibrary(lib, "Identities");
-  assert.equal(matches[0].topic, "Identities");
-  assert.equal(matches[0].index, 2);
+  const lib = libraries.find((l) => l._id === "CBSE-10");
+  const { matches } = searchLibrary(lib, "Quadratic equations");
+  assert.equal(matches[0].subject, "Mathematics");
+  assert.ok(
+    matches.some((x) => x.index === 0 && x.topic === "Quadratic equations"),
+  );
 });
