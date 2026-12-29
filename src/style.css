@@ -999,3 +999,17 @@ footer span {
     width: 100%;
   }
 }
+
+.board-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--purple);
+}
+@media (max-width: 420px) {
+  .board-name svg {
+    display: none;
+  }
+}

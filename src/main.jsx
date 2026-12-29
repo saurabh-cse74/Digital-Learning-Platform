@@ -25,9 +25,7 @@ import {
   Send,
   ExternalLink,
   Atom,
-  FlaskConical,
   Calculator,
-  Leaf,
   Languages,
   Globe,
   School,
@@ -48,9 +46,13 @@ const menu = [
 ];
 import { get } from "./remote.js";
 function App() {
-  const [id, select] = state(localStorage.library || "CBSE-11");
-  const [board, n] = id.split("-"),
-    grade = +n;
+  const [id, select] = state(() => {
+    const previous = localStorage.library;
+    if (!previous) return "CBSE-1";
+    const grade = Number(previous.match(/^[A-Z]+-([1-9]|1[0-2])$/)?.[1]);
+    return "CBSE-" + Math.min(grade || 1, 10);
+  });
+  const grade = Number(id.split("-")[1]);
   const [data, load] = state(null),
     [error, fail] = state(false);
   useEffect(() => {
@@ -83,9 +85,9 @@ function App() {
       </main>
     );
   if (data?._id !== id) return <main>Opening your library…</main>;
-  return <Library key={id} {...{ id, board, grade, select, initial: data }} />;
+  return <Library key={id} {...{ id, grade, select, initial: data }} />;
 }
-function Library({ id, board, grade, select, initial }) {
+function Library({ id, grade, select, initial }) {
   const [target, setTarget] = state(null);
   const [records, set] = state(initial),
     d = { ...records, ...visibleRecords(records, records) },
@@ -103,7 +105,7 @@ function Library({ id, board, grade, select, initial }) {
     [busy, wait] = state(false),
     [problem, warn] = state(""),
     [name, rename] = state(localStorage.student || "Student");
-  const label = board === "CBSE" ? board : grade > 10 ? "ISC" : "ICSE";
+  const label = "CBSE";
   function showChapters(subject, entry = "", query = "") {
     setTarget({ subject, entry, query });
     navigate(7);
@@ -231,10 +233,8 @@ function Library({ id, board, grade, select, initial }) {
   function row(s, i) {
     const Icon =
       {
-        Physics: Atom,
-        Chemistry: FlaskConical,
+        Science: Atom,
         Mathematics: Calculator,
-        Biology: Leaf,
       }[s.name] || [BookOpen, Languages, Globe, BookMarked][i % 4];
     return (
       <article className="row" key={s.name}>
@@ -346,26 +346,17 @@ function Library({ id, board, grade, select, initial }) {
               aria-label="Search library"
             />
           </label>
-          <label className="select">
-            <School size={17} />
-            <select
-              aria-label="Board"
-              value={board}
-              onChange={(e) => select(e.target.value + "-" + grade)}
-            >
-              <option>CBSE</option>
-              <option value="CISCE">{grade > 10 ? "ISC" : "ICSE"}</option>
-            </select>
-            <ChevronDown size={15} />
-          </label>
+          <span className="board-name">
+            <School size={17} /> CBSE
+          </span>
           <label className="select">
             <Layers size={17} />
             <select
               aria-label="Class"
               value={grade}
-              onChange={(e) => select(board + "-" + e.target.value)}
+              onChange={(e) => select("CBSE-" + e.target.value)}
             >
-              {Array.from({ length: 12 }, (_, i) => (
+              {Array.from({ length: 10 }, (_, i) => (
                 <option value={i + 1} key={i}>
                   Class {i + 1}
                 </option>
@@ -552,34 +543,7 @@ function Library({ id, board, grade, select, initial }) {
                   All subjects <ArrowRight size={16} />
                 </button>
               </div>
-              {grade > 10 ? (
-                <div className="rows">
-                  {[...new Set(d.subjects.map((s) => s.group))].map((g, i) => (
-                    <button
-                      className="row category"
-                      key={g}
-                      onClick={() => {
-                        navigate(1);
-                        filter(g);
-                      }}
-                    >
-                      <span className={"tile c" + [2, 3, 4][i]}>
-                        {i === 0 ? (
-                          <Calculator />
-                        ) : i === 1 ? (
-                          <Leaf />
-                        ) : (
-                          <BookOpen />
-                        )}
-                      </span>
-                      {g}
-                      <ChevronRight size={16} />
-                    </button>
-                  ))}
-                </div>
-              ) : (
-                <div className="rows">{d.subjects.slice(0, 6).map(row)}</div>
-              )}
+              <div className="rows">{d.subjects.slice(0, 6).map(row)}</div>
             </>
           ) : (
             <>
@@ -696,7 +660,7 @@ function Library({ id, board, grade, select, initial }) {
                     <p>
                       {d.ai
                         ? "Questions are sent to OpenAI. Avoid sharing personal details. Check important answers with your teacher."
-                        : "Library search is active. Search topics from your selected class and board."}
+                        : "Library search is active. Search topics from your selected CBSE class."}
                     </p>
                     <form
                       className="ask"
@@ -812,8 +776,8 @@ function Library({ id, board, grade, select, initial }) {
                     {d.stored
                       ? "Your records use a browser cookie to access MongoDB."
                       : "Your progress, bookmarks and notes are saved on this device."}{" "}
-                    Clearing site data loses access. Use the board and class
-                    menus to switch libraries.
+                    Clearing site data loses access. Use the class menu to
+                    switch libraries.
                   </p>
                   <button className="primary">Save profile</button>
                 </form>

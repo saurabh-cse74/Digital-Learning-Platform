@@ -26,14 +26,7 @@ export default function Chapters({
   const rows = entries(subject);
   const reviewed = (x) => library.reviewed.includes(topicKey(x));
   const done = rows.filter(reviewed).length;
-  const council = library.board === "CISCE";
-  const label = council
-    ? library.grade > 10
-      ? "ISC"
-      : library.grade < 9
-        ? "CISCE"
-        : "ICSE"
-    : "CBSE";
+  const label = "CBSE";
   const term = searchKey(query).replace(/^(chapter|unit|lesson) (\d+)$/, "$2");
   function jump(id) {
     search("");
@@ -150,11 +143,7 @@ export default function Chapters({
                 )}
                 {book.source && (
                   <a href={book.source} rel="noreferrer" target="_blank">
-                    {ncert
-                      ? "Index source"
-                      : council
-                        ? "CISCE reference"
-                        : "CBSE syllabus"}{" "}
+                    {ncert ? "Index source" : "CBSE syllabus"}{" "}
                     <ExternalLink size={14} />
                   </a>
                 )}
@@ -165,18 +154,6 @@ export default function Chapters({
                 )}
               </div>
             </div>
-            {book.kind === "Course outline" && (
-              <div className="indexhint">
-                Suggested course order. Check your school’s textbook and
-                elective choices.
-              </div>
-            )}
-            {book.kind.startsWith("ICSE options") && (
-              <div className="indexhint">
-                Study the books selected by your school. The story and poetry
-                sections belong to the same collection.
-              </div>
-            )}
             {book.kind === "Study outline" && (
               <div className="indexhint">
                 Suggested practice areas. Check your school’s prescribed text
@@ -200,11 +177,7 @@ export default function Chapters({
                   : null;
               const label = x.book + " · " + x.number + " · " + x.title;
               const phrase =
-                (council
-                  ? "site:cisce.org "
-                  : ncert
-                    ? "site:ncert.nic.in "
-                    : "site:cbseacademic.nic.in ") +
+                (ncert ? "site:ncert.nic.in " : "site:cbseacademic.nic.in ") +
                 "Class " +
                 library.grade +
                 " " +
@@ -245,7 +218,7 @@ export default function Chapters({
                         ) : (
                           <>
                             <strong>Study task</strong>
-                            <p>{activity(name, library.grade, book.book)}</p>
+                            <p>{activity(name, library.grade)}</p>
                           </>
                         )}
                         {chapterLink && (
@@ -334,13 +307,11 @@ export default function Chapters({
   );
 }
 
-function activity(name, grade, book) {
+function activity(name, grade) {
   if (grade < 3)
     return /English|Hindi|Literature/.test(name)
       ? "Read the page aloud. Point to a word you know, then draw what it means."
       : "Draw one example you can find at home. Name its parts and describe it to someone.";
-  if (/Caesar|Treasure Chest/.test(book))
-    return "Choose one turning point or striking image. Explain how a word or action changes your understanding of the speaker. Support your reading with a short quotation.";
   if (/Mathematics|Book Keeping|Accountancy/.test(name))
     return "List the known quantities and the unknown. Work through one example, then change a value and check your answer by reversing the calculation.";
   if (/History|Social|Political|Legal/.test(name))

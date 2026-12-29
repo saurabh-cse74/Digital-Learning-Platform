@@ -134,75 +134,8 @@ Find the area of a quadrant of radius 4.|π × 16 / 4 = 4π square units.
 Find the volume of a cylinder of radius 3 and height 5.|πr²h = 45π cubic units.
 Find the mean of values 2 and 5 with frequencies 3 and 2.|(6 + 10)/5 = 3.2.
 Two fair coins are tossed independently. Find the chance of exactly one head.|HT and TH are two of four equally likely outcomes, giving 1/2.`,
-  `How many subsets has a four-element set?|Each member is in or out. There are 2⁴ = 16 choices.
-What is the real domain of √(x − 3)?|x ≥ 3 keeps the radicand nonnegative.
-Convert 150° to radians.|150π/180 = 5π/6.
-Solve z² = −9 over the complex numbers.|z = ±3i.
-Solve −2x < 8.|Dividing by −2 reverses the sign, so x > −4.
-Choose two representatives from six students.|6 × 5 / 2 = 15 unordered pairs.
-Find the coefficient of x² in (1 + x)⁵.|Choosing two of five factors gives 10.
-Sum the first five powers of 2 starting at 1.|1 + 2 + 4 + 8 + 16 = 31.
-Find the slope through (2, 3) and (5, 9).|(9 − 3)/(5 − 2) = 2.
-Find the focus of y² = 12x.|Compare with 4ax to get (3, 0).
-Find the distance from the origin to (2, −3, 6).|√(4 + 9 + 36) = 7.
-Evaluate the limit of (x² − 4)/(x − 2) as x tends to 2.|Cancel x − 2 for x ≠ 2. The limit of x + 2 is 4.
-Find the population variance of 1, 3, 5.|Mean 3 gives squared deviations 4, 0, 4. Divide by 3 to get 8/3.
-Draw a card from a standard deck. What is the probability of a heart or a king?|Count the king of hearts once. (13 + 4 − 1)/52 = 4/13.`,
-  `Is f(x) = x² one-to-one on the real numbers?|No. Both 2 and −2 map to 4.
-Find the principal value of arcsin(−1/2).|−π/6 lies in the principal range.
-Can a 2 × 3 matrix multiply a 3 × 4 matrix?|Yes. Inner dimensions match and the product is 2 × 4.
-Evaluate the determinant of rows (2, 3) and (1, 4).|2 × 4 − 3 × 1 = 5.
-Is the absolute value function differentiable at zero?|No. The one-sided slopes are −1 and 1.
-Where is x² − 4x minimised?|The derivative 2x − 4 vanishes at 2. The second derivative is positive.
-Integrate 3x² + 2 with respect to x.|x³ + 2x + C. Differentiate to check.
-Find the area under y = x² from 0 to 2.|Evaluate x³/3 at the bounds to obtain 8/3.
-Solve dy/dx = 2x with y(0) = 3.|Integrate to get y = x² + C. Substitution gives C = 3.
-Are (1, 2, 0) and (2, −1, 3) perpendicular?|Yes. Their dot product is 2 − 2 + 0 = 0.
-Give a direction vector from (1, 2, 3) to (3, 1, 7).|Subtract the initial coordinates to get (2, −1, 4).
-Maximise 2x + y with x, y nonnegative and x + y ≤ 4.|At the vertices the values are 0, 8 and 4. The maximum is 8 at (4, 0).
-Given a fair die shows an even number, what is the probability of 6?|The reduced sample space is 2, 4, 6. The probability is 1/3.`,
-];
-const biology = [
-  `Why use a scientific name?|It gives researchers a common identifier even when local names vary.
-How do fungi obtain food?|They digest materials outside their cells and absorb nutrients.
-What distinguishes gymnosperms from flowering plants?|Their seeds are not enclosed within an ovary.
-What is bilateral symmetry?|One plane divides the body into mirror-image halves.
-Why is a potato a modified stem?|Its eyes are buds that can grow into shoots.
-What does xylem transport?|Water and dissolved minerals, mainly from roots towards leaves.
-What helps a frog exchange gases through its skin?|A moist surface and a rich blood supply support diffusion.
-Why is the plasma membrane selectively permeable?|Its lipid layer and transport proteins allow some substances through more readily than others.
-What joins amino acids in a protein?|Peptide bonds link successive amino acids.
-When is DNA replicated?|During the S phase of interphase before cell division.
-Where does the oxygen released in photosynthesis come from?|Water is split in the light reactions.
-Where does glycolysis occur?|In the cytoplasm, where glucose is converted to pyruvate.
-Why do shoots bend towards light?|Greater elongation on the shaded side bends the shoot towards the light.
-How do alveoli support gas exchange?|Thin walls and a large surface allow rapid diffusion.
-Which chamber pumps blood into the aorta?|The left ventricle.
-What is the functional unit of a kidney?|A nephron filters blood plasma and modifies the filtrate.
-What happens to a sarcomere during contraction?|Actin slides past myosin, bringing the Z lines closer.
-What is the role of myelin?|It insulates axons and speeds impulse conduction between nodes.
-How does a hormone act selectively?|Only cells with suitable receptors respond to its signal.`,
-  `What two fusions occur in double fertilisation?|One male gamete joins the egg. The other joins the two polar nuclei in the typical embryo sac.
-Where does implantation occur?|The blastocyst embeds in the uterine endometrium.
-What is the distinction between contraception and infertility?|Contraception is deliberate prevention of pregnancy. Infertility is difficulty achieving pregnancy.
-What genotypes result from Aa × Aa?|Each parent contributes A or a. The expected ratio is 1 AA to 2 Aa to 1 aa.
-How does transcription differ from translation?|Transcription copies DNA information into RNA. Translation reads messenger RNA to build a polypeptide.
-What does natural selection act on?|Differences in expressed traits can affect reproductive success. Heritable variants can then change in frequency.
-What accounts for a faster secondary immune response?|Memory cells formed after earlier exposure respond rapidly.
-Why does curd become sour?|Lactic acid bacteria convert milk sugars into lactic acid.
-What is the role of a vector in gene technology?|It carries genetic information into a host cell.
-How can a therapeutic protein made by biotechnology differ from an antibiotic?|A replacement protein supplies a body function, while an antibiotic acts against bacteria.
-What is carrying capacity?|The population size that available resources can sustain under given conditions.
-Why does less energy reach higher trophic levels?|Organisms use energy for metabolism and lose heat. Only a fraction becomes biomass available to consumers.
-Contrast in situ and ex situ conservation.|A sanctuary protects species in their habitat. A seed bank preserves material outside it.`,
 ];
 export function workedCheck(library, entry) {
-  if (library.board !== "CBSE") return;
-  const bank =
-    entry.subject === "Mathematics"
-      ? maths[library.grade - 1]
-      : entry.subject === "Biology"
-        ? biology[library.grade - 11]
-        : null;
-  return bank?.split("\n")[entry.number - 1]?.split("|");
+  if (entry.subject === "Mathematics")
+    return maths[library.grade - 1]?.split("\n")[entry.number - 1]?.split("|");
 }
