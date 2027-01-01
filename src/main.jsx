@@ -1,3 +1,4 @@
+import { references, relatedLessons } from "./studySearch.js";
 import Chapters from "./Chapters.jsx";
 import { entries, searchKey } from "../server/topics.mjs";
 import { visibleRecords } from "../server/visible.mjs";
@@ -22,7 +23,6 @@ import {
   X,
   Plus,
   Trash2,
-  Send,
   ExternalLink,
   Atom,
   Calculator,
@@ -101,6 +101,7 @@ function Library({ id, grade, select, initial }) {
     [draft, write] = state(""),
     [noteFor, setFor] = state(d.subjects[0].name),
     [q, ask] = state(""),
+    [broad, broaden] = state(true),
     [messages, chat] = state([]),
     [busy, wait] = state(false),
     [problem, warn] = state(""),
@@ -197,26 +198,39 @@ function Library({ id, grade, select, initial }) {
         .toLowerCase()
         .includes(query.toLowerCase().trim()),
   );
-  async function submit(question) {
-    if (!question.trim() || busy) return;
+  async function submit(raw, all = broad) {
+    const question = raw.trim();
+    if (!question || busy) return;
     wait(true);
     ask("");
-    try {
-      const result = await get(id + "/ask", { question });
-      chat((a) => [{ question, ...result }, ...a]);
-    } catch {
-      chat((a) => [
-        {
-          question,
-          mode: "Request failed",
-          reply: "Try again in a minute.",
-          matches: [],
-        },
-        ...a,
-      ]);
-    } finally {
-      wait(false);
-    }
+    const item = {
+      question,
+      all,
+      other: all ? relatedLessons(question, grade) : [],
+      matches: [],
+      pending: true,
+      looking: all,
+    };
+    chat((a) => [item, ...a]);
+    const update = (patch) =>
+      chat(([first, ...rest]) => [{ ...first, ...patch }, ...rest]);
+    const web =
+      all &&
+      references(question).then(
+        (pages) => update({ pages, looking: false }),
+        () => update({ looking: false, webError: true }),
+      );
+    const local = get(id + "/ask", { question }).then(
+      (result) => update({ ...result, pending: false }),
+      () =>
+        update({
+          pending: false,
+          mode: "Class search unavailable",
+          reply: "Please retry your class search in a minute.",
+        }),
+    );
+    await Promise.all([local, web]);
+    wait(false);
   }
   function mark(s) {
     const on = d.saved.includes(s.name);
@@ -656,11 +670,29 @@ function Library({ id, grade, select, initial }) {
                 <>
                   <section className="panel">
                     <Sparkles color="#7046e9" />
-                    <h2>What would you like to learn?</h2>
+                    <h2>Ask about any study topic</h2>
+                    <div
+                      className="filters"
+                      role="group"
+                      aria-label="Search scope"
+                    >
+                      {[true, false].map((value) => (
+                        <button
+                          key={String(value)}
+                          aria-pressed={broad === value}
+                          onClick={() => broaden(value)}
+                        >
+                          {value ? "All topics" : "Class " + grade + " only"}
+                        </button>
+                      ))}
+                    </div>
                     <p>
-                      {d.ai
-                        ? "Questions are sent to OpenAI. Avoid sharing personal details. Check important answers with your teacher."
-                        : "Library search is active. Search topics from your selected CBSE class."}
+                      {broad
+                        ? "Search CBSE Classes 1–10 and send your topic to Wikipedia for more information."
+                        : "Search this class’s lessons and chapters."}{" "}
+                      {d.ai &&
+                        "Questions also go to OpenAI for a tutor answer. "}
+                      Avoid sharing personal details.
                     </p>
                     <form
                       className="ask"
@@ -673,7 +705,7 @@ function Library({ id, grade, select, initial }) {
                         aria-label="Question"
                         required
                         maxLength={800}
-                        placeholder="Ask a study question…"
+                        placeholder="Try “What is a black hole?”"
                         value={q}
                         onChange={(e) => ask(e.target.value)}
                       />
@@ -682,46 +714,112 @@ function Library({ id, grade, select, initial }) {
                         aria-label="Send"
                         disabled={busy || !q.trim()}
                       >
-                        <Send size={18} />
+                        <Search size={18} /> Search
                       </button>
                     </form>
-                    <div className="filters">
-                      {lessons.slice(0, 3).map((s) => (
-                        <button
-                          disabled={busy}
-                          key={s.name}
-                          onClick={() => submit("Explain " + s.title)}
-                        >
-                          {s.title}
-                        </button>
-                      ))}
-                    </div>
+                    {!q.trim() && !messages.length && (
+                      <div className="filters">
+                        <small>Try a class topic</small>
+                        {lessons.slice(0, 3).map((s) => (
+                          <button
+                            disabled={busy}
+                            key={s.name}
+                            onClick={() => submit("Explain " + s.title, false)}
+                          >
+                            {s.title}
+                          </button>
+                        ))}
+                      </div>
+                    )}
                   </section>
-                  {busy && <p>Searching…</p>}
-                  {messages.map((m, i) => (
-                    <article className="panel" key={i}>
-                      <small>{m.mode}</small>
-                      <h3>{m.question}</h3>
-                      <p>{m.reply}</p>
-                      {m.matches.map((x) => (
-                        <button
-                          className="back"
-                          key={x.subject + (x.entry || x.index)}
-                          onClick={() =>
-                            x.entry
-                              ? showChapters(x.subject, x.entry)
-                              : start(
-                                  d.subjects.find((s) => s.name === x.subject),
-                                  x.index,
-                                )
-                          }
-                        >
-                          {x.subject} · {x.topic}
-                          <ChevronRight size={16} />
-                        </button>
-                      ))}
-                    </article>
-                  ))}
+                  <div aria-live="polite">
+                    {messages.map((m, i) => (
+                      <article
+                        className="panel answer"
+                        key={messages.length - i}
+                      >
+                        <h3>{m.question}</h3>
+                        {m.all && (
+                          <a
+                            className="back"
+                            href={
+                              "https://www.google.com/search?safe=active&q=" +
+                              encodeURIComponent(m.question)
+                            }
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            Search Google <ExternalLink size={15} />
+                          </a>
+                        )}
+                        {m.pending && <p>Searching Class {grade}…</p>}
+                        {m.mode &&
+                          (m.matches.length > 0 ||
+                            m.mode !== "Library search" ||
+                            !m.all) && (
+                            <>
+                              <small>{m.mode}</small>
+                              <p>{m.reply}</p>
+                            </>
+                          )}
+                        {m.matches.map((x) => (
+                          <button
+                            className="back"
+                            key={x.subject + (x.entry || x.index)}
+                            onClick={() =>
+                              x.entry
+                                ? showChapters(x.subject, x.entry)
+                                : start(
+                                    d.subjects.find(
+                                      (s) => s.name === x.subject,
+                                    ),
+                                    x.index,
+                                  )
+                            }
+                          >
+                            {x.subject} · {x.topic}
+                            <ChevronRight size={16} />
+                          </button>
+                        ))}
+                        {m.other.map((x, j) => (
+                          <section key={j}>
+                            <small>
+                              CBSE · Class {x.grade} · {x.subject}
+                            </small>
+                            <h4>{x.title}</h4>
+                            <p>{x.text}</p>
+                          </section>
+                        ))}
+                        {m.looking && <p>Searching Wikipedia…</p>}
+                        {m.webError && (
+                          <p>
+                            Wikipedia is unavailable. Use Search Google above to
+                            look up the full question.
+                          </p>
+                        )}
+                        {m.pages?.length === 0 && (
+                          <p>
+                            No Wikipedia results. Try another phrase or search
+                            Google above.
+                          </p>
+                        )}
+                        {m.pages?.map((x) => (
+                          <section key={x.url}>
+                            <small>Wikipedia · CC BY-SA</small>
+                            <a
+                              className="back"
+                              href={x.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              {x.title} <ExternalLink size={15} />
+                            </a>
+                            {x.text && <p>{x.text}</p>}
+                          </section>
+                        ))}
+                      </article>
+                    ))}
+                  </div>
                 </>
               )}
               {page === 6 && <Revision library={d} />}

@@ -1013,3 +1013,43 @@ footer span {
     display: none;
   }
 }
+
+.ask input {
+  flex: 1;
+  width: 0;
+}
+.ask .primary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px;
+}
+.filters button[aria-pressed="true"] {
+  color: white;
+  background: var(--purple);
+}
+.answer {
+  overflow-wrap: anywhere;
+}
+.answer section {
+  border-top: 1px solid var(--line);
+  margin-top: 18px;
+  padding-top: 18px;
+}
+.answer small {
+  display: block;
+  color: var(--purple);
+  font-weight: 700;
+}
+.answer h4 {
+  margin: 10px 0;
+}
+.answer p {
+  white-space: pre-line;
+}
+.answer .back {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+}
