@@ -62,8 +62,9 @@ try {
   assert.equal(await question(), firstAfter);
   await map.nth(49).click();
   await btn("View results").click();
-  await btn("Return to unanswered questions").click();
+  await btn("Return to unfinished questions").click();
   assert.equal(await question(), firstAfter);
+  let testedPartial = false;
   const seen = new Set();
   const key = bank(10, entries(libraries[9].subjects[0])[0]);
   for (let i = 0; i < 50; i++) {
@@ -71,20 +72,42 @@ try {
     assert(!seen.has(q));
     seen.add(q);
     const { answers } = key.find((x) => x.q === q);
-    const opt = p.locator(".choices button");
+    const opt = p.locator(".choices label");
     const labels = (await opt.allTextContents()).map((t) => t.slice(1).trim());
     assert.equal(labels.length, 4);
     const indexes = answers.map((a) => labels.indexOf(a));
     assert(indexes.every((n) => n >= 0));
-    const choice =
-      i % 2 ? indexes : [labels.findIndex((t) => !answers.includes(t))];
+    const wrong = labels.flatMap((t, j) => (answers.includes(t) ? [] : [j]));
+    const choice = i % 2 ? indexes : wrong.slice(0, answers.length);
+    const checked = p.locator(".choices input:checked");
+    assert(await btn("Check answer").isDisabled());
     if (answers.length === 2) {
+      assert.equal(await p.getByRole("checkbox").count(), 4);
       await opt.nth(0).click();
+      assert(await btn("Check answer").isDisabled());
+      if (!testedPartial) {
+        testedPartial = true;
+        await p.reload();
+        assert.equal(await question(), q);
+        assert.equal(await checked.count(), 1);
+        await map.nth(i === 49 ? 0 : i + 1).click();
+        await map.nth(i).click();
+        assert.equal(await checked.count(), 1);
+        assert(await btn("Check answer").isDisabled());
+      }
       await opt.nth(0).click();
       assert.equal(await green.count(), i);
+    } else {
+      assert.equal(await p.getByRole("radio").count(), 4);
+      await opt.nth((choice[0] + 1) % 4).click();
     }
     for (const j of choice) await opt.nth(j).click();
-    if (answers.length === 2) await btn("Check answer").click();
+    assert.equal(await checked.count(), answers.length);
+    for (const j of choice)
+      assert(await opt.nth(j).locator("input").isChecked());
+    if (answers.length === 2)
+      assert.equal(await p.locator(".choices input:disabled").count(), 2);
+    await btn("Check answer").click();
     await p.locator(".qfeedback").waitFor();
     assert.equal(await green.count(), i + 1);
     assert.equal(await red.count(), 49 - i);
@@ -92,7 +115,7 @@ try {
       await p.reload();
       await btn("Previous").click();
       assert.equal(await question(), q);
-      assert.equal(await p.locator(".choices button:disabled").count(), 4);
+      assert.equal(await p.locator(".choices input:disabled").count(), 4);
     }
     await btn(i === 49 ? "View results" : "Next").click();
   }
@@ -108,7 +131,9 @@ try {
   await p.getByLabel("Chapter", { exact: true }).selectOption("0.1");
   assert.equal(await red.count(), 50);
   await map.nth(8).click();
-  await p.locator(".choices button").first().click();
+  await p.locator(".choices label").first().click();
+  if (await p.getByRole("checkbox").count())
+    await p.locator(".choices label").nth(1).click();
   await btn("Previous").click();
   assert.equal(await green.count(), 1);
   assert.equal(await map.nth(8).getAttribute("class"), "attempted");
@@ -120,12 +145,14 @@ try {
   await p.locator(".qnotes summary").click();
   await p.getByLabel("Chapter notes").fill(notes);
   await btn("Create quiz").click();
-  await p.locator(".choices button").first().click();
+  await p.locator(".choices label").first().click();
+  if (await p.getByRole("checkbox").count())
+    await p.locator(".choices label").nth(1).click();
   if (await btn("Check answer").count()) await btn("Check answer").click();
   await p.locator(".qfeedback").waitFor();
   await btn("View chapter").click();
   await btn("Start quiz · 50 questions").click();
-  await p.locator(".choices button").first().waitFor();
+  await p.locator(".choices label").first().waitFor();
   console.log(
     "Full round, score, PDF, mobile, MCQ, MSQ, navigation, notes and chapter link passed",
   );

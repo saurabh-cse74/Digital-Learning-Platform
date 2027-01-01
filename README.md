@@ -23,8 +23,8 @@ Choose a CBSE class. Open Revision to practice up to five distinct questions fro
 
 Open Chapter quizzes or expand an entry in Chapter index and choose Start quiz. Every CBSE class, subject and indexed chapter or topic has a separate 50-question round. The existing five-question Revision mode is separate.
 
-- All 50 questions have four options. The 30 MCQs accept one answer immediately. The 20 MSQs ask for one match per numbered task. Choose both correct matches and no extras. Check answer, navigating away within the quiz, or refreshing submits a selection.
-- Use Previous, Next or the numbered buttons to move freely. Green means attempted, including an MSQ in progress. Red means unattempted. Correctness is reported separately. Submitted answers stay locked until restart.
+- All 50 questions have four options. Each of the 30 MCQs uses radio buttons for one answer. Each of the 20 MSQs uses checkboxes for two answers, one per numbered task. Choose a different radio button or uncheck a box to change your selection. Check answer, navigation within the quiz and refresh submit only complete answers. A single MSQ selection stays editable and ungraded.
+- Use Previous, Next or the numbered buttons to move freely. Green means attempted, including a selection in progress. Red means unattempted. Correctness is reported separately. Submitted answers stay locked until restart.
 - 162 entries use automatically marked practice problems, covering mathematics and selected science topics. The questions use variations on worked problem types.
 - The other 1,851 entries share study-skills questions that ask students to match reading tasks with checklists. These assess study strategies. Use your own notes for chapter-specific facts.
 - To make a multiple-choice recall quiz for any chapter, paste your own notes with at least 50 different key words in complete sentences. Check the resulting questions against your original notes. The exact missing word is the answer. This checks recall, and another word might also fit.
