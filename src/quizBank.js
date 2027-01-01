@@ -1058,7 +1058,7 @@ function problem(skill, i, g) {
   }
   return { q, answer: String(value), options: shuffle(opts.map(String)), why };
 }
-// Students check open answers against the textbook. No invented answer keys.
+// Reading strategies for chapters without a verified factual answer key.
 const prompts =
   `What is the main idea?|Say it in one sentence and point to a supporting line or picture.
 Which word would you teach first?|Give its meaning here and use it in a new sentence.
@@ -1112,18 +1112,50 @@ Which question still needs more information?|Identify what is missing and where 
 How would you test what someone remembers tomorrow?|Give one recall question and a correct answer from the chapter.`.split(
     "\n",
   );
+// Pair two tasks for MSQs. Each labelled choice must match its own task.
+export function mixedQuestions(cards) {
+  return cards.map((card, i) => {
+    if (i % 5 < 3)
+      return {
+        ...card,
+        options: shuffle(card.options),
+        answers: [card.answer],
+      };
+    const pair = [card, cards[(i + 17) % cards.length]];
+    const tasks = pair.map((x, j) => j + 1 + ". " + x.q);
+    const answers = pair.map((x, j) => j + 1 + " → " + x.answer);
+    const distractors = pair.map(
+      (x, j) => j + 1 + " → " + x.options.find((opt) => opt !== x.answer),
+    );
+    return {
+      strategy: card.strategy,
+      q: tasks.join("\n"),
+      options: shuffle([...answers, ...distractors]),
+      answers,
+      why: pair.map((x, j) => j + 1 + ". " + x.why).join("\n"),
+    };
+  });
+}
 export function bank(grade, x) {
   const skill = kind(grade, x);
-  return skill
-    ? Array.from({ length: 50 }, (_, i) => problem(skill, i, grade))
-    : prompts.map((line) => {
-        const [task, why] = line.split("|");
-        return { q: x.title + " — " + task, why };
-      });
+  if (skill)
+    return mixedQuestions(
+      Array.from({ length: 50 }, (_, i) => problem(skill, i, grade)),
+    );
+  const tasks = prompts.map((line) => line.split("|"));
+  return mixedQuestions(
+    tasks.map(([task, answer], i) => ({
+      strategy: true,
+      q: task,
+      answer,
+      options: [0, 11, 23, 37].map((n) => tasks[(i + n) % tasks.length][1]),
+      why: answer,
+    })),
+  );
 }
-export function rotate(order, at, previous) {
-  const rest = shuffle(order.slice(at));
-  if (rest.length > 1 && rest[0] === previous)
-    [rest[0], rest[1]] = [rest[1], rest[0]];
-  return order.slice(0, at).concat(rest);
+export function isCorrect(item, picks) {
+  return (
+    picks.length === item.answers.length &&
+    item.answers.every((v) => picks.includes(v))
+  );
 }

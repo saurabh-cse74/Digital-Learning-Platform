@@ -1,8 +1,15 @@
 import { noteQuiz } from "./noteQuiz.js";
 import React, { useState, useEffect } from "react";
-import { Download, ArrowRight, RotateCcw } from "lucide-react";
+import {
+  Download,
+  ArrowLeft,
+  ArrowRight,
+  RotateCcw,
+  Check,
+  X,
+} from "lucide-react";
 import { entries } from "../server/topics.mjs";
-import { bank, rotate } from "./quizBank.js";
+import { bank, shuffle, mixedQuestions, isCorrect } from "./quizBank.js";
 import { report } from "./quizReport.js";
 import "./quiz.css";
 
@@ -75,6 +82,10 @@ function Modes({ grade, x, store }) {
       return null;
     }
   });
+  const recall = React.useMemo(
+    () => (notes ? mixedQuestions(notes) : null),
+    [notes],
+  );
   const [message, setMessage] = useState("");
   function build(e) {
     e.preventDefault();
@@ -88,6 +99,7 @@ function Modes({ grade, x, store }) {
     try {
       sessionStorage.setItem(store + ":notes", JSON.stringify(cards));
       sessionStorage.removeItem(store + ":recall");
+      sessionStorage.removeItem(store + ":recall:mixed-v1");
       save(cards);
       setMessage("");
     } catch {
@@ -100,6 +112,7 @@ function Modes({ grade, x, store }) {
     if (!confirm("Remove the notes quiz and its score from this tab?")) return;
     sessionStorage.removeItem(store + ":notes");
     sessionStorage.removeItem(store + ":recall");
+    sessionStorage.removeItem(store + ":recall:mixed-v1");
     save(null);
   }
   return (
@@ -130,7 +143,7 @@ function Modes({ grade, x, store }) {
       )}
       <Round
         key={notes ? "notes" : "chapter"}
-        pool={notes || base}
+        pool={recall || base}
         store={notes ? store + ":recall" : store}
         grade={grade}
         x={x}
@@ -140,66 +153,107 @@ function Modes({ grade, x, store }) {
   );
 }
 function Round({ grade, x, store, pool, notes }) {
-  const manual = !pool[0].options;
-  const fresh = (previous) => ({
-    order: rotate(
-      pool.map((_, i) => i),
-      0,
-      previous,
-    ),
-    answers: [],
-    at: 0,
-  });
+  // Keep user-created note sets compatible with the earlier recall format.
+  const sessionKey = store + ":mixed-v1";
+  const total = pool.length;
+  const fresh = (previous) => {
+    const order = shuffle(pool.map((_, i) => i));
+    if (order[0] === previous) [order[0], order[1]] = [order[1], order[0]];
+    return { at: 0, order, entries: {}, visited: [0] };
+  };
   const [round, set] = useState(() => {
     try {
-      const saved = JSON.parse(sessionStorage.getItem(store));
-      if (saved?.order.length === pool.length && saved.at <= pool.length) {
-        const last = saved.order[saved.at];
-        saved.at = saved.answers.length;
-        saved.order = rotate(saved.order, saved.at, last);
+      const saved = JSON.parse(sessionStorage.getItem(sessionKey));
+      if (saved?.order.length === total && saved.at < total) {
+        const { at, order, entries, visited } = saved;
+        // Refresh only replaces the current unanswered card. Numbered attempts never move.
+        const remaining = order
+          .map((_, i) => i)
+          .filter((i) => i !== at && !entries[i]);
+        const unseen = remaining.filter((i) => !visited.includes(i));
+        const [replacement] = shuffle(unseen.length ? unseen : remaining);
+        if (entries[at]) {
+          entries[at].locked = true;
+          if (!remaining.length) saved.at = total;
+          else saved.at = remaining.find((i) => i > at) ?? remaining[0];
+        } else if (replacement !== undefined) {
+          [order[at], order[replacement]] = [order[replacement], order[at]];
+        }
+        if (!visited.includes(saved.at)) visited.push(saved.at);
         return saved;
       }
+      if (saved?.order.length === total && saved.at === total) return saved;
     } catch {}
     return fresh();
   });
-  const [draft, write] = useState(""),
-    [reveal, show] = useState(false),
-    [error, warn] = useState("");
+  const [error, warn] = useState("");
   useEffect(() => {
     try {
-      sessionStorage.setItem(store, JSON.stringify(round));
+      sessionStorage.setItem(sessionKey, JSON.stringify(round));
     } catch {
       warn("This tab cannot save progress.");
     }
-  }, [round]);
-  const { at, order, answers } = round;
-  const item = pool[order[at]],
-    selected = answers[at];
-  const rows = answers.map((v, i) => ({ ...pool[order[i]], ...v }));
+  }, [round, sessionKey]);
+  const { at, order, entries } = round;
+  const selected = entries[at],
+    item = selected?.card || pool[order[at]];
+  const multi = item?.answers.length > 1;
+  const picks = selected?.picks || [];
+  const locked = selected?.locked;
+  const rows = order.flatMap((_, i) => {
+    const attempt = entries[i];
+    if (!attempt?.locked) return [];
+    const { card, picks } = attempt;
+    return [
+      {
+        number: i + 1,
+        q: card.q,
+        why: card.strategy ? "" : card.why,
+        answer: card.answers.join(" • "),
+        response: picks.join(" • "),
+        ok: isCorrect(card, picks),
+      },
+    ];
+  });
+  const attempted = Object.keys(entries).length;
   const correct = rows.filter((v) => v.ok).length,
-    missed = rows.length - correct,
-    total = pool.length;
+    missed = rows.length - correct;
   const pct = rows.length ? Math.round((correct * 100) / rows.length) : 0;
   const title =
-    (notes ? "Notes quiz · " : "") +
+    (notes ? "Notes quiz · " : pool[0].strategy ? "Study skills · " : "") +
     "Class " +
     grade +
     " · " +
     x.subject +
     " · " +
     x.title;
-  function answer(text, ok) {
-    if (!selected)
-      set({ ...round, answers: [...answers, { response: text, ok }] });
+  function choose(v) {
+    if (locked) return;
+    const next = multi
+      ? picks.includes(v)
+        ? picks.filter((x) => x !== v)
+        : [...picks, v]
+      : [v];
+    const updated = { ...entries };
+    if (next.length) updated[at] = { picks: next, card: item, locked: !multi };
+    else delete updated[at];
+    set({ ...round, entries: updated });
   }
-  function move(next) {
-    write("");
-    show(false);
-    set(next);
+  function move(to) {
+    if (to < 0 || to > total) return;
+    const updated = selected
+      ? { ...entries, [at]: { ...selected, locked: true } }
+      : entries;
+    const visited = round.visited.includes(to)
+      ? round.visited
+      : [...round.visited, to];
+    set({ ...round, at: to, entries: updated, visited });
+    if (to !== at)
+      document.querySelector(".qcard")?.scrollIntoView({ block: "start" });
   }
   function download() {
     try {
-      report(title, rows, total, manual, grade);
+      report(title, rows, total, grade);
     } catch {
       warn(
         "PDF creation failed. Try again in a browser with downloads enabled.",
@@ -210,129 +264,161 @@ function Round({ grade, x, store, pool, notes }) {
     <div className="qgrid">
       <section className="panel revision qcard">
         <small>
-          {manual
-            ? "Textbook self-check"
-            : notes
-              ? "From your notes"
-              : "Multiple choice"}{" "}
+          {notes
+            ? "From your notes"
+            : pool[0].strategy
+              ? "Study skills"
+              : "Chapter practice"}{" "}
           · {x.book}
         </small>
         <h2>{x.title}</h2>
+        <progress aria-label="Quiz progress" value={attempted} max={total} />
         {item ? (
           <>
-            <progress
-              aria-label="Quiz progress"
-              value={rows.length}
-              max={total}
-            />
-            <strong>
-              Question {at + 1} of {total}
-            </strong>
+            <div className="qtype">
+              <strong>
+                Question {at + 1} of {total}
+              </strong>
+              <span>
+                {multi
+                  ? "MSQ · Select both answers"
+                  : "MCQ · Select one answer"}
+              </span>
+            </div>
+            {item.strategy && (
+              <p>
+                Choose the checklist that best fits each reading task for this
+                chapter.
+              </p>
+            )}
+            {multi && (
+              <p>
+                Match one answer to each numbered task. Check your choices
+                before moving on. Leaving the question submits any selections.
+              </p>
+            )}
             <h3>{item.q}</h3>
-            {manual ? (
-              <>
-                <p>
-                  Use your textbook. Write an answer, then compare it with the
-                  checklist and mark your work.
-                </p>
-                <textarea
-                  aria-label="Your response"
-                  placeholder="Write your answer…"
-                  maxLength={350}
-                  value={selected?.response ?? draft}
-                  disabled={!!selected || reveal}
-                  onChange={(e) => write(e.target.value)}
-                />
-                {!reveal && !selected ? (
-                  <button
-                    className="primary"
-                    disabled={!draft.trim()}
-                    onClick={() => show(true)}
-                  >
-                    Show checklist
-                  </button>
-                ) : (
-                  <>
-                    <p>{item.why}</p>
-                    {!selected && (
-                      <div className="actions">
-                        <button onClick={() => answer(draft, true)}>
-                          Meets the checklist
-                        </button>
-                        <button onClick={() => answer(draft, false)}>
-                          Needs review
-                        </button>
-                      </div>
-                    )}
-                  </>
-                )}
-              </>
-            ) : (
-              <div className="choices">
-                {item.options.map((v, i) => (
+            <div
+              className={"choices " + (item.strategy ? "long" : "")}
+              role="group"
+              aria-label={multi ? "Select both answers" : "Select one answer"}
+            >
+              {item.options.map((v, i) => {
+                const picked = picks.includes(v);
+                return (
                   <button
                     key={v}
+                    aria-pressed={picked}
                     className={
                       "choice " +
-                      (selected
-                        ? v === item.answer
+                      (locked
+                        ? item.answers.includes(v)
                           ? "right"
-                          : v === selected.response
+                          : picked
                             ? "wrong"
                             : ""
-                        : "")
+                        : picked
+                          ? "chosen"
+                          : "")
                     }
-                    disabled={!!selected}
-                    onClick={() => answer(v, v === item.answer)}
+                    disabled={!!locked}
+                    onClick={() => choose(v)}
                   >
                     <b>{"ABCD"[i]}</b> {v}
+                    {picked &&
+                      (locked && !item.answers.includes(v) ? (
+                        <X size={16} aria-hidden="true" />
+                      ) : (
+                        <Check size={16} aria-hidden="true" />
+                      ))}
                   </button>
-                ))}
-              </div>
+                );
+              })}
+            </div>
+            {multi && !locked && (
+              <button
+                className="primary"
+                disabled={!picks.length}
+                onClick={() => move(at)}
+              >
+                Check answer
+              </button>
             )}
-            {selected && (
+            {locked && (
               <div
-                className={"qfeedback " + (selected.ok ? "pass" : "")}
                 role="status"
+                className={
+                  "qfeedback " + (isCorrect(item, picks) ? "pass" : "")
+                }
               >
                 <strong>
-                  {manual
-                    ? selected.ok
-                      ? "Self-marked correct"
-                      : "Marked for review"
-                    : selected.ok
-                      ? "Correct!"
-                      : "Incorrect · Correct answer is " + item.answer}
+                  {isCorrect(item, picks) ? "Correct!" : "Incorrect"}
                 </strong>
-                {!manual && (
-                  <p>
-                    {item.why}{" "}
-                    {selected.ok ? "" : "You chose " + selected.response + "."}
-                  </p>
+                <p>Your answer · {picks.join(" • ")}</p>
+                {!isCorrect(item, picks) && (
+                  <p>Correct answer · {item.answers.join(" • ")}</p>
                 )}
-                <button
-                  className="primary"
-                  onClick={() => move({ ...round, at: at + 1 })}
-                >
-                  {at + 1 === total ? "View results" : "Next question"}{" "}
-                  <ArrowRight size={16} />
-                </button>
+                {!item.strategy && <p>{item.why}</p>}
               </div>
             )}
           </>
         ) : (
           <>
             <h3>
-              Quiz complete · {correct} of {total} correct
+              {rows.length === total ? "Quiz complete" : "Results so far"} ·{" "}
+              {correct} of {total} correct
             </h3>
-            <button className="primary" onClick={download}>
-              Download PDF
-            </button>
+            {rows.length < total && (
+              <button
+                className="primary"
+                onClick={() => move(order.findIndex((_, i) => !entries[i]))}
+              >
+                Return to unanswered questions
+              </button>
+            )}
           </>
         )}
+        <div className="qnav">
+          <button
+            className="back"
+            disabled={at === 0}
+            onClick={() => move(at - 1)}
+          >
+            <ArrowLeft size={16} /> Previous
+          </button>
+          {item && (
+            <button className="primary" onClick={() => move(at + 1)}>
+              {at === total - 1 ? "View results" : "Next"}{" "}
+              <ArrowRight size={16} />
+            </button>
+          )}
+        </div>
+        <nav className="qmap" aria-label="Question navigator">
+          <div className="qlegend">
+            <span>Attempted · {attempted}</span>
+            <span>Not attempted · {total - attempted}</span>
+          </div>
+          <div className="qnumbers">
+            {order.map((_, i) => (
+              <button
+                key={i}
+                className={entries[i] ? "attempted" : "unattempted"}
+                aria-label={
+                  "Question " +
+                  (i + 1) +
+                  (entries[i] ? ", attempted" : ", not attempted")
+                }
+                aria-current={i === at ? "step" : undefined}
+                onClick={() => move(i)}
+              >
+                {i + 1}
+              </button>
+            ))}
+          </div>
+        </nav>
       </section>
       <section className="panel qscore">
-        <small>{manual ? "Self-marked results" : "Live score"}</small>
+        <small>Live score</small>
         <div
           className="qring"
           role="img"
@@ -342,7 +428,7 @@ function Round({ grade, x, store, pool, notes }) {
             missed +
             " to review, " +
             (total - rows.length) +
-            " unanswered"
+            " not graded"
           }
           style={{
             background:
@@ -358,9 +444,9 @@ function Round({ grade, x, store, pool, notes }) {
           </div>
         </div>
         {[
-          [manual ? "Self-marked correct" : "Correct", correct],
+          ["Correct", correct],
           ["Needs review", missed],
-          ["Unanswered", total - rows.length],
+          ["Not graded", total - rows.length],
         ].map(([label, num], i) => (
           <div className="qkey" key={label}>
             <i style={{ background: ["#168567", "#ed7954", "#eeedf7"][i] }} />
@@ -369,9 +455,16 @@ function Round({ grade, x, store, pool, notes }) {
           </div>
         ))}
         <p>
-          {rows.length} of {total} answered
+          {rows.length} of {total} graded
         </p>
-        <button className="primary" disabled={!rows.length} onClick={download}>
+        {attempted !== rows.length && (
+          <p>Check your selection to update the score and PDF.</p>
+        )}
+        <button
+          className="primary"
+          disabled={!rows.length || attempted !== rows.length}
+          onClick={download}
+        >
           <Download size={16} /> Download PDF
         </button>
         <button
@@ -381,7 +474,7 @@ function Round({ grade, x, store, pool, notes }) {
               !rows.length ||
               confirm("Reset this quiz and start a new shuffled round?")
             )
-              move(fresh(order[at] ?? order.at(-1)));
+              set(fresh(order[at] ?? order.at(-1)));
           }}
         >
           <RotateCcw size={14} /> Restart quiz
@@ -394,7 +487,7 @@ function Round({ grade, x, store, pool, notes }) {
           {rows.map((r, i) => (
             <div key={i}>
               <h4>
-                {i + 1}. {r.q}
+                {r.number}. {r.q}
               </h4>
               <p>
                 {r.ok ? "Correct" : "Needs review"} · Your response was{" "}

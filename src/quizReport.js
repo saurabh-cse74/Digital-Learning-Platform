@@ -66,7 +66,7 @@ function pdf(images) {
   );
   return new Blob(chunks, { type: "application/pdf" });
 }
-export function report(title, rows, total, manual, grade) {
+export function report(title, rows, total, grade) {
   const canvas = document.createElement("canvas");
   canvas.width = 1190;
   canvas.height = 1684;
@@ -89,10 +89,7 @@ export function report(title, rows, total, manual, grade) {
     text("Aetherius   /   Quiz report", 72, 88, 36, purple, 750);
     text(new Date().toLocaleDateString("en-GB"), 945, 88, 26);
     text(
-      "CBSE   /   Class " +
-        grade +
-        "   /   " +
-        (manual ? "Self-marked" : "Automatically marked"),
+      "CBSE   /   Class " + grade + "   /   " + "MCQ and MSQ",
       72,
       1620,
       24,
@@ -110,6 +107,10 @@ export function report(title, rows, total, manual, grade) {
     );
   }
   function lines(t, color = ink, bold = false) {
+    if (t.includes("\n")) {
+      for (const line of t.split("\n")) lines(line, color, bold);
+      return;
+    }
     c.font = (bold ? 700 : 500) + " 26px sans-serif";
     let line = "";
     const flush = () => {
@@ -158,14 +159,16 @@ export function report(title, rows, total, manual, grade) {
       finish();
       page();
     }
-    lines(i + 1 + ". " + r.q, ink, true);
+    lines(
+      "Q" + r.number + (r.q.includes("\n") ? " · MSQ\n" : " · MCQ   ") + r.q,
+      ink,
+      true,
+    );
     lines(
       (r.ok ? "Correct" : "Review") + "   ·   " + r.response,
       r.ok ? green : orange,
     );
-    lines(
-      (manual ? "Checklist" : "Answer   ·   " + r.answer) + "   ·   " + r.why,
-    );
+    lines("Answer   ·   " + r.answer + (r.why ? "   ·   " + r.why : ""));
     y += 32;
   });
   finish();
