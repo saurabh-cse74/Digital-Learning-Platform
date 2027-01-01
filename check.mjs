@@ -30,8 +30,43 @@ try {
   await btn("My notes").click();
   await p.getByText("Mathematics test note").waitFor();
   await btn("AI assistant AI").click();
-  await btn("Counting on").click();
-  await p.getByText("Library search", { exact: true }).waitFor();
+  const field = p.getByLabel("Question", { exact: true });
+  let lookupCount = 0;
+  await p.route("https://*.wikipedia.org/**", (route) => {
+    lookupCount++;
+    if (lookupCount > 1) return route.abort();
+    return route.fulfill({
+      json: {
+        query: {
+          pages: [
+            {
+              pageid: 12,
+              title: "Black hole",
+              extract: "Reference test excerpt",
+            },
+          ],
+        },
+      },
+    });
+  });
+  await field.fill("What is a black hole?");
+  await field.press("Enter");
+  await p.getByText("Reference test excerpt").waitFor();
+  assert.equal(
+    new URL(
+      await p.getByText("Search Google").getAttribute("href"),
+    ).searchParams.get("q"),
+    "What is a black hole?",
+  );
+  await field.fill("Explain quadratic equations");
+  await field.press("Enter");
+  await p.getByText(/Wikipedia is unavailable/).waitFor();
+  await p.getByText("CBSE · Class 10 · Mathematics").first().waitFor();
+  await btn("Class 1 only").click();
+  await field.fill("Explain Counting on");
+  await field.press("Enter");
+  await p.getByText("Library search", { exact: true }).first().waitFor();
+  assert.equal(lookupCount, 2);
   await btn("Mathematics · Counting on").click();
   await p.getByRole("heading", { name: "Counting on", exact: true }).waitFor();
   await btn("Revision").click();

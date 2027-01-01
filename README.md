@@ -29,7 +29,7 @@ Without credentials the app uses browser storage and library search. For MongoDB
 
 ## Study assistant
 
-The assistant searches the selected catalog by default. To enable generated answers for broader study questions, set OPENAI_API_KEY in the server environment and restart. OPENAI_MODEL defaults to gpt-4.1-mini. Each question is independent. The server sends the question, class, board and matching public catalog excerpts to the Responses API with storage disabled. Notes and profile fields stay out of the prompt. If the provider fails, the answer is labelled as library search. The assistant does not search the live web. Review generated answers before using them in class.
+Type any study question into All topics. This searches the current class, checks lesson and chapter titles in other CBSE classes and sends a topic query to Wikipedia for linked excerpts. Search Google opens the full question in a new tab only when clicked. Choose the class-only option to skip external reference searches. Never enter personal information. To enable generated answers for broader study questions, set OPENAI_API_KEY in the server environment and restart. OPENAI_MODEL defaults to gpt-4.1-mini. Each question is independent. The server sends the question, class, board and matching public catalog excerpts to the Responses API with storage disabled. Notes and profile fields stay out of the prompt. If the provider fails, the answer is labelled as library search. Review generated answers before using them in class.
 
 ## Curriculum and content
 
@@ -49,7 +49,7 @@ Records belong to one browser profile. Students on a shared device can see each 
 
 ## Class 1–10 chapter finder
 
-Choose a CBSE class, then open Chapter index from the menu or a subject. Search by title or book. Expand an entry to save a note, mark it reviewed, ask a question or run a Google search restricted to NCERT or CBSE. The index and progress work offline in a browser with local storage enabled. External links require internet. The assistant provides local search unless the server has an AI key.
+Choose a CBSE class, then open Chapter index from the menu or a subject. Search by title or book. Expand an entry to save a note, mark it reviewed, ask a question or run a Google search restricted to NCERT or CBSE. The index and progress work offline in a browser with local storage enabled. External links require internet. Wikipedia and Google require internet access.
 
 The 232 class and subject combinations contain 2,013 entries. These include 919 NCERT chapter or unit entries, 478 CBSE topic summaries and 616 suggested study topics. Some chapters group several readings. Suggested outlines cover subjects where a matching book index has yet to be verified. Check the edition and order against your school’s prescribed books. The site links to textbook material and includes original practice questions.
 
