@@ -275,3 +275,44 @@
     grid-template-columns: 1fr;
   }
 }
+
+.quiz .choices label.choice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  max-width: none;
+  min-width: 0;
+  font-weight: 650;
+}
+.quiz .choices label.choice b {
+  margin: 0;
+}
+.quiz .choices label.choice input {
+  appearance: auto;
+  width: 19px;
+  height: 19px;
+  flex: none;
+  margin: 0;
+  padding: 0;
+  accent-color: var(--purple);
+  cursor: inherit;
+}
+.quiz .choices label:has(input:disabled) {
+  cursor: default;
+}
+.quiz .choices label:has(input:focus-visible) {
+  outline: 3px solid #9d85f4;
+  outline-offset: 2px;
+}
+.confirmChoice {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.confirmChoice small:last-child {
+  flex-basis: 100%;
+  color: #555b71;
+  font-weight: 500;
+}

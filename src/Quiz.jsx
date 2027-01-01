@@ -152,6 +152,9 @@ function Modes({ grade, x, store }) {
     </>
   );
 }
+function complete(entry) {
+  return entry && entry.picks.length === entry.card.answers.length;
+}
 function Round({ grade, x, store, pool, notes }) {
   // Keep user-created note sets compatible with the earlier recall format.
   const sessionKey = store + ":mixed-v1";
@@ -173,9 +176,14 @@ function Round({ grade, x, store, pool, notes }) {
         const unseen = remaining.filter((i) => !visited.includes(i));
         const [replacement] = shuffle(unseen.length ? unseen : remaining);
         if (entries[at]) {
-          entries[at].locked = true;
-          if (!remaining.length) saved.at = total;
-          else saved.at = remaining.find((i) => i > at) ?? remaining[0];
+          if (complete(entries[at]) || entries[at].locked) {
+            entries[at].locked = true;
+            const unfinished = order.findIndex((_, i) => !entries[i]?.locked);
+            saved.at =
+              remaining.find((i) => i > at) ??
+              remaining[0] ??
+              (unfinished < 0 ? total : unfinished);
+          }
         } else if (replacement !== undefined) {
           [order[at], order[replacement]] = [order[replacement], order[at]];
         }
@@ -228,20 +236,20 @@ function Round({ grade, x, store, pool, notes }) {
     " · " +
     x.title;
   function choose(v) {
-    if (locked) return;
+    if (locked || (multi && complete(selected) && !picks.includes(v))) return;
     const next = multi
       ? picks.includes(v)
         ? picks.filter((x) => x !== v)
         : [...picks, v]
       : [v];
     const updated = { ...entries };
-    if (next.length) updated[at] = { picks: next, card: item, locked: !multi };
+    if (next.length) updated[at] = { picks: next, card: item, locked: false };
     else delete updated[at];
     set({ ...round, entries: updated });
   }
   function move(to) {
     if (to < 0 || to > total) return;
-    const updated = selected
+    const updated = complete(selected)
       ? { ...entries, [at]: { ...selected, locked: true } }
       : entries;
     const visited = round.visited.includes(to)
@@ -293,22 +301,21 @@ function Round({ grade, x, store, pool, notes }) {
             )}
             {multi && (
               <p>
-                Match one answer to each numbered task. Check your choices
-                before moving on. Leaving the question submits any selections.
+                Select one answer for each numbered task. Uncheck a choice to
+                change it.
               </p>
             )}
             <h3>{item.q}</h3>
             <div
               className={"choices " + (item.strategy ? "long" : "")}
-              role="group"
+              role={multi ? "group" : "radiogroup"}
               aria-label={multi ? "Select both answers" : "Select one answer"}
             >
               {item.options.map((v, i) => {
                 const picked = picks.includes(v);
                 return (
-                  <button
+                  <label
                     key={v}
-                    aria-pressed={picked}
                     className={
                       "choice " +
                       (locked
@@ -321,28 +328,42 @@ function Round({ grade, x, store, pool, notes }) {
                           ? "chosen"
                           : "")
                     }
-                    disabled={!!locked}
-                    onClick={() => choose(v)}
                   >
-                    <b>{"ABCD"[i]}</b> {v}
-                    {picked &&
+                    <input
+                      type={multi ? "checkbox" : "radio"}
+                      name={"question-" + at}
+                      checked={picked}
+                      disabled={
+                        !!locked || !!(multi && complete(selected) && !picked)
+                      }
+                      onChange={() => choose(v)}
+                    />
+                    <b>{"ABCD"[i]}</b> <span>{v}</span>
+                    {locked &&
+                      picked &&
                       (locked && !item.answers.includes(v) ? (
                         <X size={16} aria-hidden="true" />
                       ) : (
                         <Check size={16} aria-hidden="true" />
                       ))}
-                  </button>
+                  </label>
                 );
               })}
             </div>
-            {multi && !locked && (
-              <button
-                className="primary"
-                disabled={!picks.length}
-                onClick={() => move(at)}
-              >
-                Check answer
-              </button>
+            {!locked && (
+              <div className="confirmChoice">
+                <button
+                  className="primary"
+                  disabled={!complete(selected)}
+                  onClick={() => move(at)}
+                >
+                  Check answer
+                </button>
+                <small role="status">
+                  {picks.length} of {item.answers.length} selected
+                </small>
+                <small>Moving on submits a complete answer.</small>
+              </div>
             )}
             {locked && (
               <div
@@ -371,9 +392,11 @@ function Round({ grade, x, store, pool, notes }) {
             {rows.length < total && (
               <button
                 className="primary"
-                onClick={() => move(order.findIndex((_, i) => !entries[i]))}
+                onClick={() =>
+                  move(order.findIndex((_, i) => !entries[i]?.locked))
+                }
               >
-                Return to unanswered questions
+                Return to unfinished questions
               </button>
             )}
           </>
@@ -458,13 +481,9 @@ function Round({ grade, x, store, pool, notes }) {
           {rows.length} of {total} graded
         </p>
         {attempted !== rows.length && (
-          <p>Check your selection to update the score and PDF.</p>
+          <p>Only graded answers count toward your score and PDF.</p>
         )}
-        <button
-          className="primary"
-          disabled={!rows.length || attempted !== rows.length}
-          onClick={download}
-        >
+        <button className="primary" disabled={!rows.length} onClick={download}>
           <Download size={16} /> Download PDF
         </button>
         <button
