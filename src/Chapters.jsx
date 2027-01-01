@@ -14,6 +14,7 @@ import { entries, topicKey, searchKey } from "../server/topics.mjs";
 export default function Chapters({
   library,
   initial,
+  quiz,
   practice,
   save,
   note,
@@ -232,6 +233,9 @@ export default function Chapters({
                         )}
                       </div>
                       <div className="entrytools">
+                        <button onClick={() => quiz(name, x.id)}>
+                          Start quiz · 50 questions
+                        </button>
                         <a
                           target="_blank"
                           rel="noreferrer"

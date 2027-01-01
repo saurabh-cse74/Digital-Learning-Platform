@@ -1,3 +1,4 @@
+import Quiz from "./Quiz.jsx";
 import { references, relatedLessons } from "./studySearch.js";
 import Chapters from "./Chapters.jsx";
 import { entries, searchKey } from "../server/topics.mjs";
@@ -6,6 +7,7 @@ import Revision from "./Revision.jsx";
 import React, { useState as state, useEffect } from "react";
 import { createRoot } from "react-dom/client";
 import {
+  CheckCircle2,
   GraduationCap,
   LayoutDashboard,
   LibraryBig,
@@ -43,6 +45,7 @@ const menu = [
   ["AI assistant", Sparkles],
   ["Revision", Layers],
   ["Chapter index", BookMarked],
+  ["Chapter quizzes", CheckCircle2],
 ];
 import { get } from "./remote.js";
 function App() {
@@ -88,10 +91,20 @@ function App() {
   return <Library key={id} {...{ id, grade, select, initial: data }} />;
 }
 function Library({ id, grade, select, initial }) {
-  const [target, setTarget] = state(null);
+  const [resume] = state(() => {
+    try {
+      const p = JSON.parse(sessionStorage.quizPage);
+      return p?.id === id && initial.subjects.some((s) => s.name === p.subject)
+        ? p
+        : null;
+    } catch {
+      return null;
+    }
+  });
+  const [target, setTarget] = state(resume);
   const [records, set] = state(initial),
     d = { ...records, ...visibleRecords(records, records) },
-    [page, go] = state(0),
+    [page, go] = state(resume ? 8 : 0),
     [open, toggle] = state(false),
     [query, search] = state(""),
     [group, filter] = state("All"),
@@ -111,6 +124,13 @@ function Library({ id, grade, select, initial }) {
     setTarget({ subject, entry, query });
     navigate(7);
   }
+  function quizzes(subject, entry) {
+    setTarget({ subject, entry });
+    navigate(8);
+  }
+  useEffect(() => {
+    if (page !== 8) sessionStorage.removeItem("quizPage");
+  }, [page, id]);
   function navigate(p) {
     go(p);
     read(null);
@@ -310,7 +330,11 @@ function Library({ id, grade, select, initial }) {
             key={i}
             className={"nav " + (i === page ? "active" : "")}
             onClick={() =>
-              i === 7 ? showChapters(d.subjects[0].name) : navigate(i)
+              i === 8
+                ? quizzes(target?.subject || d.subjects[0].name, target?.entry)
+                : i === 7
+                  ? showChapters(d.subjects[0].name)
+                  : navigate(i)
             }
           >
             <Icon size={20} />
@@ -327,7 +351,7 @@ function Library({ id, grade, select, initial }) {
             Ask assistant <ArrowRight size={16} />
           </button>
         </section>
-        <button className="profile" onClick={() => navigate(8)}>
+        <button className="profile" onClick={() => navigate(9)}>
           <span className="avatar">{name.slice(0, 1).toUpperCase()}</span>
           <span>
             {name}
@@ -368,7 +392,15 @@ function Library({ id, grade, select, initial }) {
             <select
               aria-label="Class"
               value={grade}
-              onChange={(e) => select("CBSE-" + e.target.value)}
+              onChange={(e) => {
+                const next = "CBSE-" + e.target.value;
+                if (page === 8)
+                  sessionStorage.quizPage = JSON.stringify({
+                    id: next,
+                    subject: "Mathematics",
+                  });
+                select(next);
+              }}
             >
               {Array.from({ length: 10 }, (_, i) => (
                 <option value={i + 1} key={i}>
@@ -381,7 +413,7 @@ function Library({ id, grade, select, initial }) {
           <button
             className="avatar"
             aria-label="Profile"
-            onClick={() => navigate(8)}
+            onClick={() => navigate(9)}
           >
             {name[0].toUpperCase()}
           </button>
@@ -409,6 +441,9 @@ function Library({ id, grade, select, initial }) {
                     Chapter index · {entries(subject).length}
                   </button>
                 )}
+                <button onClick={() => quizzes(subject.name)}>
+                  Chapter quizzes
+                </button>
                 {mark(subject)}
                 <button
                   onClick={() => {
@@ -823,9 +858,13 @@ function Library({ id, grade, select, initial }) {
                 </>
               )}
               {page === 6 && <Revision library={d} />}
+              {page === 8 && (
+                <Quiz library={d} initial={target} openChapter={showChapters} />
+              )}
               {page === 7 && (
                 <Chapters
                   library={d}
+                  quiz={quizzes}
                   initial={target}
                   practice={(s, i) => {
                     setTarget({ subject: s.name });
@@ -848,7 +887,7 @@ function Library({ id, grade, select, initial }) {
                   }}
                 />
               )}
-              {page === 8 && (
+              {page === 9 && (
                 <form
                   className="panel"
                   onSubmit={(e) => {

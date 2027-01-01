@@ -1,0 +1,168 @@
+.quiz {
+  overflow-wrap: anywhere;
+}
+.qpick,
+.qgrid {
+  display: grid;
+  gap: 18px;
+  align-items: start;
+}
+.qpick {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) auto;
+  align-items: end;
+}
+.qpick label {
+  font-weight: 700;
+  font-size: 13px;
+}
+.qpick select {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  text-overflow: ellipsis;
+}
+.qgrid {
+  grid-template-columns: minmax(0, 1fr) 275px;
+  margin-top: 18px;
+}
+.qgrid .panel {
+  margin: 0;
+  min-width: 0;
+}
+.quiz small,
+.qcard > strong {
+  font-size: 13px;
+  color: var(--purple);
+  font-weight: 750;
+}
+.qcard progress {
+  display: block;
+  width: 100%;
+  height: 9px;
+  accent-color: var(--purple);
+  margin: 20px 0;
+}
+.qcard h3 {
+  line-height: 1.55;
+}
+.choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 22px 0;
+}
+.choices .choice {
+  padding: 16px;
+  margin: 0;
+  font-size: 16px;
+}
+.choices b {
+  font-size: 12px;
+  color: var(--purple);
+  margin-right: 10px;
+}
+.qfeedback {
+  background: #fff2ea;
+  border-radius: 14px;
+  padding: 18px;
+  line-height: 1.6;
+}
+.qfeedback.pass {
+  background: #e6faf2;
+}
+.quiz .primary,
+.quiz .back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.quiz button:disabled {
+  cursor: default;
+}
+.quiz .primary:disabled {
+  opacity: 0.48;
+}
+.qfeedback .primary {
+  display: flex;
+  margin-top: 14px;
+}
+.qring {
+  margin: 20px auto;
+  width: 158px;
+  height: 158px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.qring div {
+  background: white;
+  border-radius: 50%;
+  width: 126px;
+  height: 126px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+.qring b {
+  font-size: 29px;
+}
+.qkey {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  margin: 14px 0;
+}
+.qkey i {
+  border-radius: 50%;
+  width: 11px;
+  height: 11px;
+}
+.qkey b {
+  margin-left: auto;
+}
+.qscore .primary,
+.qscore .back {
+  width: 100%;
+}
+.qscore p {
+  text-align: center;
+  font-size: 13px;
+}
+.qreview {
+  grid-column: 1/-1;
+}
+.qreview summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.qreview div {
+  border-top: 1px solid var(--line);
+  margin-top: 14px;
+}
+@media (max-width: 960px) {
+  .qgrid,
+  .qpick {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .qpick .back {
+    margin: 0;
+  }
+  .qgrid .quiz {
+    width: 100%;
+  }
+}
+.qnotes {
+  font-size: 14px;
+  font-weight: 600;
+}
+.qnotes summary {
+  cursor: pointer;
+  color: var(--purple);
+}
+.qnotes p {
+  font-weight: 400;
+}
