@@ -23,10 +23,12 @@ Choose a CBSE class. Open Revision to practice up to five distinct questions fro
 
 Open Chapter quizzes or expand an entry in Chapter index and choose Start quiz. Every CBSE class, subject and indexed chapter or topic has a separate 50-question round. The existing five-question Revision mode is separate.
 
+- All 50 questions have four options. The 30 MCQs accept one answer immediately. The 20 MSQs ask for one match per numbered task. Choose both correct matches and no extras. Check answer, navigating away within the quiz, or refreshing submits a selection.
+- Use Previous, Next or the numbered buttons to move freely. Green means attempted, including an MSQ in progress. Red means unattempted. Correctness is reported separately. Submitted answers stay locked until restart.
 - 162 entries use automatically marked practice problems, covering mathematics and selected science topics. The questions use variations on worked problem types.
-- The other 1,851 entries use a shared set of 50 textbook prompts with checklists. Students supply the answers from their books and mark their own work. These are not 1,851 independently authored question banks.
+- The other 1,851 entries share study-skills questions that ask students to match reading tasks with checklists. These assess study strategies. Use your own notes for chapter-specific facts.
 - To make a multiple-choice recall quiz for any chapter, paste your own notes with at least 50 different key words in complete sentences. Check the resulting questions against your original notes. The exact missing word is the answer. This checks recall, and another word might also fit.
-- Scores use the number answered as the accuracy denominator. The ring shows correct, review and unanswered counts out of 50. A reload keeps answered questions and reshuffles the rest. The last unanswered question stays in place when no alternative remains.
+- Scores use the number graded as the accuracy denominator. The ring shows correct, review and unanswered counts out of 50. A reload keeps numbered attempts and changes the current unanswered question when another is available. The last unanswered question stays in place when no alternative remains.
 - Use Download PDF after at least one answer for the score graph, response history and explanations or checklists. Reports are generated locally as image-based PDF pages. Notes quizzes and progress are stored in this browser tab's session storage. Clear private information before sharing a device or a report.
 
 Run node check-quiz.mjs with APP_URL and CHROME set as described below. Set REPORT to a local PDF path to keep the test download.

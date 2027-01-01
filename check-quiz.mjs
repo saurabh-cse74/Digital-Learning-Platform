@@ -2,29 +2,37 @@ import { chromium } from "playwright-core";
 import assert from "node:assert/strict";
 import { libraries } from "./server/catalog.mjs";
 import { entries } from "./server/topics.mjs";
-import { bank, rotate } from "./src/quizBank.js";
+import { bank, mixedQuestions, isCorrect } from "./src/quizBank.js";
 import { noteQuiz } from "./src/noteQuiz.js";
 let auto = 0,
-  manual = 0;
+  studySkills = 0;
 for (let l of libraries)
   for (let s of l.subjects)
     for (let x of entries(s)) {
       const b = bank(l.grade, x);
-      if (b[0].options) auto++;
-      else manual++;
+      if (!b[0].strategy) auto++;
+      else studySkills++;
       assert.equal(new Set(b.map((x) => x.q)).size, 50);
-      for (const v of b) {
-        assert(v.q && v.why);
-        if (v.options)
-          assert(v.options.includes(v.answer) && new Set(v.options).size === 4);
-      }
+      validate(b);
     }
-console.log({ auto, manual });
-assert.deepEqual(rotate([2, 1, 3], 1, 1), [2, 3, 1]);
+function validate(cards) {
+  assert.equal(cards.filter((v) => v.answers.length === 2).length, 20);
+  for (const v of cards) {
+    assert(v.q && v.why);
+    assert.equal(v.options.length, 4);
+    assert.equal(new Set(v.options).size, 4);
+    assert([1, 2].includes(v.answers.length));
+    assert(v.answers.every((a) => v.options.includes(a)));
+    assert(isCorrect(v, [...v.answers].reverse()));
+    assert(!isCorrect(v, v.answers.slice(1)));
+    assert(!isCorrect(v, v.options));
+  }
+}
+console.log({ auto, studySkills });
 const notes = libraries
   .flatMap((l) => l.subjects.slice(0, 3).map((s) => s.lessons[0].text))
   .join("\n");
-assert.equal(noteQuiz(notes).length, 50);
+validate(mixedQuestions(noteQuiz(notes)));
 assert.equal(noteQuiz("short").length, 0);
 const b = await chromium.launch({
   executablePath: process.env.CHROME,
@@ -43,23 +51,50 @@ try {
   const first = await question();
   await p.reload();
   assert.notEqual(await question(), first);
+  const map = p.locator(".qnumbers button");
+  const green = p.locator(".qnumbers .attempted");
+  const red = p.locator(".qnumbers .unattempted");
+  assert.equal(await red.count(), 50);
+  assert(await btn("Previous").isDisabled());
+  const firstAfter = await question();
+  await btn("Next").click();
+  await btn("Previous").click();
+  assert.equal(await question(), firstAfter);
+  await map.nth(49).click();
+  await btn("View results").click();
+  await btn("Return to unanswered questions").click();
+  assert.equal(await question(), firstAfter);
   const seen = new Set();
+  const key = bank(10, entries(libraries[9].subjects[0])[0]);
   for (let i = 0; i < 50; i++) {
     const q = await question();
     assert(!seen.has(q));
     seen.add(q);
-    const ans = bank(10, entries(libraries[9].subjects[0])[0]).find(
-      (x) => x.q === q,
-    ).answer;
+    const { answers } = key.find((x) => x.q === q);
     const opt = p.locator(".choices button");
-    const idx = (await opt.allTextContents()).findIndex(
-      (t) => t.slice(1).trim() === ans,
-    );
-    assert(idx >= 0);
-    await opt.nth(i % 2 ? idx : (idx + 1) % 4).click();
+    const labels = (await opt.allTextContents()).map((t) => t.slice(1).trim());
+    assert.equal(labels.length, 4);
+    const indexes = answers.map((a) => labels.indexOf(a));
+    assert(indexes.every((n) => n >= 0));
+    const choice =
+      i % 2 ? indexes : [labels.findIndex((t) => !answers.includes(t))];
+    if (answers.length === 2) {
+      await opt.nth(0).click();
+      await opt.nth(0).click();
+      assert.equal(await green.count(), i);
+    }
+    for (const j of choice) await opt.nth(j).click();
+    if (answers.length === 2) await btn("Check answer").click();
     await p.locator(".qfeedback").waitFor();
-    if (i === 0) await p.reload();
-    else await btn(i === 49 ? "View results" : "Next question").click();
+    assert.equal(await green.count(), i + 1);
+    assert.equal(await red.count(), 49 - i);
+    if (i === 0) {
+      await p.reload();
+      await btn("Previous").click();
+      assert.equal(await question(), q);
+      assert.equal(await p.locator(".choices button:disabled").count(), 4);
+    }
+    await btn(i === 49 ? "View results" : "Next").click();
   }
   await p.getByText(/25 of 50 correct/).waitFor();
   const downloading = p.waitForEvent("download");
@@ -71,10 +106,13 @@ try {
     .getByLabel("Subject", { exact: true })
     .selectOption("English - Language and Literature");
   await p.getByLabel("Chapter", { exact: true }).selectOption("0.1");
-  await p.getByLabel("Your response").fill("test response");
-  await btn("Show checklist").click();
-  await btn("Needs review").click();
-  await btn("Next question").click();
+  assert.equal(await red.count(), 50);
+  await map.nth(8).click();
+  await p.locator(".choices button").first().click();
+  await btn("Previous").click();
+  assert.equal(await green.count(), 1);
+  assert.equal(await map.nth(8).getAttribute("class"), "attempted");
+  assert.match(await p.locator(".qreview").textContent(), /9\. /);
   assert.equal(
     await p.evaluate(() => document.documentElement.scrollWidth),
     390,
@@ -83,12 +121,13 @@ try {
   await p.getByLabel("Chapter notes").fill(notes);
   await btn("Create quiz").click();
   await p.locator(".choices button").first().click();
+  if (await btn("Check answer").count()) await btn("Check answer").click();
   await p.locator(".qfeedback").waitFor();
   await btn("View chapter").click();
   await btn("Start quiz · 50 questions").click();
   await p.locator(".choices button").first().waitFor();
   console.log(
-    "Full round, score, PDF, mobile, self-marking, notes and chapter link passed",
+    "Full round, score, PDF, mobile, MCQ, MSQ, navigation, notes and chapter link passed",
   );
 } finally {
   await b.close();
